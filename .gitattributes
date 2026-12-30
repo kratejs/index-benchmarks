@@ -1,0 +1,10 @@
+# The verifier checks exact archived bytes, including line endings, on every platform.
+/index -text
+tools/** -text
+suites/** -text
+data/** -text
+docs/** -text
+results/** -text
+evidence/** -text
+*.bin binary
+*.zip binary

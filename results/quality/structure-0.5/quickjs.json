@@ -1,0 +1,60 @@
+{
+  "details_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "example": null,
+  "github": {
+    "artifact": 18274966906,
+    "artifact_digest": "sha256:88f236cff6915d8a15d286b48d2b515de0263b62ff6dffd0ea6c497791bfbc1b",
+    "job": 163541589760,
+    "revision": "685b9c11c2175e1e4da2910128efe7e1219aa6db",
+    "run": 52831341742
+  },
+  "index_weight": 0,
+  "languages": {},
+  "practices": {
+    "CI configuration": ".github/workflows/ci.yml",
+    "Change log": "Changelog",
+    "Licence file": "LICENSE",
+    "Readme": "readme.txt",
+    "Test files": "tests/bjson.c"
+  },
+  "product": "quickjs",
+  "ranked": false,
+  "rejected": {
+    "quickjs-libc.c": "parse",
+    "quickjs.c": "size"
+  },
+  "result": {
+    "axes": {},
+    "lines": 0,
+    "reasons": [
+      "Fewer than 95% of eligible files parsed",
+      "Fewer than 20 routines",
+      "Fewer than 95% of routine lines have known arity"
+    ],
+    "routines": 0,
+    "score": null
+  },
+  "skipped_headers": [],
+  "source": {
+    "paths": [
+      "quickjs.c",
+      "quickjs-libc.c"
+    ],
+    "repo": "bellard/quickjs",
+    "revision": "f0fd61a8dcbd85ab6cacd6fb48bef919c0bb6930"
+  },
+  "summary": {
+    "bins": {
+      "branching": [],
+      "fileSize": [],
+      "length": [],
+      "nesting": [],
+      "parameters": []
+    },
+    "duplicateLines": 0,
+    "eligible": 2,
+    "files": 0,
+    "routines": 0
+  },
+  "version": "structure-0.5"
+}

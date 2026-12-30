@@ -1,0 +1,138 @@
+product	category	feature	provider	file	marker
+krate	web	Client routing	built-in	packages/runtime/src/router.ts	router
+krate	tooling	CSS compilation	built-in	packages/compiler/internal/css/css.go	css
+krate	server	Request handler	built-in	packages/runtime/src/server-handler.ts	handler
+next-js	web	Image component	built-in	packages/next/src/api/image.ts	image
+next-js	tooling	Static HTML export	built-in	docs/01-app/02-guides/static-exports.mdx	output
+next-js	server	Request cookies	built-in	packages/next/src/server/request/cookies.ts	cookies
+astro	web	React rendering	official extension	packages/integrations/react/package.json	@astrojs/react
+astro	tooling	Sitemap generation	official extension	packages/integrations/sitemap/package.json	@astrojs/sitemap
+astro	server	Node deployment adapter	official extension	packages/integrations/node/package.json	@astrojs/node
+nuxt	web	File-based pages	built-in	packages/nuxt/src/pages/utils.ts	route
+nuxt	tooling	Vite builder	official extension	packages/vite/package.json	@nuxt/vite-builder
+nuxt	server	Server rendering	built-in	packages/nuxt/src/runtime/server/renderer/index.ts	render
+sveltekit	web	Client routing	built-in	packages/kit/src/utils/routing.js	route
+sveltekit	server	Request cookies	built-in	packages/kit/src/runtime/server/cookie.js	cookie
+sveltekit	server	Node deployment adapter	official extension	packages/adapter-node/package.json	@sveltejs/adapter-node
+sveltekit	tooling	Static HTML export	official extension	packages/adapter-static/package.json	@sveltejs/adapter-static
+react-router	web	Client routing	built-in	packages/react-router/lib/router/router.ts	createRouter
+react-router	server	Request cookies	built-in	packages/react-router/lib/server-runtime/cookies.ts	createCookie
+react-router	tooling	Vite integration	official extension	packages/react-router-dev/vite/vite.ts	vite
+remix	web	Fetch-based routing	official extension	packages/fetch-router/src/index.ts	router
+remix	server	Node request adapter	official extension	packages/node-fetch-server/src/index.ts	server
+solidstart	web	Server route handling	built-in	packages/start/src/server/routes.ts	route
+solidstart	server	Request middleware	built-in	packages/start/src/middleware/index.ts	middleware
+solidstart	tooling	Server function transforms	built-in	packages/start/src/fns/server.ts	server
+vite-react	web	Hot update protocol	built-in	packages/vite/src/shared/hmr.ts	update
+vite-react	tooling	CSS compilation	built-in	packages/vite/src/node/plugins/css.ts	css
+vite-react	tooling	Production bundling	built-in	packages/vite/src/node/build.ts	build
+angular	web	Client routing	official extension	packages/router/src/router.ts	router
+angular	web	Form handling	official extension	packages/forms/src/form_builder.ts	FormBuilder
+angular	tooling	Service worker builds	official extension	packages/service-worker/package.json	@angular/service-worker
+qwik-city	web	Route generation	built-in	packages/qwik-router/src/ssg/routes.ts	route
+qwik-city	tooling	Static HTML export	built-in	packages/qwik-router/src/adapters/ssg/vite/index.ts	ssg
+qwik-city	server	Bun request adapter	built-in	packages/qwik-router/src/middleware/bun/index.ts	bun
+tanstack-start	web	Client routing	official extension	packages/react-router/src/router.ts	router
+tanstack-start	server	Request middleware	built-in	docs/start/framework/react/guide/middleware.md	createMiddleware
+tanstack-start	tooling	Vite integration	built-in	packages/react-start/src/plugin/vite.ts	vite
+gatsby	web	Page data loading	built-in	packages/gatsby/src/utils/page-data.ts	page
+gatsby	tooling	Image processing	official extension	packages/gatsby-plugin-image/package.json	gatsby-plugin-image
+gatsby	tooling	Webpack integration	built-in	packages/gatsby/src/utils/webpack-utils.ts	webpack
+fresh	web	File-based pages	built-in	packages/fresh/src/fs_routes.ts	route
+fresh	server	Content Security Policy	built-in	packages/fresh/src/middlewares/csp.ts	csp
+fresh	tooling	Vite integration	official extension	packages/plugin-vite/deno.json	vite
+hugo	tooling	Image processing	built-in	resources/image.go	image
+hugo	tooling	Page generation	built-in	hugolib/page.go	page
+eleventy	tooling	Pagination	built-in	src/Plugins/Pagination.js	pagination
+eleventy	tooling	Markdown rendering	built-in	src/Engines/Markdown.js	markdown
+eleventy	tooling	Watch mode	built-in	src/Watch.js	watch
+zola	tooling	Markdown rendering	built-in	components/markdown/src/markdown.rs	markdown
+zola	tooling	Sass compilation	built-in	components/site/src/sass.rs	sass
+zola	tooling	Image processing	built-in	components/templates/src/functions/images.rs	image
+express	server	JSON response helper	built-in	lib/response.js	res.json
+express	server	Router middleware	built-in	lib/application.js	app.use
+express	server	Static file serving	built-in	lib/express.js	exports.static
+fastify	server	Route parameters	built-in	lib/route.js	route
+fastify	server	Lifecycle hooks	built-in	lib/hooks.js	hook
+hono	server	Cross-origin requests	built-in	src/middleware/cors/index.ts	cors
+hono	server	Response compression	built-in	src/middleware/compress/index.ts	compress
+hono	server	Request cookies	built-in	src/utils/cookie.ts	cookie
+elysia	server	Request cookies	built-in	src/cookies.ts	cookie
+elysia	server	WebSocket upgrade	built-in	src/ws/bun.ts	websocket
+gin	server	JSON request binding	built-in	binding/json.go	json
+gin	server	Route groups	built-in	routergroup.go	RouterGroup
+gin	server	Request cookies	built-in	context.go	Cookie
+axum	server	WebSocket upgrade	built-in	axum/src/extract/ws.rs	WebSocketUpgrade
+axum	server	Multipart form parsing	built-in	axum/src/extract/multipart.rs	multipart
+axum	server	Server-sent events	built-in	axum/src/response/sse.rs	Sse
+actix-web	server	Response compression	built-in	actix-web/src/middleware/compress.rs	compress
+actix-web	server	JSON request binding	built-in	actix-web/src/types/json.rs	json
+actix-web	server	URL-encoded forms	built-in	actix-web/src/types/form.rs	form
+go-net-http	server	Request cookies	built-in	src/net/http/cookie.go	Cookie
+go-net-http	server	Static file serving	built-in	src/net/http/fs.go	FileServer
+go-net-http	server	HTTP request testing	built-in	src/net/http/httptest/recorder.go	ResponseRecorder
+opon	engine	Typed arrays	built-in	crates/opon-vm/src/typed_array.rs	array
+opon	engine	JSON parsing	built-in	crates/opon-vm/src/builtins/json.rs	parse
+opon	runtime	File system API	built-in	crates/opon-node/src/bindings/fs/mod.rs	file
+opon	runtime	Script execution	built-in	crates/opon-cli/src/run.rs	run
+v8	engine	Regular expressions	built-in	src/regexp/regexp.h	regexp
+v8	engine	WebAssembly API	built-in	src/wasm/wasm-js.h	wasm
+javascriptcore	engine	Regular expressions	built-in	Source/JavaScriptCore/runtime/RegExp.cpp	regexp
+javascriptcore	engine	JSON parsing	built-in	Source/JavaScriptCore/runtime/JSONObject.cpp	json
+spidermonkey	engine	Regular expressions	built-in	js/src/vm/RegExpObject.cpp	regexp
+spidermonkey	engine	JSON parsing	built-in	js/src/builtin/JSON.cpp	json
+quickjs	engine	Regular expressions	built-in	libregexp.c	regexp
+quickjs	engine	Promise objects	built-in	quickjs.c	promise
+quickjs-ng	engine	Regular expressions	built-in	libregexp.c	regexp
+quickjs-ng	engine	Promise objects	built-in	quickjs.c	promise
+boa	engine	JSON parsing	built-in	core/engine/src/builtins/json/mod.rs	parse
+boa	engine	Promise objects	built-in	core/engine/src/builtins/promise/mod.rs	promise
+hermes	engine	JSON parsing	built-in	lib/VM/JSLib/JSON.cpp	parse
+hermes	engine	Regular expressions	built-in	lib/VM/JSRegExp.cpp	regexp
+jerryscript	engine	Promise objects	built-in	jerry-core/ecma/operations/ecma-promise-object.c	promise
+jerryscript	engine	JSON parsing	built-in	jerry-core/ecma/builtin-objects/ecma-builtin-json.c	parse
+node-js	runtime	HTTP server API	built-in	lib/http.js	createServer
+node-js	runtime	File system API	built-in	lib/fs.js	readFile
+node-js	runtime	Worker threads	built-in	lib/worker_threads.js	worker
+bun	runtime	HTTP server API	built-in	src/runtime/server/mod.rs	server
+bun	runtime	SQLite client	built-in	docs/runtime/sqlite.mdx	bun:sqlite
+bun	runtime	Subprocesses	built-in	src/runtime/api/bun/spawn.rs	spawn
+deno	runtime	HTTP server API	built-in	ext/http/lib.rs	http
+deno	runtime	File system API	built-in	ext/fs/lib.rs	file
+deno	runtime	WebSocket API	built-in	ext/websocket/lib.rs	websocket
+krate-native-cpu	native	Software blitting	built-in	crates/krate-soft/src/blit.rs	blit
+krate-native-gpui	native	Windows GPUI backend	built-in	crates/krate-soft/src/win32/gpui.rs	gpui
+krate-webview	native	macOS WebView integration	built-in	crates/krate-native-platform/src/mac/webview.rs	webview
+krate-webview	native	Windows WebView integration	built-in	crates/krate-native-platform/src/win/webview.rs	webview
+electron	native	Clipboard access	built-in	shell/browser/api/electron_api_clipboard.h	clipboard
+electron	native	File dialogs	built-in	shell/browser/ui/file_dialog.h	dialog
+electron	native	System tray	built-in	shell/browser/ui/tray_icon.h	tray
+tauri	native	System tray	built-in	crates/tauri/src/tray/mod.rs	tray
+tauri	native	Native menus	built-in	crates/tauri/src/menu/mod.rs	menu
+wails	native	Clipboard access	built-in	v2/pkg/runtime/clipboard.go	clipboard
+wails	native	File dialogs	built-in	v2/pkg/runtime/dialog.go	dialog
+flutter	native	Clipboard access	built-in	packages/flutter/lib/src/services/clipboard.dart	clipboard
+flutter	native	Keyboard events	built-in	packages/flutter/lib/src/services/hardware_keyboard.dart	keyboard
+slint	native	System tray on Windows	built-in	internal/core/items/system_tray/windows.rs	tray
+slint	native	UI timers	built-in	internal/core/timers.rs	timer
+qt	native	Native dialogs	built-in	src/widgets/dialogs/qdialog.h	QDialog
+qt	native	Clipboard access	built-in	src/gui/kernel/qclipboard.h	clipboard
+avalonia	native	System tray	built-in	src/Avalonia.Controls/TrayIcon.cs	tray
+avalonia	native	Clipboard access	built-in	src/Avalonia.Native/ClipboardImpl.cs	clipboard
+react-native-windows	native	Clipboard access	built-in	vnext/Microsoft.ReactNative/Modules/ClipboardModule.h	clipboard
+react-native-windows	native	Deep link handling	built-in	vnext/Microsoft.ReactNative/Modules/LinkingManagerModule.h	linking
+remix	tooling	Asset pipeline	official extension	packages/assets/package.json	assets
+remix	tooling	Hot module updates	official extension	packages/component-hmr/package.json	hmr
+remix	server	Response compression	official extension	packages/compression-middleware/package.json	compression
+remix	server	Cross-origin requests	official extension	packages/cors-middleware/package.json	cors
+remix	server	Request cookies	official extension	packages/cookie/package.json	cookie
+remix	server	Content Security Policy	official extension	packages/csp-middleware/package.json	csp
+krate	web	Server rendering	built-in	packages/runtime/src/server-renderer.ts	render
+krate	tooling	CSS modules	built-in	packages/runtime/src/css-modules.ts	css
+krate	server	Request cookies	built-in	packages/runtime/src/middleware-cookies.ts	cookie
+krate	server	Static file serving	built-in	packages/runtime/src/assets-static.ts	asset
+krate	server	Node request adapter	built-in	packages/runtime/src/node-server.ts	server
+next-js	tooling	Request cookies in static export	unsupported	docs/01-app/02-guides/static-exports.mdx	[Cookies]
+next-js	tooling	Server Actions in static export	unsupported	docs/01-app/02-guides/static-exports.mdx	[Server Actions]
+next-js	tooling	Dynamic rewrites in static export	unsupported	docs/01-app/02-guides/static-exports.mdx	[Rewrites]
+next-js	tooling	Server redirects in static export	unsupported	docs/01-app/02-guides/static-exports.mdx	[Redirects]

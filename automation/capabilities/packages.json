@@ -1,0 +1,281 @@
+[
+  {
+    "category": "web",
+    "feature": "Icon components",
+    "product": "astro",
+    "provider": "third party",
+    "reviewed": "2026-12-30",
+    "scope": "astro-icon@1.2.0",
+    "url": "https://www.npmjs.com/package/astro-icon/v/1.2.0"
+  },
+  {
+    "category": "tooling",
+    "feature": "Asset compression",
+    "product": "astro",
+    "provider": "third party",
+    "reviewed": "2026-12-30",
+    "scope": "astro-compress@2.4.4",
+    "url": "https://www.npmjs.com/package/astro-compress/v/2.4.4"
+  },
+  {
+    "category": "web",
+    "feature": "Internationalization",
+    "product": "next-js",
+    "provider": "third party",
+    "reviewed": "2026-12-30",
+    "scope": "next-intl@4.17.5",
+    "url": "https://www.npmjs.com/package/next-intl/v/4.17.5"
+  },
+  {
+    "category": "web",
+    "feature": "Theme switching",
+    "product": "next-js",
+    "provider": "third party",
+    "reviewed": "2026-12-30",
+    "scope": "next-themes@0.4.6",
+    "url": "https://www.npmjs.com/package/next-themes/v/0.4.6"
+  },
+  {
+    "category": "server",
+    "feature": "Authentication hooks",
+    "product": "next-js",
+    "provider": "third party",
+    "reviewed": "2026-12-30",
+    "scope": "next-auth@4.24.15",
+    "url": "https://www.npmjs.com/package/next-auth/v/4.24.15"
+  },
+  {
+    "category": "tooling",
+    "feature": "Sitemap generation",
+    "product": "next-js",
+    "provider": "third party",
+    "reviewed": "2026-12-30",
+    "scope": "next-sitemap@4.2.3",
+    "url": "https://www.npmjs.com/package/next-sitemap/v/4.2.3"
+  },
+  {
+    "category": "web",
+    "feature": "State management",
+    "product": "nuxt",
+    "provider": "third party",
+    "reviewed": "2026-12-30",
+    "scope": "@pinia/nuxt@1.0.4",
+    "url": "https://www.npmjs.com/package/@pinia/nuxt/v/1.0.4"
+  },
+  {
+    "category": "web",
+    "feature": "Form handling",
+    "product": "sveltekit",
+    "provider": "third party",
+    "reviewed": "2026-12-30",
+    "scope": "sveltekit-superforms@3.1.0",
+    "url": "https://www.npmjs.com/package/sveltekit-superforms/v/3.1.0"
+  },
+  {
+    "category": "web",
+    "feature": "Internationalization",
+    "product": "angular",
+    "provider": "third party",
+    "reviewed": "2026-12-30",
+    "scope": "@ngx-translate/core@18.2.0",
+    "url": "https://www.npmjs.com/package/@ngx-translate/core/v/18.2.0"
+  },
+  {
+    "category": "web",
+    "feature": "State management",
+    "product": "angular",
+    "provider": "third party",
+    "reviewed": "2026-12-30",
+    "scope": "@ngrx/store@22.0.1",
+    "url": "https://www.npmjs.com/package/@ngrx/store/v/22.0.1"
+  },
+  {
+    "category": "tooling",
+    "feature": "Service worker builds",
+    "product": "vite-react",
+    "provider": "third party",
+    "reviewed": "2026-12-30",
+    "scope": "vite-plugin-pwa@2.0.0",
+    "url": "https://www.npmjs.com/package/vite-plugin-pwa/v/2.0.0"
+  },
+  {
+    "category": "tooling",
+    "feature": "Type checking",
+    "product": "vite-react",
+    "provider": "third party",
+    "reviewed": "2026-12-30",
+    "scope": "vite-plugin-checker@1.2.0",
+    "url": "https://www.npmjs.com/package/vite-plugin-checker/v/1.2.0"
+  },
+  {
+    "category": "tooling",
+    "feature": "SVG components",
+    "product": "vite-react",
+    "provider": "third party",
+    "reviewed": "2026-12-30",
+    "scope": "vite-plugin-svgr@5.2.0",
+    "url": "https://www.npmjs.com/package/vite-plugin-svgr/v/5.2.0"
+  },
+  {
+    "category": "tooling",
+    "feature": "Sitemap generation",
+    "product": "gatsby",
+    "provider": "official extension",
+    "reviewed": "2026-12-30",
+    "scope": "gatsby-plugin-sitemap@6.16.1",
+    "url": "https://www.npmjs.com/package/gatsby-plugin-sitemap/v/6.16.1"
+  },
+  {
+    "category": "server",
+    "feature": "Schema validation",
+    "product": "hono",
+    "provider": "official extension",
+    "reviewed": "2026-12-30",
+    "scope": "@hono/zod-validator@0.9.3",
+    "url": "https://www.npmjs.com/package/@hono/zod-validator/v/0.9.3"
+  },
+  {
+    "category": "server",
+    "feature": "Rate limiting",
+    "product": "express",
+    "provider": "third party",
+    "reviewed": "2026-12-30",
+    "scope": "express-rate-limit@8.7.6",
+    "url": "https://www.npmjs.com/package/express-rate-limit/v/8.7.6"
+  },
+  {
+    "category": "server",
+    "feature": "Schema validation",
+    "product": "express",
+    "provider": "third party",
+    "reviewed": "2026-12-30",
+    "scope": "express-validator@7.3.2",
+    "url": "https://www.npmjs.com/package/express-validator/v/7.3.2"
+  },
+  {
+    "category": "server",
+    "feature": "Cross-origin requests",
+    "product": "elysia",
+    "provider": "official extension",
+    "reviewed": "2026-12-30",
+    "scope": "@elysiajs/cors@1.4.3",
+    "url": "https://www.npmjs.com/package/@elysiajs/cors/v/1.4.3"
+  },
+  {
+    "category": "server",
+    "feature": "OpenAPI generation",
+    "product": "elysia",
+    "provider": "official extension",
+    "reviewed": "2026-12-30",
+    "scope": "@elysiajs/openapi@1.4.17",
+    "url": "https://www.npmjs.com/package/@elysiajs/openapi/v/1.4.17"
+  },
+  {
+    "category": "server",
+    "feature": "Static file serving",
+    "product": "elysia",
+    "provider": "official extension",
+    "reviewed": "2026-12-30",
+    "scope": "@elysiajs/static@1.4.12",
+    "url": "https://www.npmjs.com/package/@elysiajs/static/v/1.4.12"
+  },
+  {
+    "category": "native",
+    "feature": "Persistent settings",
+    "product": "electron",
+    "provider": "third party",
+    "reviewed": "2026-12-30",
+    "scope": "electron-store@12.0.0",
+    "url": "https://www.npmjs.com/package/electron-store/v/12.0.0"
+  },
+  {
+    "category": "native",
+    "feature": "Application updater",
+    "product": "electron",
+    "provider": "third party",
+    "reviewed": "2026-12-30",
+    "scope": "electron-updater@6.8.11",
+    "url": "https://www.npmjs.com/package/electron-updater/v/6.8.11"
+  },
+  {
+    "category": "native",
+    "feature": "Windows installer",
+    "product": "electron",
+    "provider": "third party",
+    "reviewed": "2026-12-30",
+    "scope": "electron-builder@26.18.0",
+    "url": "https://www.npmjs.com/package/electron-builder/v/26.18.0"
+  },
+  {
+    "category": "tooling",
+    "feature": "Image processing",
+    "product": "eleventy",
+    "provider": "official extension",
+    "reviewed": "2026-12-30",
+    "scope": "@11ty/eleventy-img@7.1.1",
+    "url": "https://www.npmjs.com/package/@11ty/eleventy-img/v/7.1.1"
+  },
+  {
+    "category": "tooling",
+    "feature": "RSS feeds",
+    "product": "eleventy",
+    "provider": "official extension",
+    "reviewed": "2026-12-30",
+    "scope": "@11ty/eleventy-plugin-rss@4.0.1",
+    "url": "https://www.npmjs.com/package/@11ty/eleventy-plugin-rss/v/4.0.1"
+  },
+  {
+    "category": "tooling",
+    "feature": "Syntax highlighting",
+    "product": "eleventy",
+    "provider": "official extension",
+    "reviewed": "2026-12-30",
+    "scope": "@11ty/eleventy-plugin-syntaxhighlight@5.0.2",
+    "url": "https://www.npmjs.com/package/@11ty/eleventy-plugin-syntaxhighlight/v/5.0.2"
+  },
+  {
+    "category": "tooling",
+    "feature": "RSS feeds",
+    "product": "gatsby",
+    "provider": "official extension",
+    "reviewed": "2026-12-30",
+    "scope": "gatsby-plugin-feed@5.16.1",
+    "url": "https://www.npmjs.com/package/gatsby-plugin-feed/v/5.16.1"
+  },
+  {
+    "category": "tooling",
+    "feature": "Vercel deployment",
+    "product": "sveltekit",
+    "provider": "official extension",
+    "reviewed": "2026-12-30",
+    "scope": "@sveltejs/adapter-vercel@7.0.5",
+    "url": "https://www.npmjs.com/package/@sveltejs/adapter-vercel/v/7.0.5"
+  },
+  {
+    "category": "tooling",
+    "feature": "Cloudflare deployment",
+    "product": "sveltekit",
+    "provider": "official extension",
+    "reviewed": "2026-12-30",
+    "scope": "@sveltejs/adapter-cloudflare@10.1.0",
+    "url": "https://www.npmjs.com/package/@sveltejs/adapter-cloudflare/v/10.1.0"
+  },
+  {
+    "category": "tooling",
+    "feature": "React transform",
+    "product": "vite-react",
+    "provider": "official extension",
+    "reviewed": "2026-12-30",
+    "scope": "@vitejs/plugin-react@6.4.0",
+    "url": "https://www.npmjs.com/package/@vitejs/plugin-react/v/6.4.0"
+  },
+  {
+    "category": "tooling",
+    "feature": "Build CLI",
+    "product": "angular",
+    "provider": "official extension",
+    "reviewed": "2026-12-30",
+    "scope": "@angular/cli@22.3.2",
+    "url": "https://www.npmjs.com/package/@angular/cli/v/22.3.2"
+  }
+]

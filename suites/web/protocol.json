@@ -1,0 +1,58 @@
+{
+  "version": "web-1.0.0",
+  "curve": {"reference": 100, "points_per_doubling": 25, "curve": "log2"},
+  "workloads": {
+    "content": {"title": "Documentation", "unit": "articles", "sizes": [10, 1000, 10000], "weight": 15, "actions": ["filter","next","bookmark","previous","all","reset"]},
+    "commerce": {"title": "Field Supply", "unit": "products", "sizes": [100, 1000, 10000], "weight": 20, "actions": ["filter","add","increase","cart","checkout","reset"]},
+    "dashboard": {"title": "Operations", "unit": "widgets", "sizes": [10, 50, 200], "weight": 20, "actions": ["tick","tick","alerts","tick","all","reset"]},
+    "data": {"title": "Inventory", "unit": "rows", "sizes": [1000, 10000, 100000], "weight": 15, "actions": ["sort","update","reverse","filter","page","reset"]},
+    "dynamic": {"title": "Dispatch", "unit": "concurrent users", "sizes": [10, 100, 1000], "weight": 15, "actions": ["like","more","filter","like","all","reset"]},
+    "workspace": {"title": "Notebook", "unit": "minutes", "sizes": [5, 30, 120], "weight": 15, "actions": ["new","edit","save","edit","undo","reset"]}
+  },
+  "tracks": {
+    "standard": {"minutes": 0, "policy": "Production defaults and a common interaction contract. No per-entrant tuning."},
+    "optimized": {"minutes": 120, "policy": "Same outputs and actions. Cache immutable derived data and avoid unrelated row updates. Document any additional tuning before freezing."}
+  },
+  "scales": ["small","medium","large"],
+  "network": {
+    "local": {"down_mbps": null, "up_mbps": null, "rtt_ms": 0},
+    "broadband": {"down_mbps": 100, "up_mbps": 20, "rtt_ms": 20},
+    "mobile": {"down_mbps": 20, "up_mbps": 5, "rtt_ms": 60},
+    "constrained": {"down_mbps": 5, "up_mbps": 1, "rtt_ms": 150}
+  },
+  "devices": {
+    "mac-arm64": ["chromium","webkit","firefox","safari"],
+    "windows-intel": ["chromium","firefox","edge"],
+    "windows-amd": ["chromium","firefox"],
+    "linux-x64": ["chromium","firefox","webkit"],
+    "linux-arm64": ["chromium","firefox","webkit"],
+    "android-entry": ["chrome"],
+    "android-flagship": ["chrome"],
+    "ios-older": ["safari"],
+    "ios-current": ["safari"]
+  },
+  "weights": {"responsiveness":20,"loading":15,"memory":15,"cpu":15,"rendering":10,"delivery":10,"sustained":10,"deployment":5},
+  "metrics": {
+    "responsiveness": {"interaction_p95_ms":[100,0]},
+    "loading": {"cold_ready_ms":[1000,0],"repeat_ready_ms":[400,0]},
+    "memory": {"median_rss_mib":[256,0],"peak_rss_mib":[384,0],"retained_mib":[16,1]},
+    "cpu": {"cpu_ms_per_journey":[750,0]},
+    "rendering": {"frame_p95_ms":[16.666666666666668,0],"missed_pct":[2,1]},
+    "delivery": {"transfer_kib":[250,0]},
+    "sustained": {"slowdown_pct":[5,1]},
+    "deployment": {"release_kib":[1500,0]}
+  },
+  "ssr_metrics": {"loading":{"server_p95_ms":[500,0]},"cpu":{"server_cpu_ms":[20,0]},"memory":{"server_peak_mib":[512,0]}},
+  "presets": {
+    "balanced":[20,15,15,15,10,10,10,5],
+    "responsive":[40,15,5,10,15,5,10,0],
+    "low-end":[15,10,25,20,10,5,10,5],
+    "mobile":[15,20,15,10,10,20,10,0],
+    "memory":[10,10,50,10,5,5,10,0],
+    "network":[10,20,5,5,5,45,5,5],
+    "server":[10,15,20,35,0,5,10,5]
+  },
+  "visual": {"max_rgb_delta":1,"pixels_per_million":100,"max_pixels":64,"alpha":"exact"},
+  "checks":["visual","content","journey","accessibility","history","integrity","errors","responsive","complete","network","held-out"],
+  "runs": {"visits":5,"cycles":5,"frames":120,"warmup_visits":1,"cooldown_s":2,"block_cooldown_s":5,"resamples":4000,"margin":2,"minimum_sessions":3,"minimum_blocks":6}
+}

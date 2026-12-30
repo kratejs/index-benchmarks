@@ -1,0 +1,1 @@
+{"private":true,"type":"module","name":"catalogue-astro","dependencies":{"@astrojs/node":"11.2.3","@astrojs/react":"7.1.11","astro":"7.5.4","react":"19.3.1","react-dom":"19.3.1"}}

@@ -1,0 +1,164 @@
+{
+  "details_sha256": "ac9d14b2a1c55392f346ca20052e61caf638b3c6815b57987fcc52517667a1f9",
+  "example": {
+    "axis": "branching",
+    "lines": 61,
+    "path": "v2/pkg/assetserver/assethandler.go",
+    "start": 114,
+    "value": 17
+  },
+  "github": {
+    "artifact": 18274766432,
+    "artifact_digest": "sha256:97a1f917ac7cf3fe1b4de99d7a818603b7071d988a0a265f6b9e07696eeb18c6",
+    "job": 163541596864,
+    "revision": "685b9c11c2175e1e4da2910128efe7e1219aa6db",
+    "run": 52831341742
+  },
+  "index_weight": 0,
+  "languages": {
+    "go": 39
+  },
+  "practices": {
+    "CI configuration": ".github/workflows/semgrep.yml",
+    "Change log": "CHANGELOG.md",
+    "Contribution guide": "CONTRIBUTING.md",
+    "Dependency lockfile": "v2/go.sum",
+    "Formatter configuration": ".prettierrc.yml",
+    "Licence file": "LICENSE",
+    "Linter configuration": "v2/.golangci.yml",
+    "Readme": "README.md",
+    "Security policy": "SECURITY.md",
+    "Test files": "tools/starhistory/starhistory_test.go"
+  },
+  "product": "wails",
+  "ranked": false,
+  "rejected": {},
+  "result": {
+    "axes": {
+      "branching": 97.1,
+      "duplication": 100.0,
+      "fileSize": 100.0,
+      "length": 98.7,
+      "nesting": 97.3,
+      "parameters": 99.4
+    },
+    "lines": 1880,
+    "reasons": [],
+    "routines": 216,
+    "score": 98.7
+  },
+  "skipped_headers": [],
+  "source": {
+    "paths": [
+      "v2/pkg/runtime",
+      "v2/pkg/assetserver"
+    ],
+    "repo": "wailsapp/wails",
+    "revision": "8a7142368afeea0f8df6b8d9875e6a020d22315c"
+  },
+  "summary": {
+    "bins": {
+      "branching": [
+        [1, 447],
+        [2, 389],
+        [3, 272],
+        [4, 82],
+        [5, 130],
+        [6, 56],
+        [7, 229],
+        [8, 66],
+        [9, 29],
+        [14, 64],
+        [15, 55],
+        [17, 61]
+      ],
+      "fileSize": [
+        [3, 2],
+        [5, 3],
+        [8, 4],
+        [10, 15],
+        [13, 8],
+        [19, 15],
+        [30, 42],
+        [32, 53],
+        [33, 29],
+        [46, 39],
+        [49, 37],
+        [54, 23],
+        [56, 42],
+        [58, 40],
+        [60, 48],
+        [63, 55],
+        [65, 60],
+        [69, 64],
+        [70, 60],
+        [73, 67],
+        [76, 61],
+        [78, 64],
+        [91, 76],
+        [96, 74],
+        [119, 99],
+        [120, 98],
+        [131, 126],
+        [144, 134],
+        [164, 139],
+        [168, 140],
+        [198, 163]
+      ],
+      "length": [
+        [1, 2],
+        [2, 2],
+        [3, 72],
+        [4, 272],
+        [5, 75],
+        [6, 54],
+        [7, 147],
+        [8, 40],
+        [9, 126],
+        [10, 70],
+        [11, 33],
+        [12, 96],
+        [13, 78],
+        [14, 42],
+        [15, 75],
+        [16, 16],
+        [17, 17],
+        [18, 54],
+        [19, 19],
+        [20, 40],
+        [21, 21],
+        [22, 22],
+        [23, 69],
+        [24, 48],
+        [26, 26],
+        [27, 27],
+        [29, 58],
+        [33, 99],
+        [55, 55],
+        [61, 61],
+        [64, 64]
+      ],
+      "nesting": [
+        [0, 447],
+        [1, 794],
+        [2, 395],
+        [3, 105],
+        [4, 84],
+        [7, 55]
+      ],
+      "parameters": [
+        [0, 343],
+        [1, 771],
+        [2, 415],
+        [3, 271],
+        [4, 9],
+        [5, 71]
+      ]
+    },
+    "duplicateLines": 0,
+    "eligible": 39,
+    "files": 39,
+    "routines": 216
+  },
+  "version": "structure-0.5"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "web-analysis-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "krate build --no-summary && python3 -B ../../tools/krate_site.py",
+    "check": "krate build --no-summary && python3 -B ../../tools/krate_site.py --check",
+    "build:local": "krate build --no-summary && python3 -B ../../tools/krate_site.py --local"
+  },
+  "dependencies": {
+    "@krate/core": "0.6.0",
+    "@krate/runtime": "0.6.0"
+  }
+}

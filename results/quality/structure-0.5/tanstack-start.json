@@ -1,0 +1,138 @@
+{
+  "details_sha256": "b32988298b3b0c18a645f2b0aff8502e3c9e3605299988ce6f61a6a73d0dff4f",
+  "example": {
+    "axis": "branching",
+    "lines": 78,
+    "path": "packages/react-start-client/src/GenericHydrate.tsx",
+    "start": 72,
+    "value": 18
+  },
+  "github": {
+    "artifact": 18274087573,
+    "artifact_digest": "sha256:89a91d4b2ff3a250ad69c74deb79fd3153c9b0e51c684686b08060de7fe34742",
+    "job": 163541593314,
+    "revision": "685b9c11c2175e1e4da2910128efe7e1219aa6db",
+    "run": 52831341742
+  },
+  "index_weight": 0,
+  "languages": {
+    "ts": 23,
+    "tsx": 16
+  },
+  "practices": {
+    "CI configuration": ".github/workflows/pr.yml",
+    "Change log": "packages/history/CHANGELOG.md",
+    "Code owners": ".github/CODEOWNERS",
+    "Contribution guide": "CONTRIBUTING.md",
+    "Dependency lockfile": "pnpm-lock.yaml",
+    "Formatter configuration": "prettier.config.js",
+    "Licence file": "LICENSE",
+    "Linter configuration": "eslint.config.js",
+    "Readme": "README.md",
+    "Test files": "scripts/pr-checks.test.ts"
+  },
+  "product": "tanstack-start",
+  "ranked": false,
+  "rejected": {},
+  "result": {
+    "axes": {
+      "branching": 96.1,
+      "duplication": 100.0,
+      "fileSize": 100.0,
+      "length": 96.2,
+      "nesting": 100.0,
+      "parameters": 100.0
+    },
+    "lines": 845,
+    "reasons": [],
+    "routines": 77,
+    "score": 98.7
+  },
+  "skipped_headers": [],
+  "source": {
+    "paths": [
+      "packages/react-start/src",
+      "packages/react-start-client/src",
+      "packages/react-start-server/src"
+    ],
+    "repo": "TanStack/router",
+    "revision": "32e6d1dec41625a368fd2f477da6b97c7a04b0aa"
+  },
+  "summary": {
+    "bins": {
+      "branching": [
+        [1, 229],
+        [2, 71],
+        [3, 135],
+        [4, 65],
+        [5, 49],
+        [6, 76],
+        [7, 33],
+        [8, 57],
+        [10, 52],
+        [18, 78]
+      ],
+      "fileSize": [
+        [5, 4],
+        [8, 5],
+        [9, 5],
+        [11, 18],
+        [13, 6],
+        [14, 7],
+        [19, 11],
+        [25, 24],
+        [36, 22],
+        [45, 33],
+        [65, 54],
+        [76, 54],
+        [88, 29],
+        [107, 105],
+        [108, 93],
+        [386, 375]
+      ],
+      "length": [
+        [1, 12],
+        [3, 24],
+        [4, 12],
+        [5, 50],
+        [6, 18],
+        [7, 21],
+        [8, 56],
+        [9, 54],
+        [10, 50],
+        [11, 11],
+        [12, 48],
+        [13, 13],
+        [14, 14],
+        [15, 15],
+        [17, 17],
+        [18, 18],
+        [25, 25],
+        [27, 27],
+        [29, 29],
+        [33, 33],
+        [35, 35],
+        [37, 37],
+        [39, 39],
+        [52, 52],
+        [57, 57],
+        [78, 78]
+      ],
+      "nesting": [
+        [0, 245],
+        [1, 392],
+        [2, 208]
+      ],
+      "parameters": [
+        [0, 253],
+        [1, 503],
+        [2, 89]
+      ]
+    },
+    "duplicateLines": 0,
+    "eligible": 39,
+    "files": 39,
+    "routines": 77
+  },
+  "version": "structure-0.5"
+}

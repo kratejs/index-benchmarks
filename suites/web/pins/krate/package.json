@@ -1,0 +1,1 @@
+{"private":true,"scripts":{"build":"krate build"},"dependencies":{"@krate/core":"0.6.0","@krate/runtime":"0.6.0","preact":"10.29.8"}}

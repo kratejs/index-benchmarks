@@ -1,0 +1,83 @@
+name: Extended browser sweep
+on:
+  workflow_dispatch:
+    inputs:
+      group:
+        description: Coverage to collect
+        type: choice
+        options: [baseline, expansion, networks, both, single]
+        default: both
+      workload:
+        description: Workload for a single job
+        type: choice
+        options: [dashboard, content, commerce, data, dynamic, workspace]
+        default: dashboard
+      profile:
+        description: Configuration for a single job
+        type: choice
+        options: [small-standard-local, small-optimized-local, medium-standard-local, medium-optimized-local, large-standard-local, large-optimized-local, small-standard-broadband, small-standard-mobile, small-standard-constrained]
+        default: small-standard-local
+      architecture:
+        description: Linux runner architecture
+        type: choice
+        options: [x64, arm64]
+        default: x64
+permissions:
+  contents: read
+concurrency:
+  group: extended-browser-sweep-${{ inputs.architecture }}-${{ inputs.group == 'single' && format('{0}-{1}',inputs.workload,inputs.profile) || 'bulk' }}
+  cancel-in-progress: false
+jobs:
+  probe:
+    name: ${{ matrix.task }} / ${{ matrix.profile }}
+    runs-on: ${{ inputs.architecture == 'arm64' && 'ubuntu-24.04-arm' || 'ubuntu-24.04' }}
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        task: ${{ fromJSON(inputs.group == 'single' && format('["{0}"]', inputs.workload) || '["dashboard","content","commerce","data","dynamic","workspace"]') }}
+        profile: ${{ fromJSON(inputs.group == 'single' && format('["{0}"]',inputs.profile) || inputs.group == 'baseline' && '["small-standard-local"]' || inputs.group == 'networks' && '["small-standard-broadband","small-standard-mobile","small-standard-constrained"]' || inputs.group == 'expansion' && '["small-optimized-local","medium-standard-local","medium-optimized-local","large-standard-local","large-optimized-local"]' || '["small-optimized-local","medium-standard-local","medium-optimized-local","large-standard-local","large-optimized-local","small-standard-broadband","small-standard-mobile","small-standard-constrained"]') }}
+    env:
+      WORKLOAD: ${{ matrix.task }}
+      PROFILE: ${{ matrix.profile }}
+      ENGINES: ${{ endsWith(matrix.profile, '-local') && 'chromium firefox webkit' || 'chromium' }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.14'
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24.24.0'
+          package-manager-cache: false
+      - name: Install measurement dependencies
+        timeout-minutes: 25
+        run: |
+          python -m pip install --only-binary=:all: -r tools/requirements.txt
+          python -m playwright install --with-deps $ENGINES
+      - name: Check all seven implementations and replay evidence
+        run: |
+          python -B automation/prepare_linux.py . "$RUNNER_TEMP/collector"
+          cd "$RUNNER_TEMP/collector"
+          IFS=- read -r SCALE TRACK NETWORK <<< "$PROFILE"
+          python -B "$GITHUB_WORKSPACE/automation/sweep_grid.py" "$WORKLOAD" "$GITHUB_WORKSPACE/private-runs/browser" --engines $ENGINES --track "$TRACK" --scale "$SCALE" --network "$NETWORK"
+          cd "$GITHUB_WORKSPACE"
+          python -B automation/export_grid.py private-runs/browser > verified.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: results-${{ matrix.task }}-${{ matrix.profile }}-${{ github.run_attempt }}
+          path: verified.json
+          if-no-files-found: error
+          retention-days: 14
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with:
+          name: evidence-${{ matrix.task }}-${{ matrix.profile }}-${{ github.run_attempt }}
+          path: |
+            private-runs/browser/evidence.zip
+            private-runs/browser/grid/*/build.log
+          retention-days: 7
+          if-no-files-found: warn

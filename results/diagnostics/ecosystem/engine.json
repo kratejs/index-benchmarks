@@ -1,0 +1,113 @@
+{
+  "github": {
+    "artifact": 18266972660,
+    "artifact_digest": "sha256:fb6cc8397f72d108722a6dd85e491ca93206acf5e5e03955884c72144ca96c02",
+    "job": 163486568536,
+    "revision": "5aaf42c6a07fa44f65b945d491f228cbf60ac951",
+    "run": 52815147891
+  },
+  "ranked": false,
+  "result": {
+    "arch": "x86_64",
+    "expected": "1776381",
+    "image": "20261129.29.1",
+    "measurements": [
+      {
+        "block": 1,
+        "process_ms": 31.366918,
+        "tool": "node"
+      },
+      {
+        "block": 1,
+        "process_ms": 10.456258,
+        "tool": "opon"
+      },
+      {
+        "block": 1,
+        "process_ms": 10.851023,
+        "tool": "opon-interpreter"
+      },
+      {
+        "block": 2,
+        "process_ms": 10.249271,
+        "tool": "opon"
+      },
+      {
+        "block": 2,
+        "process_ms": 10.806128,
+        "tool": "opon-interpreter"
+      },
+      {
+        "block": 2,
+        "process_ms": 27.921334,
+        "tool": "node"
+      },
+      {
+        "block": 3,
+        "process_ms": 11.090651,
+        "tool": "opon-interpreter"
+      },
+      {
+        "block": 3,
+        "process_ms": 29.023943,
+        "tool": "node"
+      },
+      {
+        "block": 3,
+        "process_ms": 10.521573,
+        "tool": "opon"
+      },
+      {
+        "block": 4,
+        "process_ms": 10.885392,
+        "tool": "opon-interpreter"
+      },
+      {
+        "block": 4,
+        "process_ms": 10.213977,
+        "tool": "opon"
+      },
+      {
+        "block": 4,
+        "process_ms": 29.615069,
+        "tool": "node"
+      },
+      {
+        "block": 5,
+        "process_ms": 29.209618,
+        "tool": "node"
+      },
+      {
+        "block": 5,
+        "process_ms": 11.032471,
+        "tool": "opon-interpreter"
+      },
+      {
+        "block": 5,
+        "process_ms": 10.242729,
+        "tool": "opon"
+      },
+      {
+        "block": 6,
+        "process_ms": 10.173955,
+        "tool": "opon"
+      },
+      {
+        "block": 6,
+        "process_ms": 31.62407,
+        "tool": "node"
+      },
+      {
+        "block": 6,
+        "process_ms": 10.862633,
+        "tool": "opon-interpreter"
+      }
+    ],
+    "node": "v24.24.0",
+    "opon": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+    "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+    "ranked": false,
+    "revision": "5aaf42c6a07fa44f65b945d491f228cbf60ac951",
+    "workload": "JSON roundtrip, cold CLI including process startup"
+  }
+}

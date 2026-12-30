@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+private-runs/
+reports/
+*.log
+.env
+.env.*
+
+# Cloudflare Pages build and local runtime
+/dist/
+/.wrangler/
+
+tools/renderer/.krate/
+tools/renderer/src/krate-env.d.ts

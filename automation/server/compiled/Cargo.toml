@@ -1,0 +1,11 @@
+[package]
+name = "records"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+actix-web = { version = "=4.25.2", default-features = false, features = ["macros"] }
+axum = { version = "=0.8.9", default-features = false, features = ["http1", "tokio", "json"] }
+tokio = { version = "=1.55.1", features = ["macros", "rt", "net"] }
+serde = { version = "=1.0.230", features = ["derive"] }

@@ -1,0 +1,344 @@
+{
+  "architecture": "AMD64",
+  "github": {
+    "artifact": 18277899731,
+    "artifact_digest": "sha256:b70067f718c75fa6ee0152c06e780de34e84c9c603cb26050e4a434d1a8cd7cd",
+    "job": 163583987915,
+    "revision": "bef17b3b2cc76beee0dbbd62f5e14e09338f07b1",
+    "run": 52843827032
+  },
+  "os": "Windows",
+  "reports": {
+    "bun": {
+      "tests": {
+        "Abort signal": [
+          "pass",
+          "pass"
+        ],
+        "Array flattening": [
+          "pass",
+          "pass"
+        ],
+        "Array grouping": [
+          "pass",
+          "pass"
+        ],
+        "Array mapping": [
+          "pass",
+          "pass"
+        ],
+        "Big integers": [
+          "pass",
+          "pass"
+        ],
+        "DataView byte order": [
+          "pass",
+          "pass"
+        ],
+        "Date UTC formatting": [
+          "pass",
+          "pass"
+        ],
+        "Destructuring defaults": [
+          "pass",
+          "pass"
+        ],
+        "Error causes": [
+          "pass",
+          "pass"
+        ],
+        "Generators": [
+          "pass",
+          "pass"
+        ],
+        "Grapheme segmentation": [
+          "pass",
+          "pass"
+        ],
+        "Iterator helpers": [
+          "pass",
+          "pass"
+        ],
+        "JSON reviver": [
+          "pass",
+          "pass"
+        ],
+        "Locale number formatting": [
+          "pass",
+          "pass"
+        ],
+        "Map keys": [
+          "pass",
+          "pass"
+        ],
+        "Named capture groups": [
+          "pass",
+          "pass"
+        ],
+        "Non-mutating sort": [
+          "pass",
+          "pass"
+        ],
+        "Object rest": [
+          "pass",
+          "pass"
+        ],
+        "Optional chaining": [
+          "pass",
+          "pass"
+        ],
+        "Private class fields": [
+          "pass",
+          "pass"
+        ],
+        "Promise resolvers": [
+          "pass",
+          "pass"
+        ],
+        "Proxy getter": [
+          "pass",
+          "pass"
+        ],
+        "Query parameter encoding": [
+          "pass",
+          "pass"
+        ],
+        "Reflect apply": [
+          "pass",
+          "pass"
+        ],
+        "Regex lookbehind": [
+          "pass",
+          "pass"
+        ],
+        "Resizable buffers": [
+          "pass",
+          "pass"
+        ],
+        "Set deduplication": [
+          "pass",
+          "pass"
+        ],
+        "Set intersection": [
+          "pass",
+          "pass"
+        ],
+        "Stable sort": [
+          "pass",
+          "pass"
+        ],
+        "Stream reader": [
+          "pass",
+          "pass"
+        ],
+        "String replacement": [
+          "pass",
+          "pass"
+        ],
+        "Structured clone": [
+          "pass",
+          "pass"
+        ],
+        "Symbol keys": [
+          "pass",
+          "pass"
+        ],
+        "Typed arrays": [
+          "pass",
+          "pass"
+        ],
+        "URL parsing": [
+          "pass",
+          "pass"
+        ],
+        "UTF-8 encoding": [
+          "pass",
+          "pass"
+        ],
+        "Unicode normalization": [
+          "pass",
+          "pass"
+        ],
+        "Unicode property matching": [
+          "pass",
+          "pass"
+        ],
+        "Weak collections": [
+          "pass",
+          "pass"
+        ],
+        "WebAssembly validation": [
+          "pass",
+          "pass"
+        ]
+      },
+      "version": "1.5.0"
+    },
+    "deno": {
+      "tests": {
+        "Abort signal": [
+          "pass",
+          "pass"
+        ],
+        "Array flattening": [
+          "pass",
+          "pass"
+        ],
+        "Array grouping": [
+          "pass",
+          "pass"
+        ],
+        "Array mapping": [
+          "pass",
+          "pass"
+        ],
+        "Big integers": [
+          "pass",
+          "pass"
+        ],
+        "DataView byte order": [
+          "pass",
+          "pass"
+        ],
+        "Date UTC formatting": [
+          "pass",
+          "pass"
+        ],
+        "Destructuring defaults": [
+          "pass",
+          "pass"
+        ],
+        "Error causes": [
+          "pass",
+          "pass"
+        ],
+        "Generators": [
+          "pass",
+          "pass"
+        ],
+        "Grapheme segmentation": [
+          "pass",
+          "pass"
+        ],
+        "Iterator helpers": [
+          "pass",
+          "pass"
+        ],
+        "JSON reviver": [
+          "pass",
+          "pass"
+        ],
+        "Locale number formatting": [
+          "pass",
+          "pass"
+        ],
+        "Map keys": [
+          "pass",
+          "pass"
+        ],
+        "Named capture groups": [
+          "pass",
+          "pass"
+        ],
+        "Non-mutating sort": [
+          "pass",
+          "pass"
+        ],
+        "Object rest": [
+          "pass",
+          "pass"
+        ],
+        "Optional chaining": [
+          "pass",
+          "pass"
+        ],
+        "Private class fields": [
+          "pass",
+          "pass"
+        ],
+        "Promise resolvers": [
+          "pass",
+          "pass"
+        ],
+        "Proxy getter": [
+          "pass",
+          "pass"
+        ],
+        "Query parameter encoding": [
+          "pass",
+          "pass"
+        ],
+        "Reflect apply": [
+          "pass",
+          "pass"
+        ],
+        "Regex lookbehind": [
+          "pass",
+          "pass"
+        ],
+        "Resizable buffers": [
+          "pass",
+          "pass"
+        ],
+        "Set deduplication": [
+          "pass",
+          "pass"
+        ],
+        "Set intersection": [
+          "pass",
+          "pass"
+        ],
+        "Stable sort": [
+          "pass",
+          "pass"
+        ],
+        "Stream reader": [
+          "pass",
+          "pass"
+        ],
+        "String replacement": [
+          "pass",
+          "pass"
+        ],
+        "Structured clone": [
+          "pass",
+          "pass"
+        ],
+        "Symbol keys": [
+          "pass",
+          "pass"
+        ],
+        "Typed arrays": [
+          "pass",
+          "pass"
+        ],
+        "URL parsing": [
+          "pass",
+          "pass"
+        ],
+        "UTF-8 encoding": [
+          "pass",
+          "pass"
+        ],
+        "Unicode normalization": [
+          "pass",
+          "pass"
+        ],
+        "Unicode property matching": [
+          "pass",
+          "pass"
+        ],
+        "Weak collections": [
+          "pass",
+          "pass"
+        ],
+        "WebAssembly validation": [
+          "pass",
+          "pass"
+        ]
+      },
+      "version": "2.9.10"
+    }
+  },
+  "revision": "bef17b3b2cc76beee0dbbd62f5e14e09338f07b1"
+}

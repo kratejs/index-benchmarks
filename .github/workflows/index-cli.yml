@@ -1,0 +1,44 @@
+name: Portable CLI diagnostics
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: cli-diagnostics
+  cancel-in-progress: false
+env:
+  CARGO_INCREMENTAL: '0'
+  CARGO_PROFILE_DEV_DEBUG: '0'
+  CARGO_PROFILE_RELEASE_DEBUG: '0'
+
+jobs:
+  engine:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: kratejs/opon
+          ref: 1afc85aa53c4002c6ee5ad22c98072c0c5811ce7
+          path: opon
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24.24.0'
+          package-manager-cache: false
+      - name: Build Opon
+        working-directory: opon
+        run: cargo build --locked --release -p opon-cli
+      - name: Verify 128 fresh processes against independent outputs
+        run: python3 -B automation/cli_matrix.py
+        env:
+          DENO_NO_UPDATE_CHECK: '1'
+          BUN_DISABLE_TELEMETRY: '1'
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: cli-matrix-unranked
+          path: cli-matrix.json
+          retention-days: 14

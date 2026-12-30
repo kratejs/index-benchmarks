@@ -1,0 +1,137 @@
+{
+  "github": {
+    "artifact": 18273098927,
+    "artifact_digest": "sha256:be877cb2772f3ff88a50edee472da808e36824baade2ad1e045d80f3ef920fa6",
+    "job": 163544113394,
+    "revision": "a6505a0ff9e74f0fe76a1efc8d0742ce871b9bca",
+    "run": 52832091206
+  },
+  "lock": "fe104a4ebeff452a11ec29cf6318ab5ea6ed5aeb26ba8680c3e4d7686c64103b",
+  "node": "v24.24.0",
+  "reports": {
+    "express": {
+      "tests": {
+        "CORS preflight": [
+          "pass",
+          "pass"
+        ],
+        "Cross-origin requests": [
+          "pass",
+          "pass"
+        ],
+        "Custom status codes": [
+          "pass",
+          "pass"
+        ],
+        "JSON request binding": [
+          "pass",
+          "pass"
+        ],
+        "JSON response helper": [
+          "pass",
+          "pass"
+        ],
+        "MIME sniffing protection": [
+          "pass",
+          "pass"
+        ],
+        "Query decoding": [
+          "pass",
+          "pass"
+        ],
+        "Route parameters": [
+          "pass",
+          "pass"
+        ],
+        "Unmatched route returns 404": [
+          "pass",
+          "pass"
+        ]
+      },
+      "version": "5.3.0"
+    },
+    "fastify": {
+      "tests": {
+        "CORS preflight": [
+          "pass",
+          "pass"
+        ],
+        "Cross-origin requests": [
+          "pass",
+          "pass"
+        ],
+        "Custom status codes": [
+          "pass",
+          "pass"
+        ],
+        "JSON request binding": [
+          "pass",
+          "pass"
+        ],
+        "JSON response helper": [
+          "pass",
+          "pass"
+        ],
+        "MIME sniffing protection": [
+          "pass",
+          "pass"
+        ],
+        "Query decoding": [
+          "pass",
+          "pass"
+        ],
+        "Route parameters": [
+          "pass",
+          "pass"
+        ],
+        "Unmatched route returns 404": [
+          "pass",
+          "pass"
+        ]
+      },
+      "version": "5.12.10"
+    },
+    "hono": {
+      "tests": {
+        "CORS preflight": [
+          "pass",
+          "pass"
+        ],
+        "Cross-origin requests": [
+          "pass",
+          "pass"
+        ],
+        "Custom status codes": [
+          "pass",
+          "pass"
+        ],
+        "JSON request binding": [
+          "pass",
+          "pass"
+        ],
+        "JSON response helper": [
+          "pass",
+          "pass"
+        ],
+        "MIME sniffing protection": [
+          "pass",
+          "pass"
+        ],
+        "Query decoding": [
+          "pass",
+          "pass"
+        ],
+        "Route parameters": [
+          "pass",
+          "pass"
+        ],
+        "Unmatched route returns 404": [
+          "pass",
+          "pass"
+        ]
+      },
+      "version": "5.0.7"
+    }
+  },
+  "revision": "a6505a0ff9e74f0fe76a1efc8d0742ce871b9bca"
+}

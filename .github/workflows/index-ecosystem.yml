@@ -1,0 +1,122 @@
+name: Build, engine and desktop checks
+on:
+  schedule:
+    - cron: '43 4 * * 3'
+  workflow_dispatch:
+    inputs:
+      suite:
+        type: choice
+        description: Diagnostic suite
+        options: [all, engine, desktop, builds]
+        default: all
+
+permissions:
+  contents: read
+concurrency:
+  group: ecosystem-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  CARGO_INCREMENTAL: '0'
+  CARGO_PROFILE_DEV_DEBUG: '0'
+  CARGO_PROFILE_RELEASE_DEBUG: '0'
+
+jobs:
+  engine:
+    if: github.event_name == 'schedule' || inputs.suite == 'all' || inputs.suite == 'engine'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: kratejs/opon
+          ref: 1afc85aa53c4002c6ee5ad22c98072c0c5811ce7
+          path: opon
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24.24.0'
+          package-manager-cache: false
+      - name: Build Opon
+        working-directory: opon
+        run: cargo build --locked --release -p opon-cli
+      - name: Check execution modes and cold CLI probes
+        run: python3 automation/engine.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: engine-unranked
+          path: engine.json
+          retention-days: 7
+  desktop:
+    if: github.event_name == 'schedule' || inputs.suite == 'all' || inputs.suite == 'desktop'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    env:
+      KRATE_REF: 63d9ea1117201055b5e7b4374b80e627dddd43f1
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: kratejs/krate
+          ref: ${{ env.KRATE_REF }}
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24.24.0'
+          package-manager-cache: false
+      - name: Set up isolated virtual display and toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-0 libxkbcommon-x11-0 libx11-xcb1 libxi6 libxcursor1 dbus-daemon xvfb xauth openbox xdotool fonts-noto-color-emoji
+          npm install -g pnpm@11.9.0
+      - name: Build the pinned desktop fixture
+        run: |
+          pnpm install --frozen-lockfile --ignore-scripts
+          pnpm -r --filter '@krate/core...' --filter '@krate/runtime...' --filter '@krate/app...' build
+          cargo build --locked -p krate-cli -p krate-native-shell
+      - name: Test CPU presentation and system WebView
+        run: |
+          set -uo pipefail
+          result=0
+          for backend in 'native cpu' 'webview system'; do
+            read -r renderer window <<< "$backend"
+            crates/krate-native-platform/tests/on-display.sh dbus-run-session -- \
+              python3 crates/krate-native-shell/tools/bench/desktop.py --bin target/debug \
+              --renderer "$renderer" --window "$window" --sha "$KRATE_REF" \
+              --out "probes/$renderer-$window.json" || result=1
+          done
+          exit "$result"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with:
+          name: linux-desktop-unranked
+          path: probes/*.json
+          retention-days: 7
+          if-no-files-found: warn
+  builds:
+    if: github.event_name == 'schedule' || inputs.suite == 'all' || inputs.suite == 'builds'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24.24.0'
+          package-manager-cache: false
+      - name: Check static packaging on one host and verify the corpus
+        run: |
+          python3 -B -m automation.builds private-runs/builds
+          python3 -B -m automation.builds private-runs/builds/builds.json --verify
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with:
+          name: static-packaging-unranked
+          path: |
+            private-runs/builds/builds.json
+            private-runs/builds/*.log
+          retention-days: 7
+          if-no-files-found: warn

@@ -1,0 +1,128 @@
+{
+  "details_sha256": "348f8cd3448c0fd721d2082e54ef384d988637aa2c7b09f3d221d942c5d0c804",
+  "example": {
+    "axis": "fileSize",
+    "lines": 65,
+    "path": "crates/krate-native-platform/src/win/webview.rs",
+    "start": 566,
+    "value": 698
+  },
+  "github": {
+    "artifact": 18274413910,
+    "artifact_digest": "sha256:5a52dab4dd861c11bc57d999a4a53a3d16e0b5e0c04f01c01ad9a1966439deb2",
+    "job": 163541589431,
+    "revision": "685b9c11c2175e1e4da2910128efe7e1219aa6db",
+    "run": 52831341742
+  },
+  "index_weight": 0,
+  "languages": {
+    "rust": 2
+  },
+  "practices": {
+    "CI configuration": ".github/workflows/ci.yml",
+    "Change log": "CHANGELOG.md",
+    "Contribution guide": "CONTRIBUTING.md",
+    "Dependency lockfile": "Cargo.lock",
+    "Licence file": "LICENSE",
+    "Readme": "README.md",
+    "Security policy": "SECURITY.md",
+    "Test files": "scripts/ci-scope.test.mjs"
+  },
+  "product": "krate-webview",
+  "ranked": false,
+  "rejected": {},
+  "result": {
+    "axes": {
+      "branching": 99.5,
+      "duplication": 100.0,
+      "fileSize": 64.3,
+      "length": 98.8,
+      "nesting": 100.0,
+      "parameters": 98.9
+    },
+    "lines": 1146,
+    "reasons": [],
+    "routines": 155,
+    "score": 93.6
+  },
+  "skipped_headers": [],
+  "source": {
+    "paths": [
+      "crates/krate-native-platform/src/mac/webview.rs",
+      "crates/krate-native-platform/src/win/webview.rs"
+    ],
+    "repo": "kratejs/krate",
+    "revision": "63d9ea1117201055b5e7b4374b80e627dddd43f1"
+  },
+  "summary": {
+    "bins": {
+      "branching": [
+        [1, 357],
+        [2, 203],
+        [3, 181],
+        [4, 127],
+        [5, 94],
+        [6, 32],
+        [7, 22],
+        [8, 33],
+        [10, 45],
+        [11, 22],
+        [12, 30]
+      ],
+      "fileSize": [
+        [584, 395],
+        [698, 751]
+      ],
+      "length": [
+        [1, 61],
+        [3, 33],
+        [4, 68],
+        [5, 45],
+        [6, 24],
+        [7, 77],
+        [8, 72],
+        [9, 9],
+        [11, 11],
+        [12, 12],
+        [13, 39],
+        [14, 28],
+        [15, 30],
+        [17, 17],
+        [18, 36],
+        [19, 57],
+        [20, 40],
+        [21, 21],
+        [22, 88],
+        [23, 23],
+        [24, 24],
+        [25, 25],
+        [30, 30],
+        [32, 32],
+        [33, 33],
+        [45, 45],
+        [49, 49],
+        [52, 52],
+        [65, 65]
+      ],
+      "nesting": [
+        [0, 358],
+        [1, 581],
+        [2, 140],
+        [3, 67]
+      ],
+      "parameters": [
+        [0, 109],
+        [1, 460],
+        [2, 165],
+        [3, 212],
+        [4, 120],
+        [5, 80]
+      ]
+    },
+    "duplicateLines": 0,
+    "eligible": 2,
+    "files": 2,
+    "routines": 155
+  },
+  "version": "structure-0.5"
+}

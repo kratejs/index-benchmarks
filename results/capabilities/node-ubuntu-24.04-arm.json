@@ -1,0 +1,179 @@
+{
+  "architecture": "aarch64",
+  "github": {
+    "artifact": 18273801509,
+    "artifact_digest": "sha256:7ea3217370021411fe8d46c12b63411ec8a5e97337655a2715d1572ac9e5f5a7",
+    "job": 163540093593,
+    "revision": "3b518ff9ea8baad316277207c7c94ee0af4adc93",
+    "run": 52830898947
+  },
+  "os": "Linux",
+  "reports": {
+    "node-js": {
+      "tests": {
+        "Abort signal": [
+          "pass",
+          "pass"
+        ],
+        "Array flattening": [
+          "pass",
+          "pass"
+        ],
+        "Array grouping": [
+          "pass",
+          "pass"
+        ],
+        "Array mapping": [
+          "pass",
+          "pass"
+        ],
+        "Big integers": [
+          "pass",
+          "pass"
+        ],
+        "DataView byte order": [
+          "pass",
+          "pass"
+        ],
+        "Date UTC formatting": [
+          "pass",
+          "pass"
+        ],
+        "Destructuring defaults": [
+          "pass",
+          "pass"
+        ],
+        "Error causes": [
+          "pass",
+          "pass"
+        ],
+        "Generators": [
+          "pass",
+          "pass"
+        ],
+        "Grapheme segmentation": [
+          "pass",
+          "pass"
+        ],
+        "Iterator helpers": [
+          "pass",
+          "pass"
+        ],
+        "JSON reviver": [
+          "pass",
+          "pass"
+        ],
+        "Locale number formatting": [
+          "pass",
+          "pass"
+        ],
+        "Map keys": [
+          "pass",
+          "pass"
+        ],
+        "Named capture groups": [
+          "pass",
+          "pass"
+        ],
+        "Non-mutating sort": [
+          "pass",
+          "pass"
+        ],
+        "Object rest": [
+          "pass",
+          "pass"
+        ],
+        "Optional chaining": [
+          "pass",
+          "pass"
+        ],
+        "Private class fields": [
+          "pass",
+          "pass"
+        ],
+        "Promise resolvers": [
+          "pass",
+          "pass"
+        ],
+        "Proxy getter": [
+          "pass",
+          "pass"
+        ],
+        "Query parameter encoding": [
+          "pass",
+          "pass"
+        ],
+        "Reflect apply": [
+          "pass",
+          "pass"
+        ],
+        "Regex lookbehind": [
+          "pass",
+          "pass"
+        ],
+        "Resizable buffers": [
+          "pass",
+          "pass"
+        ],
+        "Set deduplication": [
+          "pass",
+          "pass"
+        ],
+        "Set intersection": [
+          "pass",
+          "pass"
+        ],
+        "Stable sort": [
+          "pass",
+          "pass"
+        ],
+        "Stream reader": [
+          "pass",
+          "pass"
+        ],
+        "String replacement": [
+          "pass",
+          "pass"
+        ],
+        "Structured clone": [
+          "pass",
+          "pass"
+        ],
+        "Symbol keys": [
+          "pass",
+          "pass"
+        ],
+        "Typed arrays": [
+          "pass",
+          "pass"
+        ],
+        "URL parsing": [
+          "pass",
+          "pass"
+        ],
+        "UTF-8 encoding": [
+          "pass",
+          "pass"
+        ],
+        "Unicode normalization": [
+          "pass",
+          "pass"
+        ],
+        "Unicode property matching": [
+          "pass",
+          "pass"
+        ],
+        "Weak collections": [
+          "pass",
+          "pass"
+        ],
+        "WebAssembly validation": [
+          "pass",
+          "pass"
+        ]
+      },
+      "version": "v24.24.0"
+    }
+  },
+  "revision": "3b518ff9ea8baad316277207c7c94ee0af4adc93"
+}

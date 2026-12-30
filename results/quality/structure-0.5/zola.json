@@ -1,0 +1,173 @@
+{
+  "details_sha256": "fb556582e125fb1b1abee0288d21a67d4eb69348c60f7fbf5346b837a0bfd394",
+  "example": {
+    "axis": "branching",
+    "lines": 147,
+    "path": "components/site/src/lib.rs",
+    "start": 188,
+    "value": 34
+  },
+  "github": {
+    "artifact": 18275200572,
+    "artifact_digest": "sha256:e0da0447eacca6c53b5f2f88c23e3e7436e563009941d3c67ad335306d819b23",
+    "job": 163541596794,
+    "revision": "685b9c11c2175e1e4da2910128efe7e1219aa6db",
+    "run": 52831341742
+  },
+  "index_weight": 0,
+  "languages": {
+    "rust": 25
+  },
+  "practices": {
+    "CI configuration": ".github/workflows/docs.yml",
+    "Change log": "CHANGELOG.md",
+    "Contribution guide": "CONTRIBUTING.md",
+    "Dependency lockfile": "Cargo.lock",
+    "Formatter configuration": "rustfmt.toml",
+    "Licence file": "LICENSE",
+    "Readme": "README.md",
+    "Test files": "components/site/tests/site.rs"
+  },
+  "product": "zola",
+  "ranked": false,
+  "rejected": {},
+  "result": {
+    "axes": {
+      "branching": 88.9,
+      "duplication": 100.0,
+      "fileSize": 90.9,
+      "length": 90.1,
+      "nesting": 94.9,
+      "parameters": 98.8
+    },
+    "lines": 3089,
+    "reasons": [],
+    "routines": 274,
+    "score": 93.9
+  },
+  "skipped_headers": [],
+  "source": {
+    "paths": [
+      "components/site/src",
+      "components/content/src"
+    ],
+    "repo": "getzola/zola",
+    "revision": "5c8edb342d2e736b6aad12aaa5492b043beb1c8e"
+  },
+  "summary": {
+    "bins": {
+      "branching": [
+        [1, 750],
+        [2, 353],
+        [3, 252],
+        [4, 208],
+        [5, 344],
+        [6, 97],
+        [7, 65],
+        [8, 86],
+        [9, 157],
+        [10, 100],
+        [12, 81],
+        [15, 112],
+        [16, 72],
+        [18, 90],
+        [21, 71],
+        [25, 104],
+        [34, 147]
+      ],
+      "fileSize": [
+        [14, 11],
+        [40, 38],
+        [53, 41],
+        [56, 53],
+        [73, 67],
+        [75, 67],
+        [78, 114],
+        [84, 81],
+        [102, 100],
+        [118, 92],
+        [123, 108],
+        [124, 78],
+        [140, 210],
+        [141, 107],
+        [171, 135],
+        [187, 102],
+        [233, 245],
+        [406, 389],
+        [490, 439],
+        [649, 612]
+      ],
+      "length": [
+        [1, 90],
+        [3, 138],
+        [4, 56],
+        [5, 45],
+        [6, 24],
+        [7, 63],
+        [8, 48],
+        [9, 63],
+        [10, 70],
+        [11, 77],
+        [12, 24],
+        [13, 91],
+        [14, 14],
+        [15, 45],
+        [16, 64],
+        [17, 17],
+        [18, 36],
+        [19, 76],
+        [20, 60],
+        [21, 63],
+        [23, 69],
+        [24, 72],
+        [25, 25],
+        [26, 78],
+        [27, 54],
+        [28, 56],
+        [31, 62],
+        [32, 64],
+        [33, 33],
+        [34, 170],
+        [35, 70],
+        [36, 36],
+        [37, 74],
+        [38, 76],
+        [40, 40],
+        [46, 46],
+        [47, 47],
+        [52, 104],
+        [53, 53],
+        [60, 60],
+        [62, 62],
+        [71, 71],
+        [72, 72],
+        [90, 180],
+        [104, 104],
+        [147, 147]
+      ],
+      "nesting": [
+        [0, 758],
+        [1, 689],
+        [2, 525],
+        [3, 474],
+        [4, 499],
+        [5, 144]
+      ],
+      "parameters": [
+        [0, 675],
+        [1, 1182],
+        [2, 657],
+        [3, 327],
+        [4, 127],
+        [5, 21],
+        [6, 53],
+        [7, 47]
+      ]
+    },
+    "duplicateLines": 0,
+    "eligible": 25,
+    "files": 25,
+    "routines": 274
+  },
+  "version": "structure-0.5"
+}

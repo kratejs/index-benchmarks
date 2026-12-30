@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Framework benchmarks · Web Analysis</title>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="lab.css">
+</head>
+<body>
+  <header><div class="wrap navigation">
+    <a class="brand" href="index.html">Web Analysis</a>
+    <nav aria-label="On this page">
+      <a href="#study">Study</a><a href="#suite">Test suite</a><a href="#evidence">Evidence</a>
+      <button id="theme" aria-label="Toggle theme"></button>
+    </nav>
+  </div></header>
+  <main class="wrap">
+    <section id="study">
+      <div class="eyebrow"><span class="signal"></span><span id="status">Experimental</span><span id="date"></span></div>
+      <h1 id="title">Framework benchmarks</h1>
+      <p class="intro" id="environment"></p>
+      <p class="muted" id="disclosure"></p>
+      <noscript>This report requires JavaScript for interactive comparison.</noscript>
+      <div id="unranked" hidden></div>
+      <div id="measured" hidden>
+        <div class="layout">
+          <section class="ranking">
+            <div class="title"><h2>Study results</h2><span id="sample"></span></div>
+            <p id="rank-note" class="muted"></p>
+            <div class="table-wrap"><table id="ranked"></table></div>
+            <div class="key"><span><i class="point-key"></i>Study Index</span><span><i class="range-key"></i>95% interval</span></div>
+          </section>
+          <section class="contrast">
+            <div class="title"><h2>Where the difference comes from</h2></div>
+            <div class="selects">
+              <select id="left" aria-label="First framework"></select>
+              <button id="swap" title="Swap frameworks" aria-label="Swap frameworks">⇄</button>
+              <select id="right" aria-label="Second framework"></select>
+            </div>
+            <div id="summary" aria-live="polite"></div>
+            <div id="contributions"></div>
+            <p class="muted" id="interpretation"></p>
+          </section>
+        </div>
+        <details id="weighting" open>
+          <summary>How much do the weights matter?</summary>
+          <p class="muted">Sliders split 100% in proportion to their values. The preview recalculates the difference and uncertainty for your weights using the same paired samples. The study above stays fixed.</p>
+          <div class="presets" id="presets"></div>
+          <div class="layout">
+            <div class="sliders" id="sliders"></div>
+            <div><div class="title"><h3>Personal comparison</h3><span>Change from study</span></div><div id="preview" aria-live="polite"></div></div>
+          </div>
+          <div id="preview-gap" role="status"></div>
+          <div id="sensitivity" role="status"></div>
+          <details><summary>Compare weighting choices</summary>
+            <p class="muted">These are point estimates. Removing a category redistributes its share among the other categories. Select a preset above to recalculate its uncertainty.</p>
+            <div class="table-wrap"><table id="alternatives"></table></div>
+          </details>
+          <div class="actions"><button id="weights">Download weights</button><button id="reset">Reset weights</button></div>
+        </details>
+        <details>
+          <summary>Measurements and uncertainty</summary>
+          <p class="muted" id="methods"></p>
+          <div class="table-wrap"><table id="metrics"></table></div>
+          <h3>Pairwise evidence</h3>
+          <p class="muted">The pair bootstrap shows the middle 95% of resampled differences. With few observations this can be too narrow. The conclusion uses the wider simultaneous band for all framework pairs.</p>
+          <div class="table-wrap"><table id="pairwise"></table></div>
+          <p class="muted" id="effect-size"></p>
+          <h3>Category differences</h3>
+          <p class="muted">The contribution is the difference multiplied by the study weight. Intervals are in unweighted category points. The simultaneous band considers every category and framework pair together.</p>
+          <div class="table-wrap"><table id="category-evidence"></table></div>
+          <h3>Ranking stability</h3><div class="table-wrap"><table id="stability"></table></div>
+          <h3>Correlated measurements</h3>
+          <p class="muted">Spearman correlations use one mean per eligible framework. Strong relationships are a reason to inspect the weights. They cannot establish causation.</p>
+          <div id="correlation"></div>
+        </details>
+      </div>
+    </section>
+    <section id="suite">
+      <div class="eyebrow">Web suite <span id="version"></span></div>
+      <h2>Plan a new comparison</h2>
+      <p>Choose a workload to generate a local command. Standard and optimized builds have separate results. A full Framework Index requires coverage of all six workloads.</p>
+      <div class="tabs" id="workloads"></div>
+      <div id="config">
+        <div class="choices">
+          <label>Implementation<select id="track"></select></label>
+          <label>Scale<select id="scale"></select></label>
+          <label>Network<select id="network"></select></label>
+          <label>Browser<select id="engine"></select></label>
+          <label>Run length<select id="run-mode"><option value="smoke">Short check</option><option value="full">Full turn</option></select></label>
+        </div>
+        <p id="task"></p>
+        <p class="muted" id="journey"></p>
+        <fieldset><legend>Frameworks</legend><div id="frameworks"></div></fieldset>
+        <div class="command"><code id="command"></code><button id="copy">Copy</button></div>
+        <p class="muted" id="description"></p>
+        <details><summary>Scoring and coverage</summary><div id="rules"></div></details>
+      </div>
+    </section>
+    <section id="evidence">
+      <div class="eyebrow">Provenance</div>
+      <h2>Evidence and review</h2>
+      <p id="provenance"></p>
+      <div id="checks"></div>
+      <details id="instrument" hidden>
+        <summary>Instrument diagnostics</summary>
+        <p class="muted">Each row is one framework turn. The presentation time is a browser proxy. The observer sees the page change and waits for a rendering opportunity. It cannot see the physical display.</p>
+        <div class="table-wrap"><table id="readings"></table></div>
+      </details>
+      <div class="actions"><button id="bundle" hidden>Download reproduction ZIP</button><button id="json">Download study JSON</button><button id="csv">Download measurements CSV</button></div>
+      <p class="muted" id="pin"></p>
+      <p class="muted" id="package-pin" hidden></p>
+    </section>
+  </main>
+  <footer class="wrap">Web Analysis · Framework benchmarks</footer>
+  <script src="lab-data.js"></script>
+  <script src="lab.js"></script>
+</body>
+</html>

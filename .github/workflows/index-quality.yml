@@ -1,0 +1,48 @@
+name: Source structure pilot
+on:
+  workflow_dispatch:
+    inputs:
+      product:
+        description: Source component to inspect
+        type: choice
+        default: all
+        options: [all, actix-web, angular, astro, avalonia, axum, boa, bun, deno, electron, eleventy, elysia, express, fastify, flutter, fresh, gatsby, gin, go-net-http, hermes, hono, hugo, javascriptcore, jerryscript, krate, krate-native-cpu, krate-native-gpui, krate-webview, next-js, node-js, nuxt, opon, qt, quickjs, quickjs-ng, qwik-city, react-native-windows, react-router, remix, slint, solidstart, spidermonkey, sveltekit, tanstack-start, tauri, v8, vite-react, wails, zola]
+permissions:
+  contents: read
+concurrency:
+  group: source-structure-${{ inputs.product }}
+  cancel-in-progress: false
+jobs:
+  scan:
+    name: ${{ matrix.product }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix:
+        product: ${{ fromJSON(inputs.product == 'all' && '["actix-web","angular","astro","avalonia","axum","boa","bun","deno","electron","eleventy","elysia","express","fastify","flutter","fresh","gatsby","gin","go-net-http","hermes","hono","hugo","javascriptcore","jerryscript","krate","krate-native-cpu","krate-native-gpui","krate-webview","next-js","node-js","nuxt","opon","qt","quickjs","quickjs-ng","qwik-city","react-native-windows","react-router","remix","slint","solidstart","spidermonkey","sveltekit","tanstack-start","tauri","v8","vite-react","wails","zola"]' || format('["{0}"]', inputs.product)) }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Check language support and reproducible scoring
+        run: |
+          python -m pip install --only-binary=:all: -r automation/quality/requirements.txt
+          python -B -m unittest automation.quality.fixtures tests.test_structure tests.test_extended
+      - name: Inspect pinned source without executing it
+        env:
+          PRODUCT: ${{ matrix.product }}
+          GIT_TERMINAL_PROMPT: 0
+        run: python -B -m automation.quality.scan "$PRODUCT"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: structure-${{ matrix.product }}-${{ github.run_attempt }}
+          path: |
+            quality.json
+            functions.json
+          if-no-files-found: error
+          retention-days: 14

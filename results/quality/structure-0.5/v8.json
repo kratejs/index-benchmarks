@@ -1,0 +1,134 @@
+{
+  "details_sha256": "261473dfda3b879738d6c875fd928bde94ac0d48f32e523750356f1503850a4e",
+  "example": null,
+  "github": {
+    "artifact": 18275605091,
+    "artifact_digest": "sha256:b8ec5efc7a6e6107a23d4580bfdeddbbb8b3405b9f9166b004ee011475e17672",
+    "job": 163541596022,
+    "revision": "685b9c11c2175e1e4da2910128efe7e1219aa6db",
+    "run": 52831341742
+  },
+  "index_weight": 0,
+  "languages": {
+    "cpp": 7
+  },
+  "practices": {
+    "Dependency lockfile": "tools/package-lock.json",
+    "Formatter configuration": ".clang-format",
+    "Licence file": "LICENSE",
+    "Linter configuration": ".clang-tidy",
+    "Readme": "README.md",
+    "Security policy": "SECURITY.md",
+    "Test files": "tools/mb/mb_test.py"
+  },
+  "product": "v8",
+  "ranked": false,
+  "rejected": {
+    "src/interpreter/bytecode-array-builder.cc": "parse",
+    "src/interpreter/bytecode-array-iterator.cc": "parse",
+    "src/interpreter/bytecode-array-writer.cc": "parse",
+    "src/interpreter/bytecode-decoder.cc": "parse",
+    "src/interpreter/bytecode-flags-and-tokens.cc": "parse",
+    "src/interpreter/bytecode-generator.cc": "parse",
+    "src/interpreter/bytecode-operands.cc": "parse",
+    "src/interpreter/bytecodes.cc": "parse",
+    "src/interpreter/constant-array-builder.cc": "parse",
+    "src/interpreter/handler-table-builder.cc": "parse",
+    "src/interpreter/interpreter-assembler.cc": "parse",
+    "src/interpreter/interpreter-generator-tsa.cc": "parse",
+    "src/interpreter/interpreter-generator.cc": "parse",
+    "src/interpreter/interpreter-intrinsics-generator.cc": "parse",
+    "src/interpreter/interpreter-intrinsics.cc": "parse",
+    "src/interpreter/interpreter.cc": "parse",
+    "src/interpreter/prototype-assignment-sequence-builder.cc": "parse"
+  },
+  "result": {
+    "axes": {
+      "branching": 100.0,
+      "duplication": 100.0,
+      "fileSize": 93.9,
+      "length": 100.0,
+      "nesting": 98.5,
+      "parameters": 99.4
+    },
+    "lines": 732,
+    "reasons": [
+      "Fewer than 95% of eligible files parsed"
+    ],
+    "routines": 104,
+    "score": null
+  },
+  "skipped_headers": [],
+  "source": {
+    "paths": [
+      "src/interpreter"
+    ],
+    "repo": "v8/v8",
+    "revision": "fa0744ece13fbbdd3e5e19e06642224e5d02af4d"
+  },
+  "summary": {
+    "bins": {
+      "branching": [
+        [1, 185],
+        [2, 192],
+        [3, 148],
+        [4, 69],
+        [5, 12],
+        [6, 55],
+        [7, 11],
+        [8, 60]
+      ],
+      "fileSize": [
+        [15, 7],
+        [21, 12],
+        [29, 22],
+        [30, 22],
+        [45, 37],
+        [220, 212],
+        [464, 420]
+      ],
+      "length": [
+        [1, 17],
+        [2, 2],
+        [3, 39],
+        [4, 56],
+        [5, 45],
+        [6, 36],
+        [7, 70],
+        [8, 48],
+        [10, 40],
+        [11, 66],
+        [12, 60],
+        [14, 42],
+        [15, 30],
+        [17, 34],
+        [18, 36],
+        [22, 22],
+        [26, 26],
+        [29, 29],
+        [34, 34]
+      ],
+      "nesting": [
+        [0, 225],
+        [1, 262],
+        [2, 162],
+        [3, 46],
+        [4, 15],
+        [5, 22]
+      ],
+      "parameters": [
+        [0, 264],
+        [1, 284],
+        [2, 117],
+        [3, 27],
+        [4, 11],
+        [5, 29]
+      ]
+    },
+    "duplicateLines": 0,
+    "eligible": 24,
+    "files": 7,
+    "routines": 104
+  },
+  "version": "structure-0.5"
+}

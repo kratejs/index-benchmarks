@@ -1,0 +1,100 @@
+{
+  "details_sha256": "07482fa041e7d1f6759eeb3a356a9e431d626e1e44fcbcdee3c17885bf05f818",
+  "example": null,
+  "github": {
+    "artifact": 18274337461,
+    "artifact_digest": "sha256:810d9156c2579764b0b5e980908cb0ff2c872448c1857857e5822369cb29250b",
+    "job": 163541585883,
+    "revision": "685b9c11c2175e1e4da2910128efe7e1219aa6db",
+    "run": 52831341742
+  },
+  "index_weight": 0,
+  "languages": {
+    "cpp": 2
+  },
+  "practices": {
+    "Change log": "Tools/Scripts/webkitpy/style/checkers/changelog.py",
+    "Code owners": ".github/CODEOWNERS",
+    "Contribution guide": "JSTests/ChakraCore/CONTRIBUTING.md",
+    "Dependency lockfile": "Tools/IonGraph/bun.lock",
+    "Formatter configuration": ".clang-format",
+    "Licence file": "Tools/IonGraph/LICENSE",
+    "Linter configuration": "Tools/WebKitBot/.eslintrc",
+    "Readme": "ReadMe.md",
+    "Security policy": "Source/bmalloc/mimalloc/mimalloc/SECURITY.md",
+    "Test files": "LayoutTests/media/video-test.js"
+  },
+  "product": "javascriptcore",
+  "ranked": false,
+  "rejected": {
+    "Source/JavaScriptCore/interpreter/CLoopStack.cpp": "parse",
+    "Source/JavaScriptCore/interpreter/CallFrame.cpp": "parse",
+    "Source/JavaScriptCore/interpreter/Interpreter.cpp": "parse",
+    "Source/JavaScriptCore/interpreter/ShadowChicken.cpp": "parse",
+    "Source/JavaScriptCore/interpreter/StackVisitor.cpp": "parse"
+  },
+  "result": {
+    "axes": {
+      "branching": 100.0,
+      "duplication": 100.0,
+      "fileSize": 100.0,
+      "length": 100.0,
+      "nesting": 100.0,
+      "parameters": 100.0
+    },
+    "lines": 88,
+    "reasons": [
+      "Fewer than 95% of eligible files parsed",
+      "Fewer than 20 routines"
+    ],
+    "routines": 8,
+    "score": null
+  },
+  "skipped_headers": [],
+  "source": {
+    "paths": [
+      "Source/JavaScriptCore/interpreter"
+    ],
+    "repo": "WebKit/WebKit",
+    "revision": "cf5670cf41eb2b4c135d1fb4d6c62c3907c64fa9"
+  },
+  "summary": {
+    "bins": {
+      "branching": [
+        [1, 17],
+        [2, 19],
+        [4, 13],
+        [5, 39]
+      ],
+      "fileSize": [
+        [53, 45],
+        [54, 43]
+      ],
+      "length": [
+        [3, 3],
+        [5, 5],
+        [6, 6],
+        [8, 8],
+        [9, 9],
+        [10, 10],
+        [13, 13],
+        [34, 34]
+      ],
+      "nesting": [
+        [0, 17],
+        [1, 71]
+      ],
+      "parameters": [
+        [0, 20],
+        [1, 5],
+        [2, 16],
+        [3, 47]
+      ]
+    },
+    "duplicateLines": 0,
+    "eligible": 7,
+    "files": 2,
+    "routines": 8
+  },
+  "version": "structure-0.5"
+}

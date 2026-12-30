@@ -1,0 +1,62 @@
+{
+  "details_sha256": "c6f9d865c771dcb925a517550fb2e7f6fb7b3a2c71eedb4b0af3f51f2ed9df34",
+  "example": null,
+  "github": {
+    "artifact": 18274053055,
+    "artifact_digest": "sha256:36bc40a72dc07cf4b42cc8432667401dc26208d4309a6fe7e751454e67ecb56e",
+    "job": 163541593050,
+    "revision": "685b9c11c2175e1e4da2910128efe7e1219aa6db",
+    "run": 52831341742
+  },
+  "index_weight": 0,
+  "languages": {
+    "ts": 106
+  },
+  "practices": {
+    "CI configuration": ".github/workflows/format.yml",
+    "Change log": "packages/fs/CHANGELOG.md",
+    "Contribution guide": "CONTRIBUTING.md",
+    "Dependency lockfile": "pnpm-lock.yaml",
+    "Licence file": "LICENSE",
+    "Readme": "README.md",
+    "Security policy": "SECURITY.md",
+    "Test files": "scripts/utils/git.test.ts"
+  },
+  "product": "remix",
+  "ranked": false,
+  "rejected": {
+    "packages/remix/src/file-storage.ts": "parse"
+  },
+  "result": {
+    "axes": {},
+    "lines": 0,
+    "reasons": [
+      "Fewer than 20 routines",
+      "Fewer than 95% of routine lines have known arity"
+    ],
+    "routines": 0,
+    "score": null
+  },
+  "skipped_headers": [],
+  "source": {
+    "paths": [
+      "packages/remix/src"
+    ],
+    "repo": "remix-run/remix",
+    "revision": "28ad6c994d52a862484341a0626d96fe1bef71fc"
+  },
+  "summary": {
+    "bins": {
+      "branching": [],
+      "fileSize": [],
+      "length": [],
+      "nesting": [],
+      "parameters": []
+    },
+    "duplicateLines": 0,
+    "eligible": 107,
+    "files": 106,
+    "routines": 0
+  },
+  "version": "structure-0.5"
+}

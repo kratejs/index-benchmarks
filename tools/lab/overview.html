@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>__TITLE__ · Web Analysis</title>
+  <script>__THEME__</script>
+  <style>
+    __STYLE__
+    .summary {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));gap:22px;margin-top:30px}
+    .summary article {border-left:2px solid var(--line);padding-left:18px}
+    .summary article:first-child {border-color:var(--accent)}
+    .summary b {display:block;font-size:30px;letter-spacing:-.04em;font-weight:570}
+    .summary small {color:var(--muted);font-size:13px}
+    #facets {margin-bottom:24px}
+    .controls {display:flex;flex-wrap:wrap;align-items:end;gap:14px;margin:16px 0}
+    .controls label {display:grid;flex:1;min-width:min(134px,100%);font-size:13px;color:var(--muted);gap:6px}
+    .controls select {color:var(--ink);width:100%}
+    #screens label:first-child {flex:3;min-width:min(300px,100%)}
+    #screens label:last-child {min-width:min(208px,100%)}
+    #gallery p {overflow-wrap:anywhere}
+    .explanation {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:16px 40px}
+    .explanation>div {min-width:0}
+    #pair {max-width:100%}
+    .trend {overflow:auto;margin:14px 0 22px;max-width:100%}
+    .trend svg {display:block;width:100%;max-width:920px}
+    .trend text {font:13px system-ui;fill:var(--muted)}
+    .note {font-size:14px;border-left:2px solid var(--accent);padding:8px 14px;margin:14px 0;background:var(--tint)}
+    #review .table-wrap+details {margin-top:20px}
+    .meter {background:var(--line);height:7px;width:100%;min-width:55px;display:flex;overflow:hidden}
+    .meter i {background:var(--other);display:block}
+    .good {color:#26704a}
+    :root[data-theme=dark] .good {color:#95d6a7}
+    .flag {color:var(--accent);font-weight:600}
+    .rho {width:100%;min-width:61px;border:1px solid transparent;padding:4px;border-radius:3px;font-size:13px;font-variant-numeric:tabular-nums}
+    .rho[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:-2px}
+    .matrix th:first-child,.matrix td:first-child {position:sticky;left:0;background:var(--paper);z-index:1}
+    .matrix th:first-child {z-index:2}
+    .matrix td {padding:3px}
+    .matrix td:first-child {padding-right:15px}
+    .matrix th {white-space:normal;line-height:1.25;text-align:center;min-width:72px}
+    .matrix .table-wrap {max-height:450px}
+    .matrix td:not(:first-child) {text-align:center}
+    #sample-image {width:100%;height:auto;display:block}
+    #scroll {margin:16px auto 0;max-width:850px;border:1px solid var(--line);max-height:540px;overflow:auto}
+    #scroll.narrow {max-width:320px}
+    .pin-list {font:12px/1.6 ui-monospace,monospace;overflow-wrap:anywhere}
+    .pin-list p {padding:8px 0;border-top:1px solid var(--line)}
+    .intro {max-width:800px}
+    .stamp {font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+    #review {min-width:0}
+    #review p {max-width:850px}
+    .table-wrap {max-height:550px}
+    thead th {position:sticky;top:0;background:var(--paper);z-index:1}
+    #footer {padding:24px 0 42px;display:flex;flex-wrap:wrap;gap:13px;align-items:center}
+    @media(max-width:500px){.summary {grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.summary b{font-size:24px}.summary article{padding-left:10px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap navigation">
+      <a class="brand" href="#top">Web Analysis</a>
+      <nav aria-label="Report"><a href="#review">Inspect</a><a href="#evidence">Evidence</a><button id="theme" aria-label="Toggle theme"></button></nav>
+    </div>
+  </header>
+  <main class="wrap" id="top">
+    <section>
+      <div class="eyebrow"><span class="signal"></span><span id="status">Private evaluation</span></div>
+      <h1>__TITLE__</h1>
+      <p class="intro" id="scope"></p>
+      <div id="totals" class="summary"></div>
+    </section>
+    <section id="review">
+      <div class="title"><h2 id="view-title"></h2><span id="counter" role="status"></span></div>
+      <div id="facets"></div>
+      <div id="panel"></div>
+      <div id="gallery" hidden>
+        <h3>Inspect a tested screen</h3>
+        <p class="muted">Each image is the original file from the selected build and browser. Its SHA-256 identifies the file. The visual check compares pixels within the same browser and test group.</p>
+        <div class="controls" id="screens"></div>
+        <div id="diagnostic"></div>
+        <p id="caption" class="muted"></p>
+        <div id="scroll" tabindex="0" role="region" aria-label="Scrollable implementation screenshot">
+          <img id="sample-image" alt="">
+        </div>
+      </div>
+    </section>
+    <section id="evidence">
+      <h2>Evidence and limits</h2>
+      <div id="notes"></div>
+      <div id="sources" class="pin-list"></div>
+    </section>
+  </main>
+  <footer class="wrap" id="footer">
+    <button id="export">Download JSON</button>
+    <span id="footer-note">Private report · Collected evidence stays local</span>
+  </footer>
+  <script>window.indexOverview=__DATA__;</script>
+  <script>__APP__</script>
+</body>
+</html>

@@ -1,0 +1,1082 @@
+{
+  "study": "Single-Mac static catalogue comparison",
+  "workload": "Field Supply, 100 product static catalogue, identical content and cart transaction",
+  "hardware": "Apple M5 Pro",
+  "os": "macOS 27.2.1",
+  "browser": "Chromium 161.0.8219.4 headless",
+  "network": "Loopback HTTP, no compression or throttle",
+  "cache": "Fresh Chromium per visit, repeat in same context. Service workers disabled.",
+  "limits": "1366x768 DPR 1, en-US, UTC, standard 60 Hz headless, no CPU throttle",
+  "clock": "Chromium performance time and macOS process counters, 10 ms polling",
+  "sponsor": "Personal comparison. Lukas contributes to Krate.",
+  "versions": {
+    "krate": "0.6.0",
+    "next-js": "16.5.3",
+    "astro": "7.5.4",
+    "nuxt": "4.7.1",
+    "sveltekit": "3.7.0",
+    "react-router": "8.5.5",
+    "vite-react": "8.4.6"
+  },
+  "date": "2026-12-29",
+  "blocks": 7,
+  "seed": 421,
+  "order": [
+    [
+      "krate",
+      "nuxt",
+      "next-js",
+      "astro",
+      "vite-react",
+      "sveltekit",
+      "react-router"
+    ],
+    [
+      "nuxt",
+      "next-js",
+      "astro",
+      "vite-react",
+      "sveltekit",
+      "react-router",
+      "krate"
+    ],
+    [
+      "next-js",
+      "astro",
+      "vite-react",
+      "sveltekit",
+      "react-router",
+      "krate",
+      "nuxt"
+    ],
+    [
+      "astro",
+      "vite-react",
+      "sveltekit",
+      "react-router",
+      "krate",
+      "nuxt",
+      "next-js"
+    ],
+    [
+      "vite-react",
+      "sveltekit",
+      "react-router",
+      "krate",
+      "nuxt",
+      "next-js",
+      "astro"
+    ],
+    [
+      "sveltekit",
+      "react-router",
+      "krate",
+      "nuxt",
+      "next-js",
+      "astro",
+      "vite-react"
+    ],
+    [
+      "react-router",
+      "krate",
+      "nuxt",
+      "next-js",
+      "astro",
+      "vite-react",
+      "sveltekit"
+    ]
+  ],
+  "plan_digest": "812652c3e1747d480d406a7c6bf5f950632b84bf2fa0073002b0c0047aa701e5",
+  "artifacts": {
+    "krate": "c72b34ff8408177da71ddaefa49fd5dc8ad2f2cc8c9986538a7f4858afdd909a",
+    "next-js": "341bcfde219d7917e369245392c300fa35ba5584b92f95315b640e256093c81c",
+    "astro": "e213be5d71b9b12532feab87e89427f7a162672f4ebefe353f82ebf6d6069b26",
+    "nuxt": "e4b8d5f9d16e8b6595483ccba33def7f01f2902a8880851cff9fd66c0a2b0724",
+    "sveltekit": "2f27348ae228e983655990554e36bc266be90f0cbec6fb466e45c409bd70540e",
+    "react-router": "33dc2e73eadc272c6dc3a512c5de11334b21ef2d2895f3a43b6288d54acbd94e",
+    "vite-react": "019e62d8c17a1b7cb27f920782066a550ee1850b61bb0d3b5cab7ef65dd08c0d"
+  },
+  "source_digest": "14b6279a7c9efaf9b22752b62f32732764449063972a4477b29b636d8c3532df",
+  "inputs_sha256": {
+    "protocol": "27b5bf4d83b333322a233e7e695ffc4d84a5687348fc725321d865d8c1ac1b06",
+    "fixture": "2def64d0d781bd1008de671639aa4a0f091cbe8cbe757700c7f89a9de2845a0f",
+    "harness": "48cba6bf864d681cf8cb93834b6b988b216e7d8edd9b9ef0f88e0b3061739f92"
+  },
+  "actions": [
+    {
+      "click": "#trail",
+      "after": "#group:text-is(\"Trail\")"
+    },
+    {
+      "click": "#add1",
+      "after": "#count:text-is(\"1\")"
+    },
+    {
+      "click": "#add3",
+      "after": "#count:text-is(\"2\")"
+    },
+    {
+      "click": "#basket",
+      "after": "#total:text-is(\"Total £44\")"
+    },
+    {
+      "click": "#plus1",
+      "after": "#total:text-is(\"Total £65\")"
+    },
+    {
+      "click": "#remove3",
+      "after": "#total:text-is(\"Total £42\")"
+    }
+  ],
+  "viewport": [
+    1366,
+    768
+  ],
+  "observations_per_slot": {
+    "fresh_visits": 5,
+    "clicks": 30,
+    "repeat_loads": 5,
+    "scroll_frame_intervals": 660
+  },
+  "measurements": [
+    {
+      "block": 1,
+      "tool": "krate",
+      "metrics": {
+        "cold_lcp_ms": 24,
+        "interaction_p95_ms": 98.5,
+        "repeat_load_ms": 388.5,
+        "median_rss_mib": 318.25,
+        "peak_rss_mib": 324.953125,
+        "cpu_ms_per_visit": 221.3135714,
+        "production_kib": 168.0625,
+        "loaded_js_kib": 18.884765625,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 75.447265625,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 1,
+      "tool": "nuxt",
+      "metrics": {
+        "cold_lcp_ms": 28,
+        "interaction_p95_ms": 131.10000002384186,
+        "repeat_load_ms": 445,
+        "median_rss_mib": 327.0,
+        "peak_rss_mib": 336.296875,
+        "cpu_ms_per_visit": 306.2485534,
+        "production_kib": 424.20703125,
+        "loaded_js_kib": 65.7841796875,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 202.7275390625,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 1,
+      "tool": "next-js",
+      "metrics": {
+        "cold_lcp_ms": 24,
+        "interaction_p95_ms": 98.59999990463257,
+        "repeat_load_ms": 635.3999999761581,
+        "median_rss_mib": 333.28125,
+        "peak_rss_mib": 343.65625,
+        "cpu_ms_per_visit": 299.223232,
+        "production_kib": 1977.2373046875,
+        "loaded_js_kib": 135.2431640625,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 478.626953125,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 1,
+      "tool": "astro",
+      "metrics": {
+        "cold_lcp_ms": 28,
+        "interaction_p95_ms": 98.79999995231628,
+        "repeat_load_ms": 422.39999997615814,
+        "median_rss_mib": 325.734375,
+        "peak_rss_mib": 334.078125,
+        "cpu_ms_per_visit": 228.07355619999998,
+        "production_kib": 284.615234375,
+        "loaded_js_kib": 69.0234375,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 244.669921875,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 1,
+      "tool": "vite-react",
+      "metrics": {
+        "cold_lcp_ms": 16,
+        "interaction_p95_ms": 98.60000002384186,
+        "repeat_load_ms": 192.80000007152557,
+        "median_rss_mib": 321.3125,
+        "peak_rss_mib": 329.0625,
+        "cpu_ms_per_visit": 169.6464438,
+        "production_kib": 278.2099609375,
+        "loaded_js_kib": 67.90625,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 237.3974609375,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 1,
+      "tool": "sveltekit",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 100.0,
+        "repeat_load_ms": 810.0999999046326,
+        "median_rss_mib": 319.515625,
+        "peak_rss_mib": 327.0625,
+        "cpu_ms_per_visit": 189.03864860000004,
+        "production_kib": 363.548828125,
+        "loaded_js_kib": 38.927734375,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 127.556640625,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 1,
+      "tool": "react-router",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 98.69999992847443,
+        "repeat_load_ms": 180.5,
+        "median_rss_mib": 329.40625,
+        "peak_rss_mib": 337.78125,
+        "cpu_ms_per_visit": 193.90945019999998,
+        "production_kib": 542.6298828125,
+        "loaded_js_kib": 108.1005859375,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 363.421875,
+        "slowdown_pct": 67.61710808933906
+      },
+      "failed": []
+    },
+    {
+      "block": 2,
+      "tool": "nuxt",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 83.60000002384186,
+        "repeat_load_ms": 213.09999990463257,
+        "median_rss_mib": 326.46875,
+        "peak_rss_mib": 336.015625,
+        "cpu_ms_per_visit": 181.7424436,
+        "production_kib": 424.20703125,
+        "loaded_js_kib": 65.7841796875,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 202.7275390625,
+        "slowdown_pct": 0.9193055113244197
+      },
+      "failed": []
+    },
+    {
+      "block": 2,
+      "tool": "next-js",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 82.39999997615814,
+        "repeat_load_ms": 120.70000004768372,
+        "median_rss_mib": 332.1875,
+        "peak_rss_mib": 343.984375,
+        "cpu_ms_per_visit": 203.56990180000003,
+        "production_kib": 1977.2373046875,
+        "loaded_js_kib": 135.2431640625,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 478.626953125,
+        "slowdown_pct": 16.988809822771735
+      },
+      "failed": []
+    },
+    {
+      "block": 2,
+      "tool": "astro",
+      "metrics": {
+        "cold_lcp_ms": 24,
+        "interaction_p95_ms": 98.80000007152557,
+        "repeat_load_ms": 106.20000004768372,
+        "median_rss_mib": 324.671875,
+        "peak_rss_mib": 333.515625,
+        "cpu_ms_per_visit": 178.97507520000002,
+        "production_kib": 284.615234375,
+        "loaded_js_kib": 69.0234375,
+        "frame_p95_ms": 16.799999999999727,
+        "total_transfer_kib": 244.669921875,
+        "slowdown_pct": 0.817160319214616
+      },
+      "failed": []
+    },
+    {
+      "block": 2,
+      "tool": "vite-react",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 98.39999997615814,
+        "repeat_load_ms": 101.80000007152557,
+        "median_rss_mib": 321.328125,
+        "peak_rss_mib": 329.421875,
+        "cpu_ms_per_visit": 176.4325924,
+        "production_kib": 278.2099609375,
+        "loaded_js_kib": 67.90625,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 237.3974609375,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 2,
+      "tool": "sveltekit",
+      "metrics": {
+        "cold_lcp_ms": 16,
+        "interaction_p95_ms": 65.40000009536743,
+        "repeat_load_ms": 105.39999997615814,
+        "median_rss_mib": 318.7890625,
+        "peak_rss_mib": 326.46875,
+        "cpu_ms_per_visit": 160.5712756,
+        "production_kib": 363.548828125,
+        "loaded_js_kib": 38.927734375,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 127.556640625,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 2,
+      "tool": "react-router",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 98.89999997615814,
+        "repeat_load_ms": 198,
+        "median_rss_mib": 329.609375,
+        "peak_rss_mib": 337.984375,
+        "cpu_ms_per_visit": 184.7110032,
+        "production_kib": 542.6298828125,
+        "loaded_js_kib": 108.1005859375,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 363.421875,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 2,
+      "tool": "krate",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 98.0,
+        "repeat_load_ms": 105.40000009536743,
+        "median_rss_mib": 317.453125,
+        "peak_rss_mib": 324.296875,
+        "cpu_ms_per_visit": 145.735956,
+        "production_kib": 168.0625,
+        "loaded_js_kib": 18.884765625,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 75.447265625,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 3,
+      "tool": "next-js",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 66.29999995231628,
+        "repeat_load_ms": 139,
+        "median_rss_mib": 332.453125,
+        "peak_rss_mib": 343.625,
+        "cpu_ms_per_visit": 190.23655979999998,
+        "production_kib": 1977.2373046875,
+        "loaded_js_kib": 135.2431640625,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 478.626953125,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 3,
+      "tool": "astro",
+      "metrics": {
+        "cold_lcp_ms": 24,
+        "interaction_p95_ms": 66.19999992847443,
+        "repeat_load_ms": 82.5,
+        "median_rss_mib": 325.0625,
+        "peak_rss_mib": 333.484375,
+        "cpu_ms_per_visit": 162.0345006,
+        "production_kib": 284.615234375,
+        "loaded_js_kib": 69.0234375,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 244.669921875,
+        "slowdown_pct": 21.052631655742626
+      },
+      "failed": []
+    },
+    {
+      "block": 3,
+      "tool": "vite-react",
+      "metrics": {
+        "cold_lcp_ms": 16,
+        "interaction_p95_ms": 65.79999995231628,
+        "repeat_load_ms": 68.10000002384186,
+        "median_rss_mib": 320.875,
+        "peak_rss_mib": 328.875,
+        "cpu_ms_per_visit": 154.225324,
+        "production_kib": 278.2099609375,
+        "loaded_js_kib": 67.90625,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 237.3974609375,
+        "slowdown_pct": 0.10183301811945711
+      },
+      "failed": []
+    },
+    {
+      "block": 3,
+      "tool": "sveltekit",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 83,
+        "repeat_load_ms": 185.59999990463257,
+        "median_rss_mib": 318.796875,
+        "peak_rss_mib": 327.015625,
+        "cpu_ms_per_visit": 164.8181308,
+        "production_kib": 363.548828125,
+        "loaded_js_kib": 38.927734375,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 127.556640625,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 3,
+      "tool": "react-router",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 65.60000002384186,
+        "repeat_load_ms": 96.89999997615814,
+        "median_rss_mib": 329.234375,
+        "peak_rss_mib": 337.671875,
+        "cpu_ms_per_visit": 174.2758146,
+        "production_kib": 542.6298828125,
+        "loaded_js_kib": 108.1005859375,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 363.421875,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 3,
+      "tool": "krate",
+      "metrics": {
+        "cold_lcp_ms": 16,
+        "interaction_p95_ms": 65.70000004768372,
+        "repeat_load_ms": 74.5,
+        "median_rss_mib": 317.296875,
+        "peak_rss_mib": 324.5625,
+        "cpu_ms_per_visit": 141.31732499999998,
+        "production_kib": 168.0625,
+        "loaded_js_kib": 18.884765625,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 75.447265625,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 3,
+      "tool": "nuxt",
+      "metrics": {
+        "cold_lcp_ms": 16,
+        "interaction_p95_ms": 49.799999952316284,
+        "repeat_load_ms": 79.29999995231628,
+        "median_rss_mib": 326.03125,
+        "peak_rss_mib": 335.4375,
+        "cpu_ms_per_visit": 160.223209,
+        "production_kib": 424.20703125,
+        "loaded_js_kib": 65.7841796875,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 202.7275390625,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 4,
+      "tool": "astro",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 81.39999997615814,
+        "repeat_load_ms": 71.70000004768372,
+        "median_rss_mib": 324.96875,
+        "peak_rss_mib": 333.59375,
+        "cpu_ms_per_visit": 160.8359852,
+        "production_kib": 284.615234375,
+        "loaded_js_kib": 69.0234375,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 244.669921875,
+        "slowdown_pct": 0.40774729434891466
+      },
+      "failed": []
+    },
+    {
+      "block": 4,
+      "tool": "vite-react",
+      "metrics": {
+        "cold_lcp_ms": 16,
+        "interaction_p95_ms": 65.59999990463257,
+        "repeat_load_ms": 65.79999995231628,
+        "median_rss_mib": 320.84375,
+        "peak_rss_mib": 329.59375,
+        "cpu_ms_per_visit": 155.78894340000002,
+        "production_kib": 278.2099609375,
+        "loaded_js_kib": 67.90625,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 237.3974609375,
+        "slowdown_pct": 0.20366603648613868
+      },
+      "failed": []
+    },
+    {
+      "block": 4,
+      "tool": "sveltekit",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 65.70000004768372,
+        "repeat_load_ms": 97.60000002384186,
+        "median_rss_mib": 318.875,
+        "peak_rss_mib": 326.4375,
+        "cpu_ms_per_visit": 155.37543399999998,
+        "production_kib": 363.548828125,
+        "loaded_js_kib": 38.927734375,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 127.556640625,
+        "slowdown_pct": 0.7389162861703991
+      },
+      "failed": []
+    },
+    {
+      "block": 4,
+      "tool": "react-router",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 65.70000004768372,
+        "repeat_load_ms": 88.20000004768372,
+        "median_rss_mib": 328.78125,
+        "peak_rss_mib": 337.6875,
+        "cpu_ms_per_visit": 171.95904880000003,
+        "production_kib": 542.6298828125,
+        "loaded_js_kib": 108.1005859375,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 363.421875,
+        "slowdown_pct": 0.8163264819553984
+      },
+      "failed": []
+    },
+    {
+      "block": 4,
+      "tool": "krate",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 66.20000004768372,
+        "repeat_load_ms": 81,
+        "median_rss_mib": 317.578125,
+        "peak_rss_mib": 324.4375,
+        "cpu_ms_per_visit": 138.59002420000002,
+        "production_kib": 168.0625,
+        "loaded_js_kib": 18.884765625,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 75.447265625,
+        "slowdown_pct": 0.8221993337391487
+      },
+      "failed": []
+    },
+    {
+      "block": 4,
+      "tool": "nuxt",
+      "metrics": {
+        "cold_lcp_ms": 28,
+        "interaction_p95_ms": 81.39999997615814,
+        "repeat_load_ms": 95.40000009536743,
+        "median_rss_mib": 325.921875,
+        "peak_rss_mib": 335.5,
+        "cpu_ms_per_visit": 160.44775880000003,
+        "production_kib": 424.20703125,
+        "loaded_js_kib": 65.7841796875,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 202.7275390625,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 4,
+      "tool": "next-js",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 65.39999997615814,
+        "repeat_load_ms": 103.39999997615814,
+        "median_rss_mib": 332.453125,
+        "peak_rss_mib": 344.375,
+        "cpu_ms_per_visit": 188.081207,
+        "production_kib": 1977.2373046875,
+        "loaded_js_kib": 135.2431640625,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 478.626953125,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 5,
+      "tool": "vite-react",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 82.60000002384186,
+        "repeat_load_ms": 64.69999992847443,
+        "median_rss_mib": 320.890625,
+        "peak_rss_mib": 329.015625,
+        "cpu_ms_per_visit": 166.9501818,
+        "production_kib": 278.2099609375,
+        "loaded_js_kib": 67.90625,
+        "frame_p95_ms": 16.799999999999727,
+        "total_transfer_kib": 237.3974609375,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 5,
+      "tool": "sveltekit",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 82.19999992847443,
+        "repeat_load_ms": 137.60000002384186,
+        "median_rss_mib": 318.84375,
+        "peak_rss_mib": 326.46875,
+        "cpu_ms_per_visit": 165.7581068,
+        "production_kib": 363.548828125,
+        "loaded_js_kib": 38.927734375,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 127.556640625,
+        "slowdown_pct": 21.11111099337355
+      },
+      "failed": []
+    },
+    {
+      "block": 5,
+      "tool": "react-router",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 99.0,
+        "repeat_load_ms": 185.5,
+        "median_rss_mib": 329.375,
+        "peak_rss_mib": 339.125,
+        "cpu_ms_per_visit": 203.77964060000002,
+        "production_kib": 542.6298828125,
+        "loaded_js_kib": 108.1005859375,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 363.421875,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 5,
+      "tool": "krate",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 83.30000007152557,
+        "repeat_load_ms": 87.20000004768372,
+        "median_rss_mib": 317.515625,
+        "peak_rss_mib": 324.6875,
+        "cpu_ms_per_visit": 152.8265312,
+        "production_kib": 168.0625,
+        "loaded_js_kib": 18.884765625,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 75.447265625,
+        "slowdown_pct": 0.10162604051431323
+      },
+      "failed": []
+    },
+    {
+      "block": 5,
+      "tool": "nuxt",
+      "metrics": {
+        "cold_lcp_ms": 16,
+        "interaction_p95_ms": 81.89999997615814,
+        "repeat_load_ms": 97.19999992847443,
+        "median_rss_mib": 325.921875,
+        "peak_rss_mib": 335.703125,
+        "cpu_ms_per_visit": 169.1778932,
+        "production_kib": 424.20703125,
+        "loaded_js_kib": 65.7841796875,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 202.7275390625,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 5,
+      "tool": "next-js",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 65.90000009536743,
+        "repeat_load_ms": 104.39999997615814,
+        "median_rss_mib": 332.8125,
+        "peak_rss_mib": 343.734375,
+        "cpu_ms_per_visit": 198.12961600000003,
+        "production_kib": 1977.2373046875,
+        "loaded_js_kib": 135.2431640625,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 478.626953125,
+        "slowdown_pct": 0.9155646945193885
+      },
+      "failed": []
+    },
+    {
+      "block": 5,
+      "tool": "astro",
+      "metrics": {
+        "cold_lcp_ms": 24,
+        "interaction_p95_ms": 65.5,
+        "repeat_load_ms": 96.5,
+        "median_rss_mib": 325.3828125,
+        "peak_rss_mib": 333.65625,
+        "cpu_ms_per_visit": 173.03904040000003,
+        "production_kib": 284.615234375,
+        "loaded_js_kib": 69.0234375,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 244.669921875,
+        "slowdown_pct": 0.20325208127487393
+      },
+      "failed": []
+    },
+    {
+      "block": 6,
+      "tool": "sveltekit",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 65.20000004768372,
+        "repeat_load_ms": 137,
+        "median_rss_mib": 318.625,
+        "peak_rss_mib": 326.640625,
+        "cpu_ms_per_visit": 169.93869080000002,
+        "production_kib": 363.548828125,
+        "loaded_js_kib": 38.927734375,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 127.556640625,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 6,
+      "tool": "react-router",
+      "metrics": {
+        "cold_lcp_ms": 32,
+        "interaction_p95_ms": 66.0,
+        "repeat_load_ms": 106.60000002384186,
+        "median_rss_mib": 329.15625,
+        "peak_rss_mib": 337.65625,
+        "cpu_ms_per_visit": 188.84571480000002,
+        "production_kib": 542.6298828125,
+        "loaded_js_kib": 108.1005859375,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 363.421875,
+        "slowdown_pct": 20.8845208906379
+      },
+      "failed": []
+    },
+    {
+      "block": 6,
+      "tool": "krate",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 66.59999990463257,
+        "repeat_load_ms": 85.5,
+        "median_rss_mib": 317.53125,
+        "peak_rss_mib": 324.703125,
+        "cpu_ms_per_visit": 153.0607928,
+        "production_kib": 168.0625,
+        "loaded_js_kib": 18.884765625,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 75.447265625,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 6,
+      "tool": "nuxt",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 82.60000002384186,
+        "repeat_load_ms": 102.69999992847443,
+        "median_rss_mib": 326.078125,
+        "peak_rss_mib": 335.6875,
+        "cpu_ms_per_visit": 175.1201722,
+        "production_kib": 424.20703125,
+        "loaded_js_kib": 65.7841796875,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 202.7275390625,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 6,
+      "tool": "next-js",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 65.5,
+        "repeat_load_ms": 127.89999997615814,
+        "median_rss_mib": 332.671875,
+        "peak_rss_mib": 342.75,
+        "cpu_ms_per_visit": 203.541042,
+        "production_kib": 1977.2373046875,
+        "loaded_js_kib": 135.2431640625,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 478.626953125,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 6,
+      "tool": "astro",
+      "metrics": {
+        "cold_lcp_ms": 28,
+        "interaction_p95_ms": 65.30000007152557,
+        "repeat_load_ms": 96.79999995231628,
+        "median_rss_mib": 325.140625,
+        "peak_rss_mib": 333.296875,
+        "cpu_ms_per_visit": 173.86423340000002,
+        "production_kib": 284.615234375,
+        "loaded_js_kib": 69.0234375,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 244.669921875,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 6,
+      "tool": "vite-react",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 66.20000004768372,
+        "repeat_load_ms": 93.60000002384186,
+        "median_rss_mib": 320.890625,
+        "peak_rss_mib": 328.640625,
+        "cpu_ms_per_visit": 170.407525,
+        "production_kib": 278.2099609375,
+        "loaded_js_kib": 67.90625,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 237.3974609375,
+        "slowdown_pct": 0.8188331135371874
+      },
+      "failed": []
+    },
+    {
+      "block": 7,
+      "tool": "react-router",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 66.40000009536743,
+        "repeat_load_ms": 115.89999997615814,
+        "median_rss_mib": 329.3359375,
+        "peak_rss_mib": 337.875,
+        "cpu_ms_per_visit": 190.8357742,
+        "production_kib": 542.6298828125,
+        "loaded_js_kib": 108.1005859375,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 363.421875,
+        "slowdown_pct": 0.20283992605116818
+      },
+      "failed": []
+    },
+    {
+      "block": 7,
+      "tool": "krate",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 65.39999997615814,
+        "repeat_load_ms": 105.5,
+        "median_rss_mib": 317.59375,
+        "peak_rss_mib": 324.171875,
+        "cpu_ms_per_visit": 153.9061972,
+        "production_kib": 168.0625,
+        "loaded_js_kib": 18.884765625,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 75.447265625,
+        "slowdown_pct": 0.3061224006951191
+      },
+      "failed": []
+    },
+    {
+      "block": 7,
+      "tool": "nuxt",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 82.30000007152557,
+        "repeat_load_ms": 95.60000002384186,
+        "median_rss_mib": 325.984375,
+        "peak_rss_mib": 335.921875,
+        "cpu_ms_per_visit": 173.04333420000003,
+        "production_kib": 424.20703125,
+        "loaded_js_kib": 65.7841796875,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 202.7275390625,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 7,
+      "tool": "next-js",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 98.79999995231628,
+        "repeat_load_ms": 103.70000004768372,
+        "median_rss_mib": 332.578125,
+        "peak_rss_mib": 343.53125,
+        "cpu_ms_per_visit": 195.24615,
+        "production_kib": 1977.2373046875,
+        "loaded_js_kib": 135.2431640625,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 478.626953125,
+        "slowdown_pct": 1.3265306852301872
+      },
+      "failed": []
+    },
+    {
+      "block": 7,
+      "tool": "astro",
+      "metrics": {
+        "cold_lcp_ms": 24,
+        "interaction_p95_ms": 65.30000007152557,
+        "repeat_load_ms": 95.60000002384186,
+        "median_rss_mib": 325.015625,
+        "peak_rss_mib": 333.140625,
+        "cpu_ms_per_visit": 169.5648534,
+        "production_kib": 284.615234375,
+        "loaded_js_kib": 69.0234375,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 244.669921875,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 7,
+      "tool": "vite-react",
+      "metrics": {
+        "cold_lcp_ms": 20,
+        "interaction_p95_ms": 98.80000007152557,
+        "repeat_load_ms": 130.20000004768372,
+        "median_rss_mib": 321.265625,
+        "peak_rss_mib": 329.40625,
+        "cpu_ms_per_visit": 178.6912926,
+        "production_kib": 278.2099609375,
+        "loaded_js_kib": 67.90625,
+        "frame_p95_ms": 16.700000000000728,
+        "total_transfer_kib": 237.3974609375,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    },
+    {
+      "block": 7,
+      "tool": "sveltekit",
+      "metrics": {
+        "cold_lcp_ms": 24,
+        "interaction_p95_ms": 99.0,
+        "repeat_load_ms": 253.89999997615814,
+        "median_rss_mib": 319.03125,
+        "peak_rss_mib": 327.03125,
+        "cpu_ms_per_visit": 188.47097519999997,
+        "production_kib": 363.548828125,
+        "loaded_js_kib": 38.927734375,
+        "frame_p95_ms": 16.799999999999272,
+        "total_transfer_kib": 127.556640625,
+        "slowdown_pct": 0.0
+      },
+      "failed": []
+    }
+  ],
+  "collection_version": "0.7.0",
+  "review": "Automated checks only, no independent human review",
+  "checks": [
+    "complete-catalogue",
+    "cart-roundtrip",
+    "deep-link"
+  ],
+  "supporting_unverified": [
+    "restore-back",
+    "cache-refresh",
+    "zoom-200"
+  ],
+  "scoring_version": "0.7.0",
+  "configurations": {
+    "krate": {
+      "toolchain": "Node.js v26.15.1 · @krate/core 0.6.0, @krate/runtime 0.6.0",
+      "architecture": "Krate compiler",
+      "rendering": "Static",
+      "deployment": "Local HTTP"
+    },
+    "next-js": {
+      "toolchain": "Node.js v26.15.1 · next 16.5.3, react 19.3.1, react-dom 19.3.1",
+      "architecture": "App Router · React",
+      "rendering": "Static",
+      "deployment": "Local HTTP"
+    },
+    "astro": {
+      "toolchain": "Node.js v26.15.1 · @astrojs/react 7.1.11, astro 7.5.4, react 19.3.1, react-dom 19.3.1",
+      "architecture": "React island · client:load",
+      "rendering": "Static",
+      "deployment": "Local HTTP"
+    },
+    "nuxt": {
+      "toolchain": "Node.js v26.15.1 · nuxt 4.7.1, vue 3.5.48, vue-router 5.7.7",
+      "architecture": "Vue pages",
+      "rendering": "Static",
+      "deployment": "Local HTTP"
+    },
+    "sveltekit": {
+      "toolchain": "Node.js v26.15.1 · @sveltejs/adapter-static 4.0.2, @sveltejs/kit 3.7.0, @sveltejs/vite-plugin-svelte 7.4.0, svelte 5.63.0, vite 8.4.6",
+      "architecture": "Svelte · adapter-static",
+      "rendering": "Static",
+      "deployment": "Local HTTP"
+    },
+    "react-router": {
+      "toolchain": "Node.js v26.15.1 · @react-router/dev 8.5.5, react 19.3.1, react-dom 19.3.1, react-router 8.5.5, vite 8.4.6",
+      "architecture": "Framework mode · React",
+      "rendering": "Static",
+      "deployment": "Local HTTP"
+    },
+    "vite-react": {
+      "toolchain": "Node.js v26.15.1 · react 19.3.1, react-dom 19.3.1, vite 8.4.6",
+      "architecture": "React · build-time prerender",
+      "rendering": "Static",
+      "deployment": "Local HTTP"
+    }
+  }
+}

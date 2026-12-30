@@ -1,0 +1,40 @@
+name: Go and Rust HTTP diagnostics
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: compiled-http-diagnostics
+  cancel-in-progress: false
+jobs:
+  records:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24.24.0'
+          package-manager-cache: false
+      - name: Build Go and Rust servers
+        working-directory: automation/server/compiled
+        run: |
+          go build -mod=readonly -o records .
+          go mod verify
+          cargo build --release --locked
+      - name: Check JSON and latency in eight balanced blocks
+        working-directory: automation/server
+        run: node run.mjs compiled
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: compiled-http-unranked
+          path: |
+            automation/server/compiled-http.json
+            automation/server/compiled/go.mod
+            automation/server/compiled/go.sum
+            automation/server/compiled/Cargo.lock
+            automation/server/compiled/Cargo.toml
+          retention-days: 14
+          if-no-files-found: error

@@ -1,0 +1,647 @@
+{
+  "groups": {
+    "engine": {
+      "features": [
+        "Execute the arithmetic fixture and return the expected result",
+        "Module loading",
+        "Promises and microtasks",
+        "Language conformance suite"
+      ],
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "mac-arm64",
+        "mac-x64",
+        "windows-x64"
+      ],
+      "records": {
+        "opon": {
+          "evidence": [
+            "results/diagnostics/ecosystem/engine.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Execute the arithmetic fixture and return the expected result"
+          ],
+          "verifiedPoints": 22.5
+        }
+      }
+    },
+    "native": {
+      "features": [
+        "Launch the requested rendering backend",
+        "Record input samples on a virtual display",
+        "Save and reopen a document",
+        "Clipboard round trip",
+        "Keyboard navigation"
+      ],
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "mac-arm64",
+        "mac-x64",
+        "windows-x64"
+      ],
+      "records": {
+        "krate-native-cpu": {
+          "evidence": [
+            "results/diagnostics/ecosystem/native-cpu.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Launch the requested rendering backend",
+            "Record input samples on a virtual display"
+          ],
+          "verifiedPoints": 30.0
+        },
+        "krate-webview": {
+          "evidence": [
+            "results/diagnostics/ecosystem/webview-system.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Launch the requested rendering backend",
+            "Record input samples on a virtual display"
+          ],
+          "verifiedPoints": 30.0
+        }
+      }
+    },
+    "runtime": {
+      "features": [
+        "Start a command-line script",
+        "Round-trip JSON",
+        "Search strings",
+        "Sort numbers",
+        "Load a module graph",
+        "File operations",
+        "Report a failed process exit"
+      ],
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "mac-arm64",
+        "mac-x64",
+        "windows-x64"
+      ],
+      "records": {
+        "bun": {
+          "evidence": [
+            "results/diagnostics/ecosystem/cli-matrix.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Start a command-line script",
+            "Round-trip JSON",
+            "Search strings",
+            "Sort numbers"
+          ],
+          "verifiedPoints": 38.6
+        },
+        "deno": {
+          "evidence": [
+            "results/diagnostics/ecosystem/cli-matrix.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Start a command-line script",
+            "Round-trip JSON",
+            "Search strings",
+            "Sort numbers"
+          ],
+          "verifiedPoints": 38.6
+        },
+        "node-js": {
+          "evidence": [
+            "results/diagnostics/ecosystem/cli-matrix.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Start a command-line script",
+            "Round-trip JSON",
+            "Search strings",
+            "Sort numbers"
+          ],
+          "verifiedPoints": 38.6
+        },
+        "opon": {
+          "evidence": [
+            "results/diagnostics/ecosystem/cli-matrix.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Start a command-line script",
+            "Round-trip JSON",
+            "Search strings",
+            "Sort numbers"
+          ],
+          "verifiedPoints": 38.6
+        }
+      }
+    },
+    "server": {
+      "features": [
+        "Route a record by path parameter",
+        "Return the expected JSON and status",
+        "Reject malformed and out-of-range record IDs",
+        "Streaming responses",
+        "Cancellation",
+        "WebSocket upgrade"
+      ],
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "mac-arm64",
+        "mac-x64",
+        "windows-x64"
+      ],
+      "records": {
+        "actix-web": {
+          "evidence": [
+            "results/diagnostics/ecosystem/compiled-http.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Route a record by path parameter",
+            "Return the expected JSON and status",
+            "Reject malformed and out-of-range record IDs"
+          ],
+          "verifiedPoints": 35.0
+        },
+        "axum": {
+          "evidence": [
+            "results/diagnostics/ecosystem/compiled-http.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Route a record by path parameter",
+            "Return the expected JSON and status",
+            "Reject malformed and out-of-range record IDs"
+          ],
+          "verifiedPoints": 35.0
+        },
+        "express": {
+          "evidence": [
+            "results/diagnostics/ecosystem/http.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Route a record by path parameter",
+            "Return the expected JSON and status",
+            "Reject malformed and out-of-range record IDs"
+          ],
+          "verifiedPoints": 35.0
+        },
+        "fastify": {
+          "evidence": [
+            "results/diagnostics/ecosystem/http.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Route a record by path parameter",
+            "Return the expected JSON and status",
+            "Reject malformed and out-of-range record IDs"
+          ],
+          "verifiedPoints": 35.0
+        },
+        "gin": {
+          "evidence": [
+            "results/diagnostics/ecosystem/compiled-http.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Route a record by path parameter",
+            "Return the expected JSON and status",
+            "Reject malformed and out-of-range record IDs"
+          ],
+          "verifiedPoints": 35.0
+        },
+        "go-net-http": {
+          "evidence": [
+            "results/diagnostics/ecosystem/compiled-http.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Route a record by path parameter",
+            "Return the expected JSON and status",
+            "Reject malformed and out-of-range record IDs"
+          ],
+          "verifiedPoints": 35.0
+        },
+        "hono": {
+          "evidence": [
+            "results/diagnostics/ecosystem/http.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Route a record by path parameter",
+            "Return the expected JSON and status",
+            "Reject malformed and out-of-range record IDs"
+          ],
+          "verifiedPoints": 35.0
+        }
+      }
+    },
+    "tooling": {
+      "features": [
+        "Package 1,000 existing HTML guides",
+        "Repeat the build without changes",
+        "Publish an edited guide",
+        "Rebuild a shared template",
+        "Hot module updates",
+        "Source maps"
+      ],
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "mac-arm64",
+        "mac-x64",
+        "windows-x64"
+      ],
+      "records": {
+        "astro": {
+          "evidence": [
+            "results/diagnostics/ecosystem/builds.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Package 1,000 existing HTML guides",
+            "Repeat the build without changes",
+            "Publish an edited guide"
+          ],
+          "verifiedPoints": 35.0
+        },
+        "krate": {
+          "evidence": [
+            "results/diagnostics/ecosystem/builds.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Package 1,000 existing HTML guides",
+            "Repeat the build without changes",
+            "Publish an edited guide"
+          ],
+          "verifiedPoints": 35.0
+        },
+        "next-js": {
+          "evidence": [
+            "results/diagnostics/ecosystem/builds.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Package 1,000 existing HTML guides",
+            "Repeat the build without changes",
+            "Publish an edited guide"
+          ],
+          "verifiedPoints": 35.0
+        },
+        "nuxt": {
+          "evidence": [
+            "results/diagnostics/ecosystem/builds.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Package 1,000 existing HTML guides",
+            "Repeat the build without changes",
+            "Publish an edited guide"
+          ],
+          "verifiedPoints": 35.0
+        },
+        "sveltekit": {
+          "evidence": [
+            "results/diagnostics/ecosystem/builds.json"
+          ],
+          "partial": {},
+          "platforms": [
+            "linux-x64"
+          ],
+          "verified": [
+            "Package 1,000 existing HTML guides",
+            "Repeat the build without changes",
+            "Publish an edited guide"
+          ],
+          "verifiedPoints": 35.0
+        }
+      }
+    },
+    "web": {
+      "features": [
+        "Direct links to static guide pages",
+        "Cart changes and order confirmation in the test app",
+        "State updates and alert filtering",
+        "Sort, update and page through inventory",
+        "User-specific server response preserved on hydration",
+        "Notebook editing, undo and restoration on reload",
+        "Server-side form submission",
+        "Error recovery on navigation",
+        "Offline reopening",
+        "Locale-aware routing"
+      ],
+      "platforms": [
+        "mac-arm64/chromium",
+        "mac-arm64/webkit",
+        "mac-arm64/firefox",
+        "mac-arm64/safari",
+        "windows-intel/chromium",
+        "windows-intel/firefox",
+        "windows-intel/edge",
+        "windows-amd/chromium",
+        "windows-amd/firefox",
+        "linux-x64/chromium",
+        "linux-x64/firefox",
+        "linux-x64/webkit",
+        "linux-arm64/chromium",
+        "linux-arm64/firefox",
+        "linux-arm64/webkit",
+        "android-entry/chrome",
+        "android-flagship/chrome",
+        "ios-older/safari",
+        "ios-current/safari",
+        "mac-x64/chromium",
+        "mac-x64/firefox",
+        "mac-x64/webkit"
+      ],
+      "records": {
+        "astro": {
+          "evidence": [
+            "results/diagnostics/linux-x64/content-small-standard-local.json",
+            "results/diagnostics/linux-x64/commerce-small-standard-local.json",
+            "results/diagnostics/linux-x64/dashboard-small-standard-local.json",
+            "results/diagnostics/linux-x64/data-small-standard-local.json",
+            "results/diagnostics/linux-x64/dynamic-small-standard-local.json",
+            "results/diagnostics/linux-x64/workspace-small-standard-local.json"
+          ],
+          "partial": {
+            "mac-x64/chromium": 5,
+            "mac-x64/firefox": 5,
+            "mac-x64/webkit": 5
+          },
+          "platforms": [
+            "linux-arm64/chromium",
+            "linux-arm64/firefox",
+            "linux-arm64/webkit",
+            "linux-x64/chromium",
+            "linux-x64/firefox",
+            "linux-x64/webkit"
+          ],
+          "verified": [
+            "Direct links to static guide pages",
+            "Cart changes and order confirmation in the test app",
+            "State updates and alert filtering",
+            "Sort, update and page through inventory",
+            "User-specific server response preserved on hydration",
+            "Notebook editing, undo and restoration on reload"
+          ],
+          "verifiedPoints": 43.6
+        },
+        "krate": {
+          "evidence": [
+            "results/diagnostics/linux-x64/content-small-standard-local.json",
+            "results/diagnostics/linux-x64/commerce-small-standard-local.json",
+            "results/diagnostics/linux-x64/dashboard-small-standard-local.json",
+            "results/diagnostics/linux-x64/data-small-standard-local.json",
+            "results/diagnostics/linux-x64/dynamic-small-standard-local.json",
+            "results/diagnostics/linux-x64/workspace-small-standard-local.json"
+          ],
+          "partial": {
+            "mac-x64/chromium": 5,
+            "mac-x64/firefox": 5,
+            "mac-x64/webkit": 5
+          },
+          "platforms": [
+            "linux-arm64/chromium",
+            "linux-arm64/firefox",
+            "linux-arm64/webkit",
+            "linux-x64/chromium",
+            "linux-x64/firefox",
+            "linux-x64/webkit"
+          ],
+          "verified": [
+            "Direct links to static guide pages",
+            "Cart changes and order confirmation in the test app",
+            "State updates and alert filtering",
+            "Sort, update and page through inventory",
+            "User-specific server response preserved on hydration",
+            "Notebook editing, undo and restoration on reload"
+          ],
+          "verifiedPoints": 43.6
+        },
+        "next-js": {
+          "evidence": [
+            "results/diagnostics/linux-x64/content-small-standard-local.json",
+            "results/diagnostics/linux-x64/commerce-small-standard-local.json",
+            "results/diagnostics/linux-x64/dashboard-small-standard-local.json",
+            "results/diagnostics/linux-x64/data-small-standard-local.json",
+            "results/diagnostics/linux-x64/dynamic-small-standard-local.json",
+            "results/diagnostics/linux-x64/workspace-small-standard-local.json"
+          ],
+          "partial": {
+            "mac-x64/chromium": 5,
+            "mac-x64/firefox": 5,
+            "mac-x64/webkit": 5
+          },
+          "platforms": [
+            "linux-arm64/chromium",
+            "linux-arm64/firefox",
+            "linux-arm64/webkit",
+            "linux-x64/chromium",
+            "linux-x64/firefox",
+            "linux-x64/webkit"
+          ],
+          "verified": [
+            "Direct links to static guide pages",
+            "Cart changes and order confirmation in the test app",
+            "State updates and alert filtering",
+            "Sort, update and page through inventory",
+            "User-specific server response preserved on hydration",
+            "Notebook editing, undo and restoration on reload"
+          ],
+          "verifiedPoints": 43.6
+        },
+        "nuxt": {
+          "evidence": [
+            "results/diagnostics/linux-x64/content-small-standard-local.json",
+            "results/diagnostics/linux-x64/commerce-small-standard-local.json",
+            "results/diagnostics/linux-x64/dashboard-small-standard-local.json",
+            "results/diagnostics/linux-x64/data-small-standard-local.json",
+            "results/diagnostics/linux-x64/dynamic-small-standard-local.json",
+            "results/diagnostics/linux-x64/workspace-small-standard-local.json"
+          ],
+          "partial": {
+            "mac-x64/chromium": 5,
+            "mac-x64/firefox": 5,
+            "mac-x64/webkit": 5
+          },
+          "platforms": [
+            "linux-arm64/chromium",
+            "linux-arm64/firefox",
+            "linux-arm64/webkit",
+            "linux-x64/chromium",
+            "linux-x64/firefox",
+            "linux-x64/webkit"
+          ],
+          "verified": [
+            "Direct links to static guide pages",
+            "Cart changes and order confirmation in the test app",
+            "State updates and alert filtering",
+            "Sort, update and page through inventory",
+            "User-specific server response preserved on hydration",
+            "Notebook editing, undo and restoration on reload"
+          ],
+          "verifiedPoints": 43.6
+        },
+        "react-router": {
+          "evidence": [
+            "results/diagnostics/linux-x64/content-small-standard-local.json",
+            "results/diagnostics/linux-x64/commerce-small-standard-local.json",
+            "results/diagnostics/linux-x64/dashboard-small-standard-local.json",
+            "results/diagnostics/linux-x64/data-small-standard-local.json",
+            "results/diagnostics/linux-x64/dynamic-small-standard-local.json",
+            "results/diagnostics/linux-x64/workspace-small-standard-local.json"
+          ],
+          "partial": {
+            "mac-x64/chromium": 5,
+            "mac-x64/firefox": 5,
+            "mac-x64/webkit": 5
+          },
+          "platforms": [
+            "linux-arm64/chromium",
+            "linux-arm64/firefox",
+            "linux-arm64/webkit",
+            "linux-x64/chromium",
+            "linux-x64/firefox",
+            "linux-x64/webkit"
+          ],
+          "verified": [
+            "Direct links to static guide pages",
+            "Cart changes and order confirmation in the test app",
+            "State updates and alert filtering",
+            "Sort, update and page through inventory",
+            "User-specific server response preserved on hydration",
+            "Notebook editing, undo and restoration on reload"
+          ],
+          "verifiedPoints": 43.6
+        },
+        "sveltekit": {
+          "evidence": [
+            "results/diagnostics/linux-x64/content-small-standard-local.json",
+            "results/diagnostics/linux-x64/commerce-small-standard-local.json",
+            "results/diagnostics/linux-x64/dashboard-small-standard-local.json",
+            "results/diagnostics/linux-x64/data-small-standard-local.json",
+            "results/diagnostics/linux-x64/dynamic-small-standard-local.json",
+            "results/diagnostics/linux-x64/workspace-small-standard-local.json"
+          ],
+          "partial": {
+            "mac-x64/chromium": 5,
+            "mac-x64/firefox": 5,
+            "mac-x64/webkit": 5
+          },
+          "platforms": [
+            "linux-arm64/chromium",
+            "linux-arm64/firefox",
+            "linux-arm64/webkit",
+            "linux-x64/chromium",
+            "linux-x64/firefox",
+            "linux-x64/webkit"
+          ],
+          "verified": [
+            "Direct links to static guide pages",
+            "Cart changes and order confirmation in the test app",
+            "State updates and alert filtering",
+            "Sort, update and page through inventory",
+            "User-specific server response preserved on hydration",
+            "Notebook editing, undo and restoration on reload"
+          ],
+          "verifiedPoints": 43.6
+        },
+        "vite-react": {
+          "evidence": [
+            "results/diagnostics/linux-x64/content-small-standard-local.json",
+            "results/diagnostics/linux-x64/commerce-small-standard-local.json",
+            "results/diagnostics/linux-x64/dashboard-small-standard-local.json",
+            "results/diagnostics/linux-x64/data-small-standard-local.json",
+            "results/diagnostics/linux-x64/dynamic-small-standard-local.json",
+            "results/diagnostics/linux-x64/workspace-small-standard-local.json"
+          ],
+          "partial": {
+            "mac-x64/chromium": 5,
+            "mac-x64/firefox": 5,
+            "mac-x64/webkit": 5
+          },
+          "platforms": [
+            "linux-arm64/chromium",
+            "linux-arm64/firefox",
+            "linux-arm64/webkit",
+            "linux-x64/chromium",
+            "linux-x64/firefox",
+            "linux-x64/webkit"
+          ],
+          "verified": [
+            "Direct links to static guide pages",
+            "Cart changes and order confirmation in the test app",
+            "State updates and alert filtering",
+            "Sort, update and page through inventory",
+            "User-specific server response preserved on hydration",
+            "Notebook editing, undo and restoration on reload"
+          ],
+          "verifiedPoints": 43.6
+        }
+      }
+    }
+  },
+  "version": "breadth-0.1"
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Instrument check</title></head>
+<body>
+<button id="instant">Change</button><button id="delay">Delay 50 ms</button>
+<output id="result" data-rev="0">Baseline</output><p id="ready">Ready</p>
+<section id="rows"></section>
+<script>
+const result=document.getElementById('result');
+function finish(){
+  result.textContent='Updated';
+  result.dataset.rev=String(Number(result.dataset.rev)+1);
+}
+document.getElementById('instant').onclick=finish;
+document.getElementById('delay').onclick=()=>setTimeout(finish,50);
+const retained=[];
+window.allocate=()=>{
+  const data=new Uint8Array(16*1024*1024);
+  for(let i=0;i<data.length;i+=4096)data[i]=7;
+  retained.push(data);
+  return retained.reduce((sum,a)=>sum+a.byteLength,0);
+};
+window.mutate=async()=>{
+  const rows=document.getElementById('rows');
+  const start=performance.now();
+  for(let i=0;i<500;i++){
+    const row=document.createElement('article');
+    row.textContent='Observation '+i;
+    rows.append(row);
+  }
+  const height=rows.offsetHeight;
+  const count=rows.childElementCount;
+  rows.replaceChildren();
+  // A synchronous clock would miss the cost of a queued MutationObserver.
+  await Promise.resolve();
+  const elapsed=performance.now()-start;
+  return {count,height,elapsed};
+};
+window.work=()=>{
+  const start=performance.now();
+  let x=0;
+  while(performance.now()-start<100)x++;
+  return {elapsed:performance.now()-start,iterations:x};
+};
+</script>
+</body></html>

@@ -1,0 +1,108 @@
+{
+  "actix-web": {
+    "paths": [
+      "actix-web/src"
+    ],
+    "repo": "actix/actix-web",
+    "revision": "abda0a5bf7b0bd49de6bb01a9016584fa11e9876"
+  },
+  "astro": {
+    "paths": [
+      "packages/astro/src"
+    ],
+    "repo": "withastro/astro",
+    "revision": "08d50a29ff9723f6b814a09adb1f26b8a65b158f"
+  },
+  "axum": {
+    "paths": [
+      "axum/src"
+    ],
+    "repo": "tokio-rs/axum",
+    "revision": "133278535090f868058bdc2969e74d63a00fd161"
+  },
+  "express": {
+    "paths": [
+      "lib"
+    ],
+    "repo": "expressjs/express",
+    "revision": "2b40687138943154feb41dbf378b3c795db54c72"
+  },
+  "fastify": {
+    "paths": [
+      "lib",
+      "fastify.js"
+    ],
+    "repo": "fastify/fastify",
+    "revision": "cacaf30e2d2b7e476baa06760ccf9aea4cd1d49a"
+  },
+  "gin": {
+    "paths": [
+      "."
+    ],
+    "repo": "gin-gonic/gin",
+    "revision": "83c3daf63456e7c05774e27678c345cad2f11a8d"
+  },
+  "go-net-http": {
+    "paths": [
+      "src/net/http"
+    ],
+    "repo": "golang/go",
+    "revision": "b51e97ec82b330e7e006e7bb08d73aac56bcda35"
+  },
+  "hono": {
+    "paths": [
+      "src"
+    ],
+    "repo": "honojs/hono",
+    "revision": "62afa2ad9d617db720ba97a1bec20aa75116f615"
+  },
+  "krate": {
+    "paths": [
+      "packages/runtime/src"
+    ],
+    "repo": "kratejs/krate",
+    "revision": "0a95ddee803a9542bea693cb51b26a74e224fd1f"
+  },
+  "next-js": {
+    "paths": [
+      "packages/next/src"
+    ],
+    "repo": "vercel/next.js",
+    "revision": "441c61fb0d5a8179c67e7ba96c3c0ec077e6f748"
+  },
+  "nuxt": {
+    "paths": [
+      "packages/nuxt/src"
+    ],
+    "repo": "nuxt/nuxt",
+    "revision": "96cbd2c2939abc276c50c6b531f0db2b853df40a"
+  },
+  "opon": {
+    "paths": [
+      "crates/opon-vm/src"
+    ],
+    "repo": "kratejs/opon",
+    "revision": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7"
+  },
+  "react-router": {
+    "paths": [
+      "packages/react-router/lib"
+    ],
+    "repo": "remix-run/react-router",
+    "revision": "30e51948fba1cbb78ea9f0744b2b439b046e8707"
+  },
+  "sveltekit": {
+    "paths": [
+      "packages/kit/src"
+    ],
+    "repo": "sveltejs/kit",
+    "revision": "9112acd89ed299c8f58064b4770cd8fd561ada7d"
+  },
+  "vite-react": {
+    "paths": [
+      "packages/vite/src"
+    ],
+    "repo": "vitejs/vite",
+    "revision": "744c1c3c6a98234674b51a081467c4c17e16337f"
+  }
+}

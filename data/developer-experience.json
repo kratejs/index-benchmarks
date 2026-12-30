@@ -1,0 +1,618 @@
+{
+  "krate": {
+    "summary": "A tester hit a context error after many hot reloads in Krate 0.5.0-rc.13. Restarting the dev server cleared it and production was unaffected. For a large app, try editing shared providers while several pages are open.",
+    "sources": [
+      {
+        "title": "Context and hot reload · #81 (2026)",
+        "url": "https://github.com/kratejs/krate/issues/81"
+      }
+    ],
+    "scope": "Single project report about a release candidate. No independent rating found."
+  },
+  "next-js": {
+    "summary": "A shop developer found that the same product appeared under different cache keys depending on the category page. If you rely on a CDN, compare cache hits across navigation paths before estimating hosting costs.",
+    "sources": [
+      {
+        "title": "State of JS 2025 · meta frameworks",
+        "url": "https://2025.stateofjs.com/en-US/libraries/meta-frameworks/"
+      },
+      {
+        "title": "Server components and CDN caching · #65335 (2024)",
+        "url": "https://github.com/vercel/next.js/issues/65335"
+      }
+    ],
+    "rating": "55% positive · State of JS 2025",
+    "scope": "Among survey respondents who used it and expressed an opinion."
+  },
+  "astro": {
+    "summary": "A developer reported that a React 19 integration built locally but failed during Cloudflare deployment on Astro 5.1.1. The example later worked on the Astro 6 beta. Run a preview deploy when changing either the adapter or the framework.",
+    "sources": [
+      {
+        "title": "State of JS 2025 · meta frameworks",
+        "url": "https://2025.stateofjs.com/en-US/libraries/meta-frameworks/"
+      },
+      {
+        "title": "React and Cloudflare deployment · #12824 (2024)",
+        "url": "https://github.com/withastro/astro/issues/12824"
+      }
+    ],
+    "rating": "94% positive · State of JS 2025",
+    "scope": "Among survey respondents who used it and expressed an opinion."
+  },
+  "nuxt": {
+    "summary": "Nuxt’s separation of app and server code gives contributors a place to start. The design thread shows where the boundary gets less obvious. When asked where to put types used by both, a contributor recommended the shared/types directory.",
+    "sources": [
+      {
+        "title": "State of JS 2025 · meta frameworks",
+        "url": "https://2025.stateofjs.com/en-US/libraries/meta-frameworks/"
+      },
+      {
+        "title": "Directory structure proposal · #26444 (2024)",
+        "url": "https://github.com/nuxt/nuxt/issues/26444"
+      }
+    ],
+    "rating": "80% positive · State of JS 2025",
+    "scope": "Among survey respondents who used it and expressed an opinion."
+  },
+  "sveltekit": {
+    "summary": "A developer wanted to refresh one request without rerunning a whole page load. The discussion closed after contributors identified remote functions as a way to handle this. Try it with a live panel beside a slow report.",
+    "sources": [
+      {
+        "title": "State of JS 2025 · meta frameworks",
+        "url": "https://2025.stateofjs.com/en-US/libraries/meta-frameworks/"
+      },
+      {
+        "title": "Partial data invalidation · #11500 (2024)",
+        "url": "https://github.com/sveltejs/kit/issues/11500"
+      }
+    ],
+    "rating": "88% positive · State of JS 2025",
+    "scope": "Among survey respondents who used it and expressed an opinion."
+  },
+  "remix": {
+    "summary": "A developer trying to create a blank project reported the same missing dependency with three package managers. For an existing Remix team, keep a working starter pinned and test a fresh install whenever you change versions.",
+    "sources": [
+      {
+        "title": "State of JS 2025 · meta frameworks",
+        "url": "https://2025.stateofjs.com/en-US/libraries/meta-frameworks/"
+      },
+      {
+        "title": "Starter installation report · #10299 (2024)",
+        "url": "https://github.com/remix-run/remix/issues/10299"
+      }
+    ],
+    "rating": "68% positive · State of JS 2025",
+    "scope": "Among survey respondents who used it and expressed an opinion. The 2025 survey covers Remix by name. It does not separate major versions."
+  },
+  "react-router": {
+    "summary": "One React Router 6.7 user saw an effect run again when its search-parameter setter changed identity. For filter-heavy pages, test browser history and count network calls while changing filters.",
+    "sources": [
+      {
+        "title": "Search parameters and effects · #9991 (2023)",
+        "url": "https://github.com/remix-run/react-router/issues/9991"
+      }
+    ],
+    "scope": "Individual report. No comparable survey rating found."
+  },
+  "solidstart": {
+    "summary": "A developer struggled to access Cloudflare bindings locally. The project later pointed to Cloudflare’s Vite plugin for SolidStart v2. If your app depends on edge storage, try the same read and write locally and in a preview deployment.",
+    "sources": [
+      {
+        "title": "State of JS 2025 · meta frameworks",
+        "url": "https://2025.stateofjs.com/en-US/libraries/meta-frameworks/"
+      },
+      {
+        "title": "Cloudflare development workflow · #1394 (2024)",
+        "url": "https://github.com/solidjs/solid-start/issues/1394"
+      }
+    ],
+    "rating": "80% positive · State of JS 2025",
+    "scope": "Among survey respondents who used it and expressed an opinion. 452 reported using SolidStart, including those without an opinion."
+  },
+  "vite-react": {
+    "summary": "A React team had come to rely on instant updates, then lost time debugging stale screens around circular imports. If edits stop appearing, compare a full refresh and trace the import cycle before rewriting component state.",
+    "sources": [
+      {
+        "title": "React hot updates and import cycles · #18217 (2024)",
+        "url": "https://github.com/vitejs/vite/issues/18217"
+      },
+      {
+        "title": "State of JS 2025 · build tools",
+        "url": "https://2025.stateofjs.com/en-US/libraries/build-tools/"
+      },
+      {
+        "title": "State of JS 2025 · front end frameworks",
+        "url": "https://2025.stateofjs.com/en-US/libraries/front-end-frameworks/"
+      }
+    ],
+    "scope": "One team’s report. State of JS surveys Vite and React separately, so there is no combined rating."
+  },
+  "angular": {
+    "summary": "A developer found read-only signal inputs awkward when a parent had to configure projected content without access to its template. Try that pattern in your shared component library before adopting signals across every input.",
+    "sources": [
+      {
+        "title": "State of JS 2025 · front end frameworks",
+        "url": "https://2025.stateofjs.com/en-US/libraries/front-end-frameworks/"
+      },
+      {
+        "title": "Signal inputs and projected content · #54782 (2024)",
+        "url": "https://github.com/angular/angular/issues/54782"
+      }
+    ],
+    "rating": "48% positive · State of JS 2025",
+    "scope": "Among survey respondents who used it and expressed an opinion."
+  },
+  "qwik-city": {
+    "summary": "A Node and Express user reported broken generated imports after upgrading to 1.4.1. A contributor proposed reverting the change, which had targeted preview mode. Check both preview and production server startup on upgrades.",
+    "sources": [
+      {
+        "title": "Qwik City deployment · #5774 (2024)",
+        "url": "https://github.com/QwikDev/qwik/issues/5774"
+      },
+      {
+        "title": "State of JS 2025 · front end frameworks",
+        "url": "https://2025.stateofjs.com/en-US/libraries/front-end-frameworks/"
+      }
+    ],
+    "scope": "Deployment discussion. The State of JS rating covers Qwik generally, so it is omitted here."
+  },
+  "tanstack-start": {
+    "summary": "Developers reported a flash of unstyled content with CSS Modules. One team traced its production case to CSS caching at the host. Compare a cold page load in production with local development before rewriting styles.",
+    "sources": [
+      {
+        "title": "CSS Modules on first render · #3023 (2024)",
+        "url": "https://github.com/TanStack/router/issues/3023"
+      },
+      {
+        "title": "State of JS 2025 · meta frameworks",
+        "url": "https://2025.stateofjs.com/en-US/libraries/meta-frameworks/"
+      }
+    ],
+    "scope": "Developer discussion. State of JS 2025 lists Start in write-ins, which measure mentions only."
+  },
+  "gatsby": {
+    "summary": "An upgrade request flagged Gatsby 5.14’s React version constraint. The same thread later announced React 19 support in 5.16. Check the extensions your site depends on before deciding whether an older migration warning still matters.",
+    "sources": [
+      {
+        "title": "State of JS 2025 · meta frameworks",
+        "url": "https://2025.stateofjs.com/en-US/libraries/meta-frameworks/"
+      },
+      {
+        "title": "React 19 support in Gatsby 5.16 · #39180 (2024)",
+        "url": "https://github.com/gatsbyjs/gatsby/issues/39180"
+      }
+    ],
+    "rating": "24% positive · State of JS 2025",
+    "scope": "Among survey respondents who used it and expressed an opinion."
+  },
+  "fresh": {
+    "summary": "A developer asked how to move a Fresh app to Tailwind 4. If styling is central to your workflow, try carrying one real page through a tooling upgrade before standardising on a starter.",
+    "sources": [
+      {
+        "title": "State of JS 2025 · meta frameworks",
+        "url": "https://2025.stateofjs.com/en-US/libraries/meta-frameworks/"
+      },
+      {
+        "title": "Tailwind upgrade question · #2819 (2025)",
+        "url": "https://github.com/freshframework/fresh/issues/2819"
+      }
+    ],
+    "rating": "75% positive · State of JS 2025",
+    "scope": "Among survey respondents who used it and expressed an opinion. 377 reported using Fresh, including those without an opinion."
+  },
+  "hugo": {
+    "summary": "Even after two years with Hugo, one user struggled to generate links that respected the base URL. A reply suggested render hooks for links and images. Preview your theme at the domain root and under a subdirectory.",
+    "sources": [
+      {
+        "title": "Theme links and base URLs · #10606 (2023)",
+        "url": "https://github.com/gohugoio/hugo/issues/10606"
+      }
+    ],
+    "scope": "Project discussion. No comparable survey rating found."
+  },
+  "eleventy": {
+    "summary": "A contributor proposed combining cached output and Git changes to speed up incremental builds on CI. In a content-heavy project, compare a clean build against one that reuses output after deleting a page.",
+    "sources": [
+      {
+        "title": "Incremental builds on CI · #2775 (2023)",
+        "url": "https://github.com/11ty/buildawesome/issues/2775"
+      }
+    ],
+    "scope": "Eleventy 2.0 proposal in the renamed project tracker. No comparable rating found."
+  },
+  "zola": {
+    "summary": "A contributor wanted to publish content in formats beyond Markdown. If writers already use Pandoc, try moving a chapter with links and metadata through the full pipeline to see how much conversion you need.",
+    "sources": [
+      {
+        "title": "Additional content formats · #2790 (2025)",
+        "url": "https://github.com/getzola/zola/issues/2790"
+      }
+    ],
+    "scope": "Individual report. No comparable survey rating found."
+  },
+  "express": {
+    "summary": "An Express 5.1 user hit an obscure parser error after upgrading. Replies pointed to changed route syntax, including the need to name wildcard parameters. Audit catch-all routes first if an upgrade fails on startup.",
+    "sources": [
+      {
+        "title": "State of JS 2025 · back end frameworks",
+        "url": "https://2025.stateofjs.com/en-US/libraries/back-end-frameworks/"
+      },
+      {
+        "title": "Route parser error on upgrade · #6428 (2025)",
+        "url": "https://github.com/expressjs/express/issues/6428"
+      }
+    ],
+    "rating": "81% positive · State of JS 2025",
+    "scope": "Among survey respondents who used it and expressed an opinion."
+  },
+  "fastify": {
+    "summary": "The Fastify 5 release checklist coordinated official plugin updates with an upgrade guide. That gives migrations a clear starting point. Check third-party plugins separately, especially those that wrap request or response hooks.",
+    "sources": [
+      {
+        "title": "State of JS 2025 · back end frameworks",
+        "url": "https://2025.stateofjs.com/en-US/libraries/back-end-frameworks/"
+      },
+      {
+        "title": "Version 5 release checklist · #5453 (2024)",
+        "url": "https://github.com/fastify/fastify/issues/5453"
+      }
+    ],
+    "rating": "86% positive · State of JS 2025",
+    "scope": "Among survey respondents who used it and expressed an opinion."
+  },
+  "hono": {
+    "summary": "A developer wanted the typed RPC client to understand responses from middleware. The project reported a fix in 4.10.0. Try an expired session to see whether your client catches the authentication error shape at compile time.",
+    "sources": [
+      {
+        "title": "State of JS 2025 · back end frameworks",
+        "url": "https://2025.stateofjs.com/en-US/libraries/back-end-frameworks/"
+      },
+      {
+        "title": "Middleware and RPC response types · #2719 (2024)",
+        "url": "https://github.com/honojs/hono/issues/2719"
+      }
+    ],
+    "rating": "95% positive · State of JS 2025",
+    "scope": "Among survey respondents who used it and expressed an opinion."
+  },
+  "elysia": {
+    "summary": "One developer wanted more guidance on how to structure a growing service, citing NestJS and Spring Boot. Before splitting work across teams, agree on where routes, validation and shared dependencies belong.",
+    "sources": [
+      {
+        "title": "State of JS 2025 · back end frameworks",
+        "url": "https://2025.stateofjs.com/en-US/libraries/back-end-frameworks/"
+      },
+      {
+        "title": "Application structure proposal · #595 (2024)",
+        "url": "https://github.com/elysiajs/elysia/issues/595"
+      }
+    ],
+    "rating": "91% positive · State of JS 2025",
+    "scope": "Among survey respondents who used it and expressed an opinion."
+  },
+  "axum": {
+    "summary": "One developer credited Axum with making Rust backend work more enjoyable. Another asked for a simpler graceful shutdown path in 0.7. Include a deployment with in-flight requests in your trial alongside writing the handlers.",
+    "sources": [
+      {
+        "title": "Stack Overflow Developer Survey 2025 · Admired",
+        "url": "https://survey.stackoverflow.co/2025/technology/#admired-and-desired-da-webframe-webframe-desire-admire"
+      },
+      {
+        "title": "Workplace experience · #2609 (2024)",
+        "url": "https://github.com/tokio-rs/axum/issues/2609"
+      },
+      {
+        "title": "Graceful shutdown in 0.7 · #2419 (2023)",
+        "url": "https://github.com/tokio-rs/axum/issues/2419"
+      }
+    ],
+    "rating": "76.4% admired · Stack Overflow 2025",
+    "scope": "Share of prior-year users in the survey who wanted to keep using it."
+  },
+  "actix-web": {
+    "summary": "A team behind a load balancer found that persistent connections made rolling deployments tricky. Test what happens to a second request on an existing connection while a server is shutting down.",
+    "sources": [
+      {
+        "title": "Deploying with persistent connections · #3169 (2023)",
+        "url": "https://github.com/actix/actix-web/issues/3169"
+      }
+    ],
+    "scope": "Individual report. No comparable survey rating found."
+  },
+  "gin": {
+    "summary": "A contributor praised Gin’s adoption but flagged long waits for code review. Follow-up comments differed on whether the backlog was improving. Check recent reviews in the part of Gin you expect to extend before planning around an upstream merge.",
+    "sources": [
+      {
+        "title": "Community discussion on reviews · #3824 (2024)",
+        "url": "https://github.com/gin-gonic/gin/issues/3824"
+      }
+    ],
+    "scope": "Project discussion. No comparable survey rating found."
+  },
+  "go-net-http": {
+    "summary": "Go 1.22 added method matching and wildcards after community feedback. This can remove a routing dependency for a small API. Register overlapping patterns in a startup test because conflicting routes can fail during registration.",
+    "sources": [
+      {
+        "title": "ServeMux design discussion · #61410 (2023)",
+        "url": "https://github.com/golang/go/issues/61410"
+      },
+      {
+        "title": "Go team · Routing enhancements",
+        "url": "https://go.dev/blog/routing-enhancements"
+      }
+    ],
+    "scope": "Community proposal and Go team documentation. No separate net/http rating found."
+  },
+  "opon": {
+    "summary": "Opon documents a Rust embedding API and a command-line path for TypeScript. The Index ran launch, JSON, search and sort tasks. Those leave everyday integration questions open, especially how a failed script reports its location to the host.",
+    "sources": [
+      {
+        "title": "Opon · Getting started and embedding",
+        "url": "https://github.com/kratejs/opon/blob/main/README.md"
+      },
+      {
+        "title": "Index · CLI diagnostics",
+        "url": "https://github.com/kratejs/index-benchmarks/blob/main/results/diagnostics/ecosystem/cli-matrix.json"
+      }
+    ],
+    "scope": "Project documentation and internal diagnostics only. No independent review or rating found."
+  },
+  "v8": {
+    "summary": "A Rust developer had an Android WebView prototype working and still needed clarity about mobile build support. If you embed V8 through Rust, make a release build for each target architecture before investing in the bridge.",
+    "sources": [
+      {
+        "title": "Rust bindings on mobile · #1640 (2024)",
+        "url": "https://github.com/denoland/rusty_v8/issues/1640"
+      }
+    ],
+    "scope": "One Rust binding discussion. No engine-wide rating found."
+  },
+  "javascriptcore": {
+    "summary": "A React Native contributor wanted named JavaScript contexts so multiple app instances were easier to tell apart in Safari Web Inspector. If your host runs several scripts, make sure a developer can identify the right debugging target.",
+    "sources": [
+      {
+        "title": "Naming contexts for debugging · #16 (2025)",
+        "url": "https://github.com/react-native-community/javascriptcore/issues/16"
+      }
+    ],
+    "scope": "One React Native integration request. No engine-wide rating found."
+  },
+  "spidermonkey": {
+    "summary": "A Servo contributor found that compiling SpiderMonkey from source for Android rejected even a small NDK revision change. Teams maintaining a custom engine build should record the toolchain alongside the engine revision.",
+    "sources": [
+      {
+        "title": "Servo Android build report · #634 (2025)",
+        "url": "https://github.com/servo/mozjs/issues/634"
+      }
+    ],
+    "scope": "One Servo build report. No engine-wide rating found."
+  },
+  "quickjs": {
+    "summary": "A downstream packager asked for release tags to make versions easier to identify. This matters if you embed the engine in a shipped product and later need to reproduce the exact sources behind an old build.",
+    "sources": [
+      {
+        "title": "Release tags and packaging · #248 (2024)",
+        "url": "https://github.com/bellard/quickjs/issues/248"
+      }
+    ],
+    "scope": "Individual report. No comparable survey rating found."
+  },
+  "quickjs-ng": {
+    "summary": "A contributor wanted a debugger that worked directly with VS Code or Chrome DevTools. If others will write scripts for your app, try setting a breakpoint in an embedded script using the tools they already use.",
+    "sources": [
+      {
+        "title": "Debugger integration request · #119 (2023)",
+        "url": "https://github.com/quickjs-ng/quickjs/issues/119"
+      }
+    ],
+    "scope": "Individual report. No comparable survey rating found."
+  },
+  "boa": {
+    "summary": "A contributor proposed adding tracing as the engine grew harder to debug with print statements alone. For a Rust host, see whether a failing script can be traced across the boundary to a particular host callback.",
+    "sources": [
+      {
+        "title": "Tracing proposal · #2736 (2023)",
+        "url": "https://github.com/boa-dev/boa/issues/2736"
+      }
+    ],
+    "scope": "Contributor perspective on engine development. No independent rating found."
+  },
+  "hermes": {
+    "summary": "A developer pointed out that npm packages can expect browser helpers such as atob and btoa. Test encoding and decoding on an actual device because the host environment determines which helpers your app receives.",
+    "sources": [
+      {
+        "title": "Base64 helpers in npm packages · #1178 (2023)",
+        "url": "https://github.com/meta/hermes/issues/1178"
+      }
+    ],
+    "scope": "Individual report. No comparable survey rating found."
+  },
+  "jerryscript": {
+    "summary": "A contributor requested a fresh release after changes accumulated since 2021. The thread closed with the announcement of JerryScript 3.0. For firmware with a long support cycle, identify the release that includes each fix you need.",
+    "sources": [
+      {
+        "title": "Release request · #5124 (2024)",
+        "url": "https://github.com/jerryscript-project/jerryscript/issues/5124"
+      }
+    ],
+    "scope": "Project discussion. No comparable survey rating found."
+  },
+  "node-js": {
+    "summary": "The discussion about enabling Temporal shows how a useful feature can reach the engine before an application can count on it. For a shared package, run date handling tests on the oldest Node version you support.",
+    "sources": [
+      {
+        "title": "Stack Overflow Developer Survey 2025 · Admired",
+        "url": "https://survey.stackoverflow.co/2025/technology/#admired-and-desired-da-webframe-webframe-desire-admire"
+      },
+      {
+        "title": "Temporal rollout discussion · #57127 (2025)",
+        "url": "https://github.com/nodejs/node/issues/57127"
+      }
+    ],
+    "rating": "52.2% admired · Stack Overflow 2025",
+    "scope": "Share of prior-year users in the survey who wanted to keep using it."
+  },
+  "bun": {
+    "summary": "A developer reported conflicts between Bun and Node type declarations. The small example later passed, but a larger project still gave mixed results. Run a full type check on the shared workspace before switching individual packages.",
+    "sources": [
+      {
+        "title": "Bun and Node type declarations · #8761 (2024)",
+        "url": "https://github.com/oven-sh/bun/issues/8761"
+      },
+      {
+        "title": "State of JS 2025 · build tools",
+        "url": "https://2025.stateofjs.com/en-US/libraries/build-tools/"
+      }
+    ],
+    "scope": "Developer discussion. The State of JS build-tools survey is outside the scope of this runtime comparison."
+  },
+  "deno": {
+    "summary": "A Windows user could import Playwright from npm but hit a process error when launching Chromium on a Deno 2.1.7 canary build. For automation, verify that your script can actually launch and close the tools it calls.",
+    "sources": [
+      {
+        "title": "Stack Overflow Developer Survey 2025 · Admired",
+        "url": "https://survey.stackoverflow.co/2025/technology/#admired-and-desired-da-webframe-webframe-desire-admire"
+      },
+      {
+        "title": "Launching Playwright on Windows · #27869 (2025)",
+        "url": "https://github.com/denoland/deno/issues/27869"
+      }
+    ],
+    "rating": "52.1% admired · Stack Overflow 2025",
+    "scope": "Share of prior-year users in the survey who wanted to keep using it."
+  },
+  "krate-native-cpu": {
+    "summary": "The Apple silicon preview checklist asks testers to revisit text fallback, Finder handoff and VoiceOver in an installed app. Try opening a document from Finder and navigating it by keyboard to see how much desktop integration remains.",
+    "sources": [
+      {
+        "title": "Apple silicon preview checks · #174 (2026)",
+        "url": "https://github.com/kratejs/krate/issues/174"
+      }
+    ],
+    "scope": "Maintainer preview checklist only. No independent user rating found."
+  },
+  "krate-native-gpui": {
+    "summary": "The Windows x64 preview uses Direct3D to present pixels drawn by the CPU. Enabling GPUI takes a compatible build and explicit window settings. Verify the packaged renderer and recovery path on a second Windows machine.",
+    "sources": [
+      {
+        "title": "Windows GPUI preview · #183 (2026)",
+        "url": "https://github.com/kratejs/krate/issues/183"
+      },
+      {
+        "title": "Krate · Renderer selection",
+        "url": "https://github.com/kratejs/krate/blob/dev/packages/web/src/content/docs/native/renderer.md"
+      }
+    ],
+    "scope": "Maintainer preview checklist only. No independent user rating found."
+  },
+  "krate-webview": {
+    "summary": "Krate defaults to the system webview, so teams can start with their existing web UI. The desktop engine changes across Windows, macOS and Linux. Check keyboard shortcuts, text input and scrolling on each platform you ship.",
+    "sources": [
+      {
+        "title": "Krate · Renderer selection",
+        "url": "https://github.com/kratejs/krate/blob/dev/packages/web/src/content/docs/native/renderer.md"
+      }
+    ],
+    "scope": "Project documentation only. No independent rating found for this renderer."
+  },
+  "electron": {
+    "summary": "A Linux user asked Electron to prefer Wayland by default. For a desktop app, test window placement and screen sharing in both Wayland and X11 sessions before choosing launch settings.",
+    "sources": [
+      {
+        "title": "Stack Overflow Developer Survey 2024 · Admired",
+        "url": "https://survey.stackoverflow.co/2024/technology/#2-other-frameworks-and-libraries"
+      },
+      {
+        "title": "Wayland defaults · #41551 (2024)",
+        "url": "https://github.com/electron/electron/issues/41551"
+      }
+    ],
+    "rating": "41.4% admired · Stack Overflow 2024",
+    "scope": "Share of prior-year users in the survey who wanted to keep using it."
+  },
+  "tauri": {
+    "summary": "A Tauri v1 developer found Ubuntu 24 lacked the WebKitGTK package named in the setup guide. For Linux onboarding, try the instructions for your chosen Tauri version on a clean install of the distribution you support.",
+    "sources": [
+      {
+        "title": "Stack Overflow Developer Survey 2024 · Admired",
+        "url": "https://survey.stackoverflow.co/2024/technology/#2-other-frameworks-and-libraries"
+      },
+      {
+        "title": "Ubuntu and Tauri v1 prerequisites · #9662 (2024)",
+        "url": "https://github.com/tauri-apps/tauri/issues/9662"
+      }
+    ],
+    "rating": "73.8% admired · Stack Overflow 2024",
+    "scope": "Share of prior-year users in the survey who wanted to keep using it. The survey covers Tauri across versions."
+  },
+  "wails": {
+    "summary": "A developer lost Windows cross-compilation from macOS after upgrading the CLI to 2.10.1. A reply recommended updating again and reported a fix. If one machine builds every release, check each target before changing the pinned CLI.",
+    "sources": [
+      {
+        "title": "Cross-compiling for Windows · #4112 (2025)",
+        "url": "https://github.com/wailsapp/wails/issues/4112"
+      }
+    ],
+    "scope": "Project discussion. No comparable survey rating found."
+  },
+  "flutter": {
+    "summary": "The community discussion around Apple’s Liquid Glass design illustrates the work involved in keeping shared widgets visually current. If matching the latest platform controls matters, compare your navigation and dialogs against native examples.",
+    "sources": [
+      {
+        "title": "Stack Overflow Developer Survey 2024 · Admired",
+        "url": "https://survey.stackoverflow.co/2024/technology/#2-other-frameworks-and-libraries"
+      },
+      {
+        "title": "Platform design discussion · #170310 (2025)",
+        "url": "https://github.com/flutter/flutter/issues/170310"
+      }
+    ],
+    "rating": "60.6% admired · Stack Overflow 2024",
+    "scope": "Share of prior-year users in the survey who wanted to keep using it. The survey covers Flutter across platforms, including mobile."
+  },
+  "slint": {
+    "summary": "A Rust developer looking for system tray support described event loop conflicts and extra dependencies with external libraries. If the app must keep running after its window closes, prototype that lifecycle first.",
+    "sources": [
+      {
+        "title": "System tray integration · #6053 (2024)",
+        "url": "https://github.com/slint-ui/slint/issues/6053"
+      }
+    ],
+    "scope": "Individual report. No comparable survey rating found."
+  },
+  "qt": {
+    "summary": "A Qt forum thread shows how a Windows application can compile while its QML imports are missing from the deployed folder. Check the QML source directory passed to the deployment tool, then launch the package on a machine without Qt installed.",
+    "sources": [
+      {
+        "title": "Stack Overflow Developer Survey 2024 · Admired",
+        "url": "https://survey.stackoverflow.co/2024/technology/#2-other-frameworks-and-libraries"
+      },
+      {
+        "title": "Qt Forum · Deploying QML on Windows",
+        "url": "https://forum.qt.io/topic/147330/exe-file-is-not-opening/18"
+      }
+    ],
+    "rating": "46.5% admired · Stack Overflow 2024",
+    "scope": "Share of prior-year users in the survey who wanted to keep using it. Survey covers Qt generally. The forum example uses Qt 5 on Windows."
+  },
+  "avalonia": {
+    "summary": "A Linux screen reader user reported inaccessible apps in 2024. Contributors later reported AT-SPI2 support in Avalonia 12. Test the current app with a screen reader to verify that focus changes and labels are announced.",
+    "sources": [
+      {
+        "title": "Linux accessibility feedback · #14275 (2024)",
+        "url": "https://github.com/AvaloniaUI/Avalonia/issues/14275"
+      }
+    ],
+    "scope": "End-user feedback and project follow-up. No comparable developer rating found."
+  },
+  "react-native-windows": {
+    "summary": "An Expo user documented workarounds for adding Windows to a React Native app. A reply pointed to custom prebuild plugins as a starting point. Try packaging one existing app with a native dependency to see how much setup can be shared.",
+    "sources": [
+      {
+        "title": "Expo workflow on Windows · #13534 (2024)",
+        "url": "https://github.com/microsoft/react-native-windows/issues/13534"
+      }
+    ],
+    "scope": "Project discussion. No comparable survey rating found."
+  }
+}

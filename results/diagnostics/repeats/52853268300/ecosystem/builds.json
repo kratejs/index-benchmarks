@@ -1,0 +1,165 @@
+{
+  "github": {
+    "artifact": 18282743061,
+    "artifact_digest": "sha256:ddc18d01931b14d94d56c154c263bd22348b1d01edd0fe201083325d003485b0",
+    "job": 163616046476,
+    "revision": "c53323fd5437d12b42e286b86066481f65cf11ac",
+    "run": 52853268300
+  },
+  "ranked": false,
+  "result": {
+    "builds": {
+      "astro": [
+        {
+          "corpus": "191df4c6d9c1043cb8987ce6fac3cee0622a303c95602f12ebf5e34f01eb2caf",
+          "cpu_s": 2.45,
+          "elapsed_ms": 1818.912199,
+          "max_rss_kib": 385192,
+          "output_bytes": 594856,
+          "pages": 1000,
+          "phase": "clean"
+        },
+        {
+          "corpus": "191df4c6d9c1043cb8987ce6fac3cee0622a303c95602f12ebf5e34f01eb2caf",
+          "cpu_s": 2.3,
+          "elapsed_ms": 1823.135624,
+          "max_rss_kib": 348932,
+          "output_bytes": 594856,
+          "pages": 1000,
+          "phase": "warm"
+        },
+        {
+          "corpus": "28f1c5d759288732e6cc4e25b0d6d3f2ca6bf91556608e116b22152e5ee9e237",
+          "cpu_s": 2.3200000000000003,
+          "elapsed_ms": 1868.95162,
+          "max_rss_kib": 346492,
+          "output_bytes": 594864,
+          "pages": 1000,
+          "phase": "edited"
+        }
+      ],
+      "krate": [
+        {
+          "corpus": "191df4c6d9c1043cb8987ce6fac3cee0622a303c95602f12ebf5e34f01eb2caf",
+          "cpu_s": 0.62,
+          "elapsed_ms": 515.287719,
+          "max_rss_kib": 155168,
+          "output_bytes": 455532,
+          "pages": 1000,
+          "phase": "clean"
+        },
+        {
+          "corpus": "191df4c6d9c1043cb8987ce6fac3cee0622a303c95602f12ebf5e34f01eb2caf",
+          "cpu_s": 0.58,
+          "elapsed_ms": 565.322137,
+          "max_rss_kib": 73936,
+          "output_bytes": 422466,
+          "pages": 1000,
+          "phase": "warm"
+        },
+        {
+          "corpus": "28f1c5d759288732e6cc4e25b0d6d3f2ca6bf91556608e116b22152e5ee9e237",
+          "cpu_s": 0.5700000000000001,
+          "elapsed_ms": 465.312088,
+          "max_rss_kib": 72920,
+          "output_bytes": 422508,
+          "pages": 1000,
+          "phase": "edited"
+        }
+      ],
+      "next-js": [
+        {
+          "corpus": "191df4c6d9c1043cb8987ce6fac3cee0622a303c95602f12ebf5e34f01eb2caf",
+          "cpu_s": 7.86,
+          "elapsed_ms": 2784.608186,
+          "max_rss_kib": 433860,
+          "output_bytes": 983246,
+          "pages": 1000,
+          "phase": "clean"
+        },
+        {
+          "corpus": "191df4c6d9c1043cb8987ce6fac3cee0622a303c95602f12ebf5e34f01eb2caf",
+          "cpu_s": 2.0700000000000003,
+          "elapsed_ms": 1175.562402,
+          "max_rss_kib": 303044,
+          "output_bytes": 983246,
+          "pages": 1000,
+          "phase": "warm"
+        },
+        {
+          "corpus": "28f1c5d759288732e6cc4e25b0d6d3f2ca6bf91556608e116b22152e5ee9e237",
+          "cpu_s": 2.02,
+          "elapsed_ms": 1119.71321,
+          "max_rss_kib": 297008,
+          "output_bytes": 983254,
+          "pages": 1000,
+          "phase": "edited"
+        }
+      ],
+      "nuxt": [
+        {
+          "corpus": "191df4c6d9c1043cb8987ce6fac3cee0622a303c95602f12ebf5e34f01eb2caf",
+          "cpu_s": 6.01,
+          "elapsed_ms": 3879.464099,
+          "max_rss_kib": 465184,
+          "output_bytes": 571733,
+          "pages": 1000,
+          "phase": "clean"
+        },
+        {
+          "corpus": "191df4c6d9c1043cb8987ce6fac3cee0622a303c95602f12ebf5e34f01eb2caf",
+          "cpu_s": 5.66,
+          "elapsed_ms": 3324.457648,
+          "max_rss_kib": 449324,
+          "output_bytes": 571733,
+          "pages": 1000,
+          "phase": "warm"
+        },
+        {
+          "corpus": "28f1c5d759288732e6cc4e25b0d6d3f2ca6bf91556608e116b22152e5ee9e237",
+          "cpu_s": 5.57,
+          "elapsed_ms": 3274.070303,
+          "max_rss_kib": 455584,
+          "output_bytes": 571741,
+          "pages": 1000,
+          "phase": "edited"
+        }
+      ],
+      "sveltekit": [
+        {
+          "corpus": "191df4c6d9c1043cb8987ce6fac3cee0622a303c95602f12ebf5e34f01eb2caf",
+          "cpu_s": 3.38,
+          "elapsed_ms": 2475.974266,
+          "max_rss_kib": 425148,
+          "output_bytes": 461815,
+          "pages": 1000,
+          "phase": "clean"
+        },
+        {
+          "corpus": "191df4c6d9c1043cb8987ce6fac3cee0622a303c95602f12ebf5e34f01eb2caf",
+          "cpu_s": 3.3899999999999997,
+          "elapsed_ms": 2570.779565,
+          "max_rss_kib": 429944,
+          "output_bytes": 461815,
+          "pages": 1000,
+          "phase": "warm"
+        },
+        {
+          "corpus": "28f1c5d759288732e6cc4e25b0d6d3f2ca6bf91556608e116b22152e5ee9e237",
+          "cpu_s": 3.3699999999999997,
+          "elapsed_ms": 2922.52663,
+          "max_rss_kib": 425292,
+          "output_bytes": 461823,
+          "pages": 1000,
+          "phase": "edited"
+        }
+      ]
+    },
+    "fixture": "Static packaging of pre-generated guides",
+    "host": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "image": "20261129.29.1",
+    "node": "v24.24.0",
+    "ranked": false,
+    "revision": "c53323fd5437d12b42e286b86066481f65cf11ac"
+  }
+}

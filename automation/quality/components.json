@@ -1,0 +1,347 @@
+{
+  "actix-web": {
+    "paths": [
+      "actix-web/src"
+    ],
+    "repo": "actix/actix-web",
+    "revision": "abda0a5bf7b0bd49de6bb01a9016584fa11e9876"
+  },
+  "angular": {
+    "paths": [
+      "packages/core/src"
+    ],
+    "repo": "angular/angular",
+    "revision": "219dac6cdd33f8e1846876c9e7e142cdfbe21a61"
+  },
+  "astro": {
+    "paths": [
+      "packages/astro/src"
+    ],
+    "repo": "withastro/astro",
+    "revision": "08d50a29ff9723f6b814a09adb1f26b8a65b158f"
+  },
+  "avalonia": {
+    "paths": [
+      "src/Avalonia.Controls"
+    ],
+    "repo": "AvaloniaUI/Avalonia",
+    "revision": "8fda205ba2bb5e90534eebf3594d90560b14fae4"
+  },
+  "axum": {
+    "paths": [
+      "axum/src"
+    ],
+    "repo": "tokio-rs/axum",
+    "revision": "133278535090f868058bdc2969e74d63a00fd161"
+  },
+  "boa": {
+    "paths": [
+      "core/engine/src"
+    ],
+    "repo": "boa-dev/boa",
+    "revision": "868f9dd6fef18ae558cbe19296c9451a629092a8"
+  },
+  "bun": {
+    "paths": [
+      "src/runtime/api"
+    ],
+    "repo": "oven-sh/bun",
+    "revision": "eb0b80c9f7029945e9587a05bdaf62cca6cfbf98"
+  },
+  "deno": {
+    "paths": [
+      "libs/core"
+    ],
+    "repo": "denoland/deno",
+    "revision": "c47fc1c0d453d6b077002749dcbf7e1d988b6139"
+  },
+  "electron": {
+    "paths": [
+      "shell/browser/api"
+    ],
+    "repo": "electron/electron",
+    "revision": "54b8578b4db6f629df14f2ee884235863ef710c8"
+  },
+  "eleventy": {
+    "paths": [
+      "src"
+    ],
+    "repo": "11ty/buildawesome",
+    "revision": "bf162512231ba72507d4bc23c77dbe04225af98f"
+  },
+  "elysia": {
+    "paths": [
+      "src"
+    ],
+    "repo": "elysiajs/elysia",
+    "revision": "80f63b9ec0d32f5ba85b2ec15c840347073e2dcd"
+  },
+  "express": {
+    "paths": [
+      "lib"
+    ],
+    "repo": "expressjs/express",
+    "revision": "2b40687138943154feb41dbf378b3c795db54c72"
+  },
+  "fastify": {
+    "paths": [
+      "lib",
+      "fastify.js"
+    ],
+    "repo": "fastify/fastify",
+    "revision": "cacaf30e2d2b7e476baa06760ccf9aea4cd1d49a"
+  },
+  "flutter": {
+    "paths": [
+      "packages/flutter/lib/src/widgets"
+    ],
+    "repo": "flutter/flutter",
+    "revision": "ce3a8f02b1a8ab9c7ab2612ca7d5159069638274"
+  },
+  "fresh": {
+    "paths": [
+      "packages/fresh/src"
+    ],
+    "repo": "freshframework/fresh",
+    "revision": "86d6cdeb331a719cf8b1c85bf5e43c8ffa889b3b"
+  },
+  "gatsby": {
+    "paths": [
+      "packages/gatsby/src"
+    ],
+    "repo": "gatsbyjs/gatsby",
+    "revision": "ba357101b49167365f814ce3914c617dab43c0b0"
+  },
+  "gin": {
+    "paths": [
+      "."
+    ],
+    "repo": "gin-gonic/gin",
+    "revision": "83c3daf63456e7c05774e27678c345cad2f11a8d"
+  },
+  "go-net-http": {
+    "paths": [
+      "src/net/http"
+    ],
+    "repo": "golang/go",
+    "revision": "b51e97ec82b330e7e006e7bb08d73aac56bcda35"
+  },
+  "hermes": {
+    "paths": [
+      "lib/VM"
+    ],
+    "repo": "meta/hermes",
+    "revision": "0eb9b94e72438fa29e298f1756b96e38cfa3e033"
+  },
+  "hono": {
+    "paths": [
+      "src"
+    ],
+    "repo": "honojs/hono",
+    "revision": "62afa2ad9d617db720ba97a1bec20aa75116f615"
+  },
+  "hugo": {
+    "paths": [
+      "hugolib"
+    ],
+    "repo": "gohugoio/hugo",
+    "revision": "08b75b5314234636773036d8273404e20b5fc515"
+  },
+  "javascriptcore": {
+    "paths": [
+      "Source/JavaScriptCore/interpreter"
+    ],
+    "repo": "WebKit/WebKit",
+    "revision": "cf5670cf41eb2b4c135d1fb4d6c62c3907c64fa9"
+  },
+  "jerryscript": {
+    "paths": [
+      "jerry-core/ecma"
+    ],
+    "repo": "jerryscript-project/jerryscript",
+    "revision": "b7069350c2e52e7dc721dfb75f067147bd79b39b"
+  },
+  "krate": {
+    "paths": [
+      "packages/runtime/src"
+    ],
+    "repo": "kratejs/krate",
+    "revision": "0a95ddee803a9542bea693cb51b26a74e224fd1f"
+  },
+  "krate-native-cpu": {
+    "paths": [
+      "crates/krate-soft/src/blit.rs",
+      "crates/krate-native-renderer/src"
+    ],
+    "repo": "kratejs/krate",
+    "revision": "63d9ea1117201055b5e7b4374b80e627dddd43f1"
+  },
+  "krate-native-gpui": {
+    "paths": [
+      "crates/krate-soft/src/win32/gpui.rs"
+    ],
+    "repo": "kratejs/krate",
+    "revision": "63d9ea1117201055b5e7b4374b80e627dddd43f1"
+  },
+  "krate-webview": {
+    "paths": [
+      "crates/krate-native-platform/src/mac/webview.rs",
+      "crates/krate-native-platform/src/win/webview.rs"
+    ],
+    "repo": "kratejs/krate",
+    "revision": "63d9ea1117201055b5e7b4374b80e627dddd43f1"
+  },
+  "next-js": {
+    "paths": [
+      "packages/next/src"
+    ],
+    "repo": "vercel/next.js",
+    "revision": "441c61fb0d5a8179c67e7ba96c3c0ec077e6f748"
+  },
+  "node-js": {
+    "paths": [
+      "lib"
+    ],
+    "repo": "nodejs/node",
+    "revision": "3131ab4239a980cfe0f7993cdda9185f78b2cb51"
+  },
+  "nuxt": {
+    "paths": [
+      "packages/nuxt/src"
+    ],
+    "repo": "nuxt/nuxt",
+    "revision": "96cbd2c2939abc276c50c6b531f0db2b853df40a"
+  },
+  "opon": {
+    "paths": [
+      "crates/opon-vm/src"
+    ],
+    "repo": "kratejs/opon",
+    "revision": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7"
+  },
+  "qt": {
+    "paths": [
+      "src/widgets/widgets"
+    ],
+    "repo": "qt/qtbase",
+    "revision": "b565ec8dff7fcf5fa565b17e53e77d2dd59e7345"
+  },
+  "quickjs": {
+    "paths": [
+      "quickjs.c",
+      "quickjs-libc.c"
+    ],
+    "repo": "bellard/quickjs",
+    "revision": "f0fd61a8dcbd85ab6cacd6fb48bef919c0bb6930"
+  },
+  "quickjs-ng": {
+    "paths": [
+      "quickjs.c",
+      "quickjs-libc.c"
+    ],
+    "repo": "quickjs-ng/quickjs",
+    "revision": "2d85f5fc89bd2ac79e73cd04f4e704f009893cb5"
+  },
+  "qwik-city": {
+    "paths": [
+      "packages/qwik-router/src"
+    ],
+    "repo": "QwikDev/qwik",
+    "revision": "eb20f20cf13b4261d89f69ba8dbc2dc9f8e3bb1b"
+  },
+  "react-native-windows": {
+    "paths": [
+      "vnext/Microsoft.ReactNative"
+    ],
+    "repo": "microsoft/react-native-windows",
+    "revision": "2684f8d65b2e0c77102434d5313777f864181207"
+  },
+  "react-router": {
+    "paths": [
+      "packages/react-router/lib"
+    ],
+    "repo": "remix-run/react-router",
+    "revision": "30e51948fba1cbb78ea9f0744b2b439b046e8707"
+  },
+  "remix": {
+    "paths": [
+      "packages/remix/src"
+    ],
+    "repo": "remix-run/remix",
+    "revision": "28ad6c994d52a862484341a0626d96fe1bef71fc"
+  },
+  "slint": {
+    "paths": [
+      "internal/core"
+    ],
+    "repo": "slint-ui/slint",
+    "revision": "dde6fea120740b99ae66be75620c47b1ce64fd70"
+  },
+  "solidstart": {
+    "paths": [
+      "packages/start/src"
+    ],
+    "repo": "solidjs/solid-start",
+    "revision": "9e54d84596a162f477fb20baec17ee63dec6fad7"
+  },
+  "spidermonkey": {
+    "paths": [
+      "js/src/vm"
+    ],
+    "repo": "mozilla-firefox/firefox",
+    "revision": "17b72f45ebe39e6fa7839f3abeedad01e197e6b8"
+  },
+  "sveltekit": {
+    "paths": [
+      "packages/kit/src"
+    ],
+    "repo": "sveltejs/kit",
+    "revision": "9112acd89ed299c8f58064b4770cd8fd561ada7d"
+  },
+  "tanstack-start": {
+    "paths": [
+      "packages/react-start/src",
+      "packages/react-start-client/src",
+      "packages/react-start-server/src"
+    ],
+    "repo": "TanStack/router",
+    "revision": "32e6d1dec41625a368fd2f477da6b97c7a04b0aa"
+  },
+  "tauri": {
+    "paths": [
+      "crates/tauri/src"
+    ],
+    "repo": "tauri-apps/tauri",
+    "revision": "ec70e832225c8374167a642e6ac6a38f14327a82"
+  },
+  "v8": {
+    "paths": [
+      "src/interpreter"
+    ],
+    "repo": "v8/v8",
+    "revision": "fa0744ece13fbbdd3e5e19e06642224e5d02af4d"
+  },
+  "vite-react": {
+    "paths": [
+      "packages/vite/src"
+    ],
+    "repo": "vitejs/vite",
+    "revision": "744c1c3c6a98234674b51a081467c4c17e16337f"
+  },
+  "wails": {
+    "paths": [
+      "v2/pkg/runtime",
+      "v2/pkg/assetserver"
+    ],
+    "repo": "wailsapp/wails",
+    "revision": "8a7142368afeea0f8df6b8d9875e6a020d22315c"
+  },
+  "zola": {
+    "paths": [
+      "components/site/src",
+      "components/content/src"
+    ],
+    "repo": "getzola/zola",
+    "revision": "5c8edb342d2e736b6aad12aaa5492b043beb1c8e"
+  }
+}
