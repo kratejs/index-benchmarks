@@ -1,0 +1,1253 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "web-routing",
+  "revision": "4e2f0381725a6862e73513ad2530ab6bc875b483",
+  "run": "52971233386",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T13:17:41.056777+00:00",
+  "rows": [
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Source maps",
+      "scenario": "Find the original page and component code in the emitted page map.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Syntax highlighting",
+      "scenario": "Inspect separate keyword and identifier spans in a compiled fenced code block.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Asset fingerprints",
+      "scenario": "Match the hashed page script to a manifest entry and the generated page.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Minification",
+      "scenario": "Compare the compressed CSS declaration and HTML attribute against their source.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Custom output directory",
+      "scenario": "Generate HTML in the configured shop directory.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Path aliases",
+      "scenario": "Resolve a project alias to an imported catalogue label.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "CSS compilation",
+      "scenario": "Import a CSS module and locate the compiled declaration in the output stylesheet.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Tree shaking",
+      "scenario": "Retain a referenced CSS module declaration and omit an unused rule.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "MDX pages",
+      "scenario": "Compile a Markdown heading and inline JSX together.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "MDX pages",
+      "scenario": "Compile a Markdown heading and inline JSX together.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Typed links",
+      "scenario": "Type-check a generated dynamic Route and verify rejection of an unknown destination.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Typed links",
+      "scenario": "Type-check a generated dynamic Route and verify rejection of an unknown destination.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Route parameters",
+      "scenario": "Render two product keys from the same bracketed page.",
+      "expected": "pear at west/plum at west",
+      "actual": [
+        "pear at west/plum at west",
+        "pear at west/plum at west"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Server components",
+      "scenario": "Await params and the shop cookie in an asynchronous page component.",
+      "expected": "pear at east",
+      "actual": [
+        "pear at east",
+        "pear at east"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Server components",
+      "scenario": "Await params and the shop cookie in an asynchronous page component.",
+      "expected": "pear at east",
+      "actual": [
+        "pear at east",
+        "pear at east"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Server rendering",
+      "scenario": "Request the same page with two shop cookies and check each HTML response.",
+      "expected": "pear at east/pear at west",
+      "actual": [
+        "pear at east/pear at west",
+        "pear at east/pear at west"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Server rendering",
+      "scenario": "Request the same page with two shop cookies and check each HTML response.",
+      "expected": "pear at east/pear at west",
+      "actual": [
+        "pear at east/pear at west",
+        "pear at east/pear at west"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Request cookies",
+      "scenario": "Read a shop cookie from an API request.",
+      "expected": "west",
+      "actual": [
+        "west",
+        "west"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Query decoding",
+      "scenario": "Decode a literal plus sign and an encoded space with nextUrl.searchParams.",
+      "expected": "plum+pear box",
+      "actual": [
+        "plum+pear box",
+        "plum+pear box"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Build CLI",
+      "scenario": "Generate a Node deployment with the CLI and request its compiled API.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Streaming responses",
+      "scenario": "Observe two messages in distinct chunks of a ReadableStream.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Server-sent events",
+      "scenario": "Read both messages as event-stream records in Chromium.",
+      "expected": "pear/plum",
+      "actual": [
+        "pear/plum",
+        "pear/plum"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Compression negotiation",
+      "scenario": "Verify decoded static content when requesting Brotli, gzip and identity.",
+      "expected": "br/gzip/identity",
+      "actual": [
+        "br/gzip/identity",
+        "br/gzip/identity"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Response compression",
+      "scenario": "Compare a dynamically gzip-compressed API response with its original text.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Build cache",
+      "scenario": "Build again with unchanged inputs and inspect cache hits.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Build profiling",
+      "scenario": "Ask for a build profile and find page output and bundling details.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Incremental builds",
+      "scenario": "Edit one page, rebuild, find the changed output and verify cache hits for other pages.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Accessibility diagnostics",
+      "scenario": "Locate an unlabeled form input in the compiler accessibility report.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Accessibility diagnostics",
+      "scenario": "Locate an unlabeled form input in the compiler accessibility report.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Build quality checks",
+      "scenario": "Configure accessibility errors and confirm that krate check rejects the fixture.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Webpack integration",
+      "scenario": "Build with the webpack flag and inspect the generated webpack runtime.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Source maps",
+      "scenario": "Find the cart component source in a production browser source map.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Typed links",
+      "scenario": "Type-check a known dynamic destination and reject a missing route with typedRoutes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Typed links",
+      "scenario": "Type-check a known dynamic destination and reject a missing route with typedRoutes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "Request middleware",
+      "scenario": "Read a Proxy header set specifically for product paths.",
+      "expected": "market",
+      "actual": [
+        "market",
+        "market"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Streaming HTML",
+      "scenario": "Read a rendered product and its Suspense fallback before the later delivery section.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "Streaming HTML",
+      "scenario": "Read a rendered product and its Suspense fallback before the later delivery section.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "Cross-origin requests",
+      "scenario": "Inspect the allowed origin on the GET handler.",
+      "expected": "https://store.example",
+      "actual": [
+        "https://store.example",
+        "https://store.example"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "Streaming responses",
+      "scenario": "Read the stock header before its delayed count from a route ReadableStream.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "Response compression",
+      "scenario": "Request gzip on a long text response and verify the decoded body.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Routing base path",
+      "scenario": "Open the prefixed root and inspect the base path on the internal Link.",
+      "expected": "/market/item/pear",
+      "actual": [
+        "/market/item/pear",
+        "/market/item/pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Routing base path",
+      "scenario": "Open the prefixed root and inspect the base path on the internal Link.",
+      "expected": "/market/item/pear",
+      "actual": [
+        "/market/item/pear",
+        "/market/item/pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Path aliases",
+      "scenario": "Import the title through a tsconfig paths mapping.",
+      "expected": "Fruit basket",
+      "actual": [
+        "Fruit basket",
+        "Fruit basket"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Environment variables",
+      "scenario": "Read a NEXT_PUBLIC_ value baked into the client before the runtime value was removed.",
+      "expected": "orchard-west",
+      "actual": [
+        "orchard-west",
+        "orchard-west"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Parallel routes",
+      "scenario": "Render the named offer slot alongside the main product page.",
+      "expected": "Spring discount/Fruit basket",
+      "actual": [
+        "Spring discount/Fruit basket",
+        "Spring discount/Fruit basket"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "CSS modules",
+      "scenario": "Verify the imported class is scoped and applies the expected colour.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "CSS modules",
+      "scenario": "Verify the imported class is scoped and applies the expected colour.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Dynamic imports",
+      "scenario": "Render a client component loaded with next/dynamic on demand.",
+      "expected": "How to ripen pears",
+      "actual": [
+        "How to ripen pears",
+        "How to ripen pears"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Code splitting",
+      "scenario": "Observe a separate JavaScript response when the guide is first requested.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Layout persistence",
+      "scenario": "Increment the basket in a shared layout and navigate to a product.",
+      "expected": "2",
+      "actual": [
+        "2",
+        "2"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Custom error pages",
+      "scenario": "Render the segment not-found component for a missing product.",
+      "expected": "Product missing",
+      "actual": [
+        "Product missing",
+        "Product missing"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Error boundaries",
+      "scenario": "Trigger a page exception and display its segment boundary.",
+      "expected": "Unable to show this product",
+      "actual": [
+        "Unable to show this product",
+        "Unable to show this product"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "Source maps",
+      "scenario": "Find a page component path inside an emitted client source map.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "Node deployment adapter",
+      "scenario": "Serve a dynamic API through Nitro’s Node entry.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "Node deployment adapter",
+      "scenario": "Serve a dynamic API through Nitro’s Node entry.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "API routes",
+      "scenario": "Request two products from the server/api endpoint.",
+      "expected": "pear/plum",
+      "actual": [
+        "pear/plum",
+        "pear/plum"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "API routes",
+      "scenario": "Request two products from the server/api endpoint.",
+      "expected": "pear/plum",
+      "actual": [
+        "pear/plum",
+        "pear/plum"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "Response headers",
+      "scenario": "Set an API response header through event.res.headers.",
+      "expected": "Valley",
+      "actual": [
+        "Valley",
+        "Valley"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "Multipart form parsing",
+      "scenario": "Parse a multipart file with the Nitro h3 helper.",
+      "expected": "red pear",
+      "actual": [
+        "red pear",
+        "red pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "Asset pipeline",
+      "scenario": "Read an unchanged file under the public assets directory.",
+      "expected": "pear-44",
+      "actual": [
+        "pear-44",
+        "pear-44"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Route guards",
+      "scenario": "Redirect from a closed page using route middleware.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Custom error pages",
+      "scenario": "Render the application error.vue component for an unmatched path.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Route parameters",
+      "scenario": "Read the bracketed page parameter and the matching endpoint parameter.",
+      "expected": "Pear shop pear:pear",
+      "actual": [
+        "Pear shop pear:pear",
+        "Pear shop pear:pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Nested routes",
+      "scenario": "Show the product from a child NuxtPage together with its parent shelf.",
+      "expected": "Product shelf/Pear shop pear",
+      "actual": [
+        "Product shelf/Pear shop pear",
+        "Product shelf/Pear shop pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "Path aliases",
+      "scenario": "Use a custom alias in both the compiled page and generated TypeScript paths.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "Public path configuration",
+      "scenario": "Inspect emitted application asset requests under app.baseURL.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "Auto-imports",
+      "scenario": "Use a discovered component and composable without import statements.",
+      "expected": "Pears available",
+      "actual": [
+        "Pears available",
+        "Pears available"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "Vite builder",
+      "scenario": "Inject a string through the Nuxt vite.define build option.",
+      "expected": "Orchard shelf",
+      "actual": [
+        "Orchard shelf",
+        "Orchard shelf"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "Plugin API",
+      "scenario": "Set the supplier through a vite:extendConfig module hook.",
+      "expected": "Valley farm",
+      "actual": [
+        "Valley farm",
+        "Valley farm"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "CSS modules",
+      "scenario": "Apply a locally generated class from a module style block.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "CSS modules",
+      "scenario": "Apply a locally generated class from a module style block.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "Environment variables",
+      "scenario": "Provide NUXT_ variable overrides to the built server and read the public value on the page.",
+      "expected": "Coast/south",
+      "actual": [
+        "Coast/south",
+        "Coast/south"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "Environment variables",
+      "scenario": "Provide NUXT_ variable overrides to the built server and read the public value on the page.",
+      "expected": "Coast/south",
+      "actual": [
+        "Coast/south",
+        "Coast/south"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "Dynamic imports",
+      "scenario": "Load a separate care guide module only when the visitor requests it.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Streaming responses",
+      "scenario": "Read the pending block before the deferred value from a server load promise.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "Streaming responses",
+      "scenario": "Read the pending block before the deferred value from a server load promise.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "Content negotiation",
+      "scenario": "Request the same route as application/json and text/html.",
+      "expected": "pear:text/html",
+      "actual": [
+        "pear:text/html",
+        "pear:text/html"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Route parameters",
+      "scenario": "Read the bracketed SKU from an endpoint and a server-loaded page.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "Route parameters",
+      "scenario": "Read the bracketed SKU from an endpoint and a server-loaded page.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "tooling",
+      "name": "Node deployment adapter",
+      "scenario": "Serve the product HTML through the built adapter-node entry.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "tooling",
+      "name": "Environment variables",
+      "scenario": "Export a public region and use a private variable on the server without shipping its value.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "Environment variables",
+      "scenario": "Export a public region and use a private variable on the server without shipping its value.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Error boundaries",
+      "scenario": "Render the segment’s custom +error component after a page load error.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Sitemap generation",
+      "scenario": "Prerender and serve a sitemap.xml endpoint containing a product URL.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "tooling",
+      "name": "Sitemap generation",
+      "scenario": "Prerender and serve a sitemap.xml endpoint containing a product URL.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "tooling",
+      "name": "Production bundling",
+      "scenario": "Run the built browser and Node entries together.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "tooling",
+      "name": "Path aliases",
+      "scenario": "Resolve a plugin-defined $produce import in the compiled page.",
+      "expected": "Orchard basket",
+      "actual": [
+        "Orchard basket",
+        "Orchard basket"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Routing base path",
+      "scenario": "Use the configured base in a resolved product link.",
+      "expected": "/market/fruit/pear",
+      "actual": [
+        "/market/fruit/pear",
+        "/market/fruit/pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "tooling",
+      "name": "Routing base path",
+      "scenario": "Use the configured base in a resolved product link.",
+      "expected": "/market/fruit/pear",
+      "actual": [
+        "/market/fruit/pear",
+        "/market/fruit/pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Service workers",
+      "scenario": "Check that the compiled service worker reaches the active state in Chromium.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "tooling",
+      "name": "Service workers",
+      "scenario": "Check that the compiled service worker reaches the active state in Chromium.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Navigation cancellation",
+      "scenario": "Cancel a product navigation from an edited draft with beforeNavigate.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Typed links",
+      "scenario": "Resolve a dynamic route ID with the SKU using $app/paths and navigate to the result.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "tooling",
+      "name": "Custom output directory",
+      "scenario": "Read the prerendered home page from the custom adapter-static output folder.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "tooling",
+      "name": "Asset compression",
+      "scenario": "Compare decoded gzip and Brotli script copies with the original static file.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18332501747,
+    "artifact_digest": "sha256:49233a8727c5c5735a8d268c65a392db37b2934865da8c5876b7a37088b70c9b",
+    "revision": "4e2f0381725a6862e73513ad2530ab6bc875b483",
+    "run": 52971233386,
+    "job": 164007472865
+  }
+}

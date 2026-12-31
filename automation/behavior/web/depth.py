@@ -5,7 +5,7 @@ import os
 import shutil
 import subprocess
 import sys
-from pins import pins,vite
+from pins import pins
 from install import install,deps
 
 HERE=Path(__file__).resolve().parent
@@ -22,13 +22,15 @@ EXTRA={
     'krate':TYPES,
     'next-js':REACT_TYPES+' @types/node@26.6.12',
     'sveltekit':TYPES,
-    'angular':'@angular/ssr@22.3.2 @angular/platform-server@22.3.4',
-    'astro':'@astrojs/sitemap@3.7.0 @astrojs/rss@4.0.12',
-    'react-router':REACT_TYPES+' vite@8.4.6 @react-router/dev@8.5.5 @react-router/node@8.5.5',
+    'angular':'@angular/ssr@22.3.2 @angular/platform-server@22.3.4 @angular/service-worker@22.3.4',
+    'astro':'@astrojs/sitemap@3.7.0 @astrojs/rss@4.0.20 @astrojs/mdx@8.2.1 @astrojs/vue@7.1.7 vue@3.5.48 @astrojs/svelte@9.1.7 svelte@5.63.0 '+TYPES,
+    'react-router':REACT_TYPES+' vite@8.4.6 @react-router/dev@8.5.5 @react-router/node@8.5.5 @remix-run/form-data-parser@1.1.3',
     'remix':TYPES,
     'qwik-city':'zod@4.6.7',
-    'vite-react':'sass@1.97.3',
+    'vite-react':'sass@1.97.3 vite-plugin-svgr@5.2.0 vite-plugin-pwa@2.0.0 @vitejs/plugin-legacy@8.2.7 terser@5.51.4 vite-plugin-checker@1.2.0 '+TYPES,
     'tanstack-start':REACT_TYPES,
+    'solidstart':'@solidjs/meta@2.0.0',
+    'gatsby':'gatsby-plugin-feed@5.16.1 gatsby-plugin-sass@6.16.1 sass@1.97.3 gatsby-plugin-manifest@5.17.0 gatsby-plugin-mdx@5.16.1 @mdx-js/react@3.2.0 @mdx-js/mdx@3.2.0 gatsby-plugin-offline@6.16.1',
 }
 for name in pins:
     pins[name]+=' '+EXTRA.get(name,'')
@@ -46,6 +48,9 @@ def prepare(tool):
         import adapter
         app=adapter.prepare(tool,WORK)
         env.update(app.env)
+        # This test runs Chromium as the original CI user. Deno's home is isolated.
+        if sys.platform.startswith('linux'):
+            env.setdefault('PLAYWRIGHT_BROWSERS_PATH',str(Path(os.getenv('XDG_CACHE_HOME',Path.home()/'.cache'))/'ms-playwright'))
         env.update(DEPTH_BUILD=json.dumps(app.build),DEPTH_SERVE=json.dumps(app.server))
         version=app.version
         runner=WORK/'.browser'

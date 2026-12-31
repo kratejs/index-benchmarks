@@ -34,7 +34,7 @@ case "$SUITE" in
   routes) python3 -B "$here/web/run.py" remix react-router fresh ;;
   frameworks) python3 -B "$here/web/run.py" krate next-js astro nuxt sveltekit ;;
   clients) python3 -B "$here/web/run.py" angular gatsby solidstart tanstack-start qwik-city ;;
-  web-routing)
+  web-routing|web-rendering)
     npx --yes playwright@1.66.1 install --with-deps chromium --only-shell
     python3 -B "$here/web/depth.py" "$SUITE"
     ;;
@@ -86,6 +86,9 @@ case "$SUITE" in
     python3 -B "$here/desktop/wails-build.py"
     ;;
   tauri) bash "$here/desktop/tauri.sh" ;;
+  engines-extra|engines-hermes|engines-jsc|runtimes-extra)
+    bash "$here/engine-extra/run.sh" "$SUITE"
+    ;;
   engines) bash "$here/engines.sh" ;;
   rnw) bash "$here/desktop/rnw.sh" ;;
   slint|slint-extra)
