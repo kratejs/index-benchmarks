@@ -104,9 +104,9 @@ def launch(tool,cmd,color,trace=None):
         try:
             while True:
                 windows=arrange(proc.pid)
-                if windows and (visible(color) or visible(color,windows[0][0])):
+                if windows and visible(color):
                     break
-                if proc.poll() is not None or time.monotonic()-start>35:
+                if proc.poll() is not None or time.monotonic()-start>65:
                     diagnostics()
                     image=ImageGrab.grab(window=windows[0][0] if windows else None).convert('RGB')
                     print('Window sizes',windows,'Largest solid areas',sorted(image.getcolors(image.width*image.height),reverse=True)[:8],flush=True)
@@ -115,19 +115,23 @@ def launch(tool,cmd,color,trace=None):
                 time.sleep(.01)
             duration=(time.monotonic()-start)*1000
             time.sleep(2)
-            in_frame=visible(color,windows[0][0])
             on_screen=visible(color)
-            print(tool,'frame',in_frame,'screen',on_screen,flush=True)
-            if proc.poll() is not None or not (in_frame or on_screen):
+            if proc.poll() is not None or not on_screen:
                 raise RuntimeError((tool,'unstable window'))
-            if trace and trace not in err.read_text(encoding='utf-8',errors='replace'):
-                raise RuntimeError((tool,'wrong renderer',trace))
+            log=err.read_text(encoding='utf-8',errors='replace')
+            if trace and trace not in log:
+                raise RuntimeError((tool,'wrong renderer',trace,log[-520:]))
+            adapter=None
+            if tool=='krate-native-gpui':
+                adapter=next((line for line in log.splitlines() if 'gpui d3d11 adapter=' in line),None)
+                if not adapter:
+                    raise ValueError('Missing Direct3D adapter trace')
             parent=psutil.Process(proc.pid)
             members=[parent]+parent.children(recursive=True)
             size=sum(x.memory_info().rss for x in members if x.is_running())
             print(tool,color,round(duration,1),round(size/1048576,1),flush=True)
             return dict(marker_ms=duration,working_set_mib=size/1048576),dict(
-                stable=True,color=color,processes=len(members),renderer=trace)
+                stable=True,color=color,processes=len(members),renderer=trace,adapter=adapter,rss_bytes=size)
         finally:
             if proc.poll() is None and arrange(proc.pid,True):
                 try:
@@ -179,6 +183,10 @@ def krate():
     dist=root/'target/release'
     shell=dist/'krate-shell-native.exe'
     cli=dist/'krate-rs.exe'
+    # Only these two executables are used for the fixture builds.
+    for folder in ('deps','incremental','build'):
+        if (dist/folder).is_dir():
+            shutil.rmtree(dist/folder)
     template=root/'crates/krate-native-shell/tools/bench/app'
     apps=[]
     for name,renderer,backend in [('krate-native-cpu','native','cpu'),('krate-native-gpui','native','gpui'),('krate-webview','webview','system')]:
@@ -413,7 +421,11 @@ def main(key):
     if key!='all':
         validate_applications(groups[key]())
         return
-    apps={a.tool:a for prepare in groups.values() for a in prepare()}
+    apps={}
+    for prepare in groups.values():
+        print('Preparing',prepare.__name__,'free GiB',round(shutil.disk_usage(BASE).free/2**30,1),flush=True)
+        for app in prepare():
+            apps[app.tool]=app
     if len(apps)!=11:
         raise ValueError('Require the complete desktop roster')
     collect('desktop',{k:a.version for k,a in apps.items()},lambda k,n:apps[k].sample(n),

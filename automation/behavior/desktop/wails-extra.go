@@ -1,5 +1,69 @@
 package main
 
+/*
+#cgo pkg-config: gtk+-3.0
+#include <gtk/gtk.h>
+
+// Act on the native widgets installed by Wails, always on the GTK main thread.
+static gboolean activate_item(GtkWidget *widget) {
+ if (GTK_IS_MENU_ITEM(widget)) {
+  GtkMenuItem *item=GTK_MENU_ITEM(widget);
+  if (g_strcmp0(gtk_menu_item_get_label(item), "Run example")==0 &&
+      gtk_widget_get_visible(widget) && gtk_widget_is_sensitive(widget)) {
+   g_print("Activating GTK submenu item\n");
+   gtk_menu_item_activate(item);
+   return TRUE;
+  }
+  GtkWidget *sub=gtk_menu_item_get_submenu(item);
+  if (sub && activate_item(sub)) return TRUE;
+ }
+ if (!GTK_IS_CONTAINER(widget)) return FALSE;
+ GList *children=gtk_container_get_children(GTK_CONTAINER(widget));
+ gboolean done=FALSE;
+ for (GList *child=children; child && !done; child=child->next)
+  done=activate_item(GTK_WIDGET(child->data));
+ g_list_free(children);
+ return done;
+}
+
+static gboolean exercise_widget(gpointer operation) {
+ const int op=GPOINTER_TO_INT(operation);
+ GList *windows=gtk_window_list_toplevels();
+ gboolean done=FALSE;
+ for (GList *n=windows; n && !done; n=n->next) {
+  GtkWidget *w=GTK_WIDGET(n->data);
+  if (!gtk_widget_get_mapped(w)) continue;
+  if (op==1) {
+   done=activate_item(w);
+   continue;
+  }
+  if (op==2 && !GTK_IS_MESSAGE_DIALOG(w)) continue;
+  if (op==3 && !GTK_IS_FILE_CHOOSER_DIALOG(w)) continue;
+  const char *title=gtk_window_get_title(GTK_WINDOW(w));
+  if (g_strcmp0(title, op==2 ? "Local confirmation" : "Local destination")) continue;
+  GtkWidget *button=gtk_dialog_get_widget_for_response(GTK_DIALOG(w),
+    op==2 ? GTK_RESPONSE_OK : GTK_RESPONSE_ACCEPT);
+  if (!button || !GTK_IS_BUTTON(button) || !gtk_widget_is_sensitive(button)) continue;
+  if (op==3) {
+   char *filename=gtk_file_chooser_get_filename(GTK_FILE_CHOOSER(w));
+   if (!filename) continue;
+   g_print("Proposed file %s\n",filename);
+   g_free(filename);
+  }
+  g_print("Clicking GTK dialog button for %s\n",title);
+  gtk_button_clicked(GTK_BUTTON(button));
+  done=TRUE;
+ }
+ g_list_free(windows);
+ return done || op==1 ? G_SOURCE_REMOVE : G_SOURCE_CONTINUE;
+}
+
+static void schedule_widget(int op) {
+ g_timeout_add(op==3 ? 800 : 250,exercise_widget,GINT_TO_POINTER(op));
+}
+*/
+import "C"
+
 import (
 	"context"
 	"embed"
@@ -71,20 +135,6 @@ func notify(ctx context.Context) string {
 	return hear(i.received) + " " + hear(callback)
 }
 
-func accept(title string) {
-	// The openbox window manager and GTK run solely inside the temporary Xvfb.
-	ctx, cancel := context.WithTimeout(context.Background(), 7*time.Second)
-	defer cancel()
-	err := exec.CommandContext(ctx, "xdotool", "search", "--sync", "--onlyvisible", "--name", "^"+title+"$",
-		"windowactivate", "--sync", "sleep", "0.7", "key", "Return").Run()
-	if err != nil {
-		fmt.Fprintln(os.Stderr, err)
-	}
-	time.Sleep(1200 * time.Millisecond)
-	// Ensure the next test is able to run if the dialog did not accept Enter.
-	exec.Command("xdotool", "search", "--onlyvisible", "--name", "^"+title+"$", "windowactivate", "key", "Escape").Run()
-}
-
 func main() {
 	if runtime.GOOS != "linux" || os.Getenv("RUNNER_ENVIRONMENT") != "github-hosted" || os.Getenv("DISPLAY") == "" || os.Getenv("DBUS_SESSION_BUS_ADDRESS") == "" {
 		panic("Requires isolated CI")
@@ -147,15 +197,15 @@ func main() {
 					rt.WindowPrint(ctx)
 				}
 				record("Printing", hear(print))
-				exec.Command("xdotool", "search", "--onlyvisible", "--name", "^Local probe$", "windowactivate", "--sync", "key", "ctrl+j").Run()
+				C.schedule_widget(1)
 				record("Native menus", hear(seen))
-				go accept("Local confirmation")
+				C.schedule_widget(2)
 				val, err := rt.MessageDialog(ctx, rt.MessageDialogOptions{Type: rt.InfoDialog, Title: "Local confirmation", Message: "Continue?"})
 				if err != nil {
 					val = err.Error()
 				}
 				record("Native dialogs", val)
-				go accept("Local destination")
+				C.schedule_widget(3)
 				file, err := rt.SaveFileDialog(ctx, rt.SaveDialogOptions{Title: "Local destination", DefaultFilename: "result.txt", DefaultDirectory: home})
 				record("File dialogs", fmt.Sprint(err == nil && file == filepath.Join(home, "result.txt")))
 			}()

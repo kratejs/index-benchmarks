@@ -29,9 +29,9 @@ for n in (1,2):
     trial=json.loads(path.read_text()) if path.is_file() else {}
     trials.append((trial,status))
 for name,expected,scenario in [
- ('Native menus','activated','Send Ctrl+J to an application submenu item and check the Go callback.'),
- ('Native dialogs','OK','Accept a GTK message dialog on the virtual display and check its result.'),
- ('File dialogs','true','Confirm a proposed filename in the GTK save dialog and check the returned temporary path.'),
+ ('Native menus','activated','Find the native GTK submenu item by its label, activate it through GTK and check the Go callback. No accelerator tested.'),
+ ('Native dialogs','OK','Find and click the OK button of a Wails message dialog through GTK. Verify the result in Go.'),
+ ('File dialogs','true','Invoke the native GTK save button on a mapped Wails file chooser and verify the proposed temporary path is returned.'),
  ('Notifications','Local message note-1','Use a private simulated D-Bus notification service. Verify title and body delivery and return the default action to Go.'),
  ('Open external URLs','https://example.invalid/local','Check that BrowserOpenURL passes the URL to a test xdg-open handler. No real browser or network request.'),
  ('Printing','requested','Verify that WindowPrint calls a test replacement for window.print in WebKitGTK. No printer or output tested.'),
