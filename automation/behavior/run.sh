@@ -11,6 +11,11 @@ if [[ "$RUNNER_OS" == macOS ]]; then
   fi
 fi
 case "$SUITE" in
+  windows-react-extra)
+    export CHECKS_OUT="$(cygpath -w "$CHECKS_OUT")"
+    python -m pip install Pillow==12.2.0
+    PYTHONUTF8=1 python -B "$here/desktop/windows-react-extra/run.py"
+    ;;
   windows-gpui)
     export CHECKS_OUT="$(cygpath -w "$CHECKS_OUT")"
     PYTHONUTF8=1 python -B "$here/desktop/krate-window.py"
