@@ -16,8 +16,8 @@ config.maxWorkers=2;
 config.projectRoot=__dirname;config.watchFolders=[__dirname];config.useWatchman=false;
 config.resolver.platforms=['windows','native'];
 config.resolver.resolveRequest=(ctx,name,platform)=>ctx.resolveRequest(ctx,name==='react-native'?'react-native-windows':name,platform);
-metro.runBuild(config,{entry:"app.js",platform:"windows",dev:false,minify:true,sourceMap:true,out:"index.bundle.js"}).then(({code,map})=>{
- if(!code.includes("VerifiedIndexWindow")||!map.includes("react-native-windows")) throw Error("Windows code missing");
+metro.runBuild(config,{entry:"app.js",platform:"windows",dev:false,minify:true,sourceMap:true,sourceMapUrl:"index.map",out:"index.bundle.js"}).then(({code,map})=>{
+ if(code.includes("sourceMappingURL=data:")||!code.includes("VerifiedIndexWindow")||!map.includes("react-native-windows")) throw Error("Windows code missing");
  require('fs').writeFileSync('out.bundle',code);
 });
 JS
@@ -34,5 +34,5 @@ for n in range(4):
     data=path.read_bytes()
     rows.append(dict(build_ms=elapsed,output_kib=len(data)/1024,gzip_kib=len(gzip.compress(data))/1024))
 save('native','metro','react-native-windows','0.85.4',
-     'Windows production Metro bundle for a Text and View app. Three builds after warmup. Verifies Windows modules and app text. Packaging only, no app launch or UI timings.',rows[1:])
+     'Windows production Metro bundle for a Text and View app. Three builds after warmup, separate source map excluded. Verifies Windows modules and app text. Packaging only, no app launch or UI timings.',rows[1:])
 PY
