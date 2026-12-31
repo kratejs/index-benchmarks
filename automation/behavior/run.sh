@@ -29,7 +29,11 @@ case "$SUITE" in
   tauri) bash "$here/desktop/tauri.sh" ;;
   engines) bash "$here/engines.sh" ;;
   rnw) bash "$here/desktop/rnw.sh" ;;
-  slint) bash "$here/desktop/slint.sh" ;;
+  slint)
+    sudo apt-get update -qq
+    sudo apt-get install -y libfontconfig1-dev libfreetype-dev
+    bash "$here/desktop/slint.sh"
+    ;;
   krate-webview)
     sudo apt-get update -qq
     sudo apt-get install -y libwebkit2gtk-4.1-dev xvfb openbox xdotool xauth dbus-x11 libxdo-dev libasound2-dev

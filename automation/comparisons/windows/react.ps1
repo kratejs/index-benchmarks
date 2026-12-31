@@ -33,8 +33,7 @@ $sdk = Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\Include" -Directo
   Sort-Object { [version]$_.Name } -Descending | Select-Object -First 1 -ExpandProperty Name
 if (!$sdk) { throw 'No compatible Windows SDK' }
 Write-Host "Using $vs $toolset Windows SDK $sdk"
-$solution = (Resolve-Path windows).Path+'\'
-& $builder windows\IndexWindow\IndexWindow.vcxproj -restore -m:3 -v:minimal -p:Configuration=Release -p:Platform=x64 "-p:PlatformToolset=$toolset" "-p:WindowsTargetPlatformVersion=$sdk" "-p:SolutionDir=$solution" -p:WindowsAppSDKSelfContained=true -p:AppxPackage=false -p:UseExperimentalNuget=true -p:Bundle=true
+& $builder windows\IndexWindow.sln -target:IndexWindow -restore -m:3 -v:minimal -p:Configuration=Release -p:Platform=x64 "-p:PlatformToolset=$toolset" "-p:WindowsTargetPlatformVersion=$sdk" -p:WindowsAppSDKSelfContained=true -p:AppxPackage=false -p:UseExperimentalNuget=true -p:Bundle=true
 if ($LASTEXITCODE -ne 0) { throw 'Windows release build failed' }
 $binary = Get-ChildItem windows -Recurse -File -Filter IndexWindow.exe | Sort-Object Length -Descending | Select-Object -First 1
 if (!$binary) { throw 'No Win32 app' }
