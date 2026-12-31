@@ -56,6 +56,7 @@ case "$SUITE" in
   pages-apps)
     python3 -B "$here/cloudflare/apps.py"
     ;;
+  web-targets) python3 -B "$here/web/targets.py" ;;
   web-development)
     python3 -m pip install --only-binary=:all: playwright==1.66.1
     python3 -m playwright install --with-deps chromium --only-shell

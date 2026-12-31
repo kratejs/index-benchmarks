@@ -1,0 +1,70 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "engines-jsc",
+  "revision": "f1f0ca805b88e9627ad029efabfbb32177ea9a58",
+  "run": "52977259696",
+  "attempt": "1",
+  "platform": "Darwin arm64",
+  "time": "2026-12-31T14:02:53.183332+00:00",
+  "rows": [
+    {
+      "id": "javascriptcore",
+      "version": "20621.3.11.11.3 macOS Objective-C API",
+      "track": "engine",
+      "name": "Worker isolation",
+      "scenario": "Create two distinct JSVirtualMachine instances with separate contexts and store independent values under the same global name. This checks isolation only.",
+      "expected": "1:6:7",
+      "actual": [
+        "1:6:7",
+        "1:6:7"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "version": "20621.3.11.11.3 macOS Objective-C API",
+      "track": "engine",
+      "name": "Host object bridge",
+      "scenario": "Export an Objective-C method with JSExport and call it on a native object from JavaScript.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "version": "20621.3.11.11.3 macOS Objective-C API",
+      "track": "engine",
+      "name": "Native object lifetime",
+      "scenario": "Report a managed value and its reachable Objective-C owner, request a collection, read the value and remove the relationship.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "version": "20621.3.11.11.3 macOS Objective-C API",
+      "track": "engine",
+      "name": "Debugger interface",
+      "scenario": "Enable inspection on a temporary context, read its flag through the C API and disable it. No external debugger session is opened.",
+      "expected": "1:0",
+      "actual": [
+        "1:0",
+        "1:0"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18333699915,
+    "artifact_digest": "sha256:49f04779016ab914d152e94dd42c6b2f121aba186c8f774f33baba7931175340",
+    "revision": "f1f0ca805b88e9627ad029efabfbb32177ea9a58",
+    "run": 52977259696,
+    "job": 164027495504
+  }
+}
