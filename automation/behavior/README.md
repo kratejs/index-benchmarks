@@ -10,3 +10,7 @@ A receipt requires two exact results. A failed or incomplete run does not prove 
 - `frameworks` and `clients` check individual web fixtures using production builds, route handlers or in-memory framework instances. Every assertion identifies its actual scope.
 - `wails` exercises an embedded HTML document and Go host in two Xvfb sessions.
 - `flutter` runs desktop widget tests in the Flutter test engine.
+- `vite` exercises a production React shop in Chromium and verifies server rendering.
+- `avalonia` uses the headless Avalonia application and test input devices.
+- `krate-desktop` runs selected upstream library and interaction tests at one pinned Krate commit. Shared SDK assertions can cover multiple applications. No GPU or OS browser launches are implied.
+- `tauri` uses the front-end SDK with a mock bridge, outside a native WebView.

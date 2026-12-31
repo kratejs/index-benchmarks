@@ -7,6 +7,22 @@ case "$SUITE" in
   routes) python3 -B "$here/web/run.py" remix react-router fresh ;;
   frameworks) python3 -B "$here/web/run.py" krate next-js astro nuxt sveltekit ;;
   clients) python3 -B "$here/web/run.py" angular gatsby solidstart tanstack-start qwik-city ;;
+  vite)
+    npx --yes playwright@1.66.1 install --with-deps chromium --only-shell
+    python3 -B "$here/web/run.py" vite-react
+    ;;
+  avalonia)
+    curl -fsSL --retry 3 https://dot.net/v1/dotnet-install.sh -o install-sdk.sh
+    bash install-sdk.sh --version 10.0.405 --install-dir "$PWD/sdk"
+    export PATH="$PWD/sdk:$PATH" DOTNET_ROOT="$PWD/sdk"
+    bash "$here/desktop/avalonia.sh"
+    ;;
+  krate-desktop)
+    sudo apt-get update -qq
+    sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libxdo-dev libasound2-dev
+    python3 -B "$here/desktop/krate.py"
+    ;;
+  tauri) bash "$here/desktop/tauri.sh" ;;
   qt)
     sudo apt-get update -qq
     sudo apt-get install -y libegl1 libgl1 libxkbcommon0 libdbus-1-3 libfontconfig1
