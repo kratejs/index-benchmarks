@@ -1,7 +1,7 @@
 #!/bin/bash
 set -eu
 sudo apt-get update -qq
-sudo apt-get install -y libjavascriptcoregtk-4.1-bin libmozjs-115-dev
+sudo apt-get install -y libjavascriptcoregtk-4.1-dev libmozjs-115-dev
 get() {
   curl -fsSL --retry 3 "$1" -o "$2"
   echo "$3  $2" | sha256sum -c -
@@ -17,4 +17,5 @@ tar xf qjs.xz
 make -j2 -C quickjs-2026-06-04 qjs
 tar xzf jerry.tgz
 (cd jerryscript-3.0.0 && python3 tools/build.py --build-type=MinSizeRel --compile-flag=-Wno-error)
+cc jsc.c -o jsc $(pkg-config --cflags --libs javascriptcoregtk-4.1)
 python3 engines.py

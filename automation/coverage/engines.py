@@ -15,7 +15,7 @@ def apt(name):
 
 tools = {
     'v8': ('node', output('node','-p','process.versions.v8')+' via Node '+output('node','-v')),
-    'javascriptcore': ('jsc', apt('libjavascriptcoregtk-4.1-bin')),
+    'javascriptcore': ('./jsc', apt('libjavascriptcoregtk-4.1-dev')),
     'spidermonkey': ('js115', apt('libmozjs-115-dev')),
     'quickjs': ('./quickjs-2026-06-04/qjs','2026-06-04'),
     'quickjs-ng': ('./ng','0.19.0'),
