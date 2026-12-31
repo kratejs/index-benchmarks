@@ -35,7 +35,7 @@ def validate(report):
 
 
 def main():
-    rows = json.loads(Path(os.environ['CHECKS_OUT']).read_text())
+    rows = json.loads(Path(os.environ['CHECKS_OUT']).read_text(encoding='utf-8'))
     report = dict(protocol='feature-check-1',suite=os.environ['SUITE'],
                   revision=os.environ['GITHUB_SHA'], run=os.environ['GITHUB_RUN_ID'],
                   attempt=os.environ['GITHUB_RUN_ATTEMPT'],platform=platform.system()+' '+platform.machine(),
@@ -43,7 +43,7 @@ def main():
     for row in rows:
         row['passed']=row['actual']==[row['expected']]*2
     validate(report)
-    (Path(os.environ['OUT'])/(report['suite']+'.json')).write_text(json.dumps(report, indent=2,ensure_ascii=False)+'\n')
+    (Path(os.environ['OUT'])/(report['suite']+'.json')).write_text(json.dumps(report, indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
     print(sum(row['passed'] for row in rows),'of',len(rows),'checks passed twice')
 
 

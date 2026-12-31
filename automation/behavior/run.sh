@@ -84,10 +84,10 @@ case "$SUITE" in
   tauri) bash "$here/desktop/tauri.sh" ;;
   engines) bash "$here/engines.sh" ;;
   rnw) bash "$here/desktop/rnw.sh" ;;
-  slint)
+  slint|slint-extra)
     sudo apt-get update -qq
     sudo apt-get install -y libfontconfig1-dev libfreetype-dev
-    bash "$here/desktop/slint.sh"
+    bash "$here/desktop/$SUITE.sh"
     ;;
   krate-webview)
     sudo apt-get update -qq
