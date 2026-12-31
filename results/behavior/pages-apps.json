@@ -1,0 +1,70 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "pages-apps",
+  "revision": "575749513ce6fceead893341eabecbe24a3ff6de",
+  "run": "52973189869",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T13:29:58.802711+00:00",
+  "rows": [
+    {
+      "id": "krate",
+      "track": "tooling",
+      "name": "Cloudflare deployment",
+      "version": "0.6.0 · Wrangler 4.177.0",
+      "scenario": "Generate a Cloudflare Worker build. Verify two server responses with the requested value and Workers WebSocketPair constructor. Check the exact bytes of an edited asset. Local preview only. Account provisioning, Git integration and public hosting were outside this check.",
+      "expected": "route 2/2, asset 1/1",
+      "actual": [
+        "route 2/2, asset 1/1",
+        "route 2/2, asset 1/1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "track": "tooling",
+      "name": "Cloudflare deployment",
+      "version": "7.5.5 · @astrojs/cloudflare@15.0.1",
+      "scenario": "Generate a Cloudflare Worker build. Verify two server responses with the requested value and Workers WebSocketPair constructor. Check the exact bytes of an edited asset. Local preview only. Account provisioning, Git integration and public hosting were outside this check.",
+      "expected": "route 2/2, asset 1/1",
+      "actual": [
+        "route 2/2, asset 1/1",
+        "route 2/2, asset 1/1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "track": "tooling",
+      "name": "Cloudflare deployment",
+      "version": "3.7.0 · @sveltejs/adapter-cloudflare@10.1.0",
+      "scenario": "Generate a Cloudflare Worker build. Verify two server responses with the requested value and Workers WebSocketPair constructor. Check the exact bytes of an edited asset. Local preview only. Account provisioning, Git integration and public hosting were outside this check.",
+      "expected": "route 2/2, asset 1/1",
+      "actual": [
+        "route 2/2, asset 1/1",
+        "route 2/2, asset 1/1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "track": "tooling",
+      "name": "Cloudflare deployment",
+      "version": "4.7.1 · Wrangler 4.177.0",
+      "scenario": "Generate a Cloudflare Pages build. Verify two server responses with the requested value and Workers WebSocketPair constructor. Check the exact bytes of an edited asset. Local preview only. Account provisioning, Git integration and public hosting were outside this check.",
+      "expected": "route 2/2, asset 1/1",
+      "actual": [
+        "route 2/2, asset 1/1",
+        "route 2/2, asset 1/1"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18332942658,
+    "artifact_digest": "sha256:250bf3da35a1ff39a057ea161ce31fa6f323174131fbfcb1d54e7ae3ad8ddf1c",
+    "revision": "575749513ce6fceead893341eabecbe24a3ff6de",
+    "run": 52973189869,
+    "job": 164013952079
+  }
+}

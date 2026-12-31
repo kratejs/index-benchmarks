@@ -1,11 +1,11 @@
 {
   "protocol": "feature-check-1",
   "suite": "web-routing",
-  "revision": "4e2f0381725a6862e73513ad2530ab6bc875b483",
-  "run": "52971233386",
+  "revision": "575749513ce6fceead893341eabecbe24a3ff6de",
+  "run": "52973189869",
   "attempt": "1",
   "platform": "Linux x86_64",
-  "time": "2026-12-31T13:17:41.056777+00:00",
+  "time": "2026-12-31T13:32:36.473127+00:00",
   "rows": [
     {
       "id": "krate",
@@ -1208,11 +1208,11 @@
       "version": "3.7.0",
       "track": "web",
       "name": "Typed links",
-      "scenario": "Resolve a dynamic route ID with the SKU using $app/paths and navigate to the result.",
-      "expected": "pear",
+      "scenario": "Use tsc to reject an incorrect parameter name and follow a valid $app/paths link in Chromium.",
+      "expected": "true",
       "actual": [
-        "pear",
-        "pear"
+        "true",
+        "true"
       ],
       "passed": true
     },
@@ -1244,10 +1244,10 @@
     }
   ],
   "github": {
-    "artifact": 18332501747,
-    "artifact_digest": "sha256:49233a8727c5c5735a8d268c65a392db37b2934865da8c5876b7a37088b70c9b",
-    "revision": "4e2f0381725a6862e73513ad2530ab6bc875b483",
-    "run": 52971233386,
-    "job": 164007472865
+    "artifact": 18332184043,
+    "artifact_digest": "sha256:f3276c3b4b263549300e365710fc81c34b878f06a41edbdc8cd80dc4b2085d45",
+    "revision": "575749513ce6fceead893341eabecbe24a3ff6de",
+    "run": 52973189869,
+    "job": 164013952021
   }
 }

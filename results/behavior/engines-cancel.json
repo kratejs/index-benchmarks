@@ -1,0 +1,31 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "engines-cancel",
+  "revision": "51705117b7c04caacdd7f501f66d0fc88c8725a8",
+  "run": "52973451048",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T13:30:58.203079+00:00",
+  "rows": [
+    {
+      "id": "v8",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "track": "engine",
+      "name": "Execution interruption",
+      "scenario": "A tiny task requests cancellation through its native host callback in a private isolate. Check HasTerminated, clear the termination state and evaluate 6 × 7 in the same context.",
+      "expected": "1:1:42",
+      "actual": [
+        "1:1:42",
+        "1:1:42"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18333188581,
+    "artifact_digest": "sha256:feb011d2d928ce04ceee3d3d456287cef7c024cbdddf967c7d68b09238172a0c",
+    "revision": "51705117b7c04caacdd7f501f66d0fc88c8725a8",
+    "run": 52973451048,
+    "job": 164014822447
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "engines-portable",
+  "revision": "51705117b7c04caacdd7f501f66d0fc88c8725a8",
+  "run": "52973451048",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T13:32:19.390505+00:00",
+  "rows": [
+    {
+      "id": "boa",
+      "version": "0.22.0 with wasm-bindgen 0.2.132",
+      "track": "engine",
+      "name": "WebAssembly target",
+      "scenario": "Build boa_engine for wasm32-unknown-unknown with its js feature and wasm_js randomness backend. Instantiate the generated WebAssembly in Node and evaluate 6 × 7 through its Rust context.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "version": "115.10.0-1 Ubuntu js115",
+      "track": "engine",
+      "name": "Language conformance suite",
+      "scenario": "Run Mozilla’s jstests.py with one bundled Test262 case for the length property of Array.prototype.map. Verify that the named case ran and the harness reported a pass.",
+      "expected": "yes",
+      "actual": [
+        "yes",
+        "yes"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18333796130,
+    "artifact_digest": "sha256:d6296eccdb4144b9bb4ebfaabc84f1835bdc71101258c7973ee8328ac72ed409",
+    "revision": "51705117b7c04caacdd7f501f66d0fc88c8725a8",
+    "run": 52973451048,
+    "job": 164014823065
+  }
+}

@@ -1,0 +1,1162 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "web-rendering",
+  "revision": "51705117b7c04caacdd7f501f66d0fc88c8725a8",
+  "run": "52973451048",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T13:32:42.531258+00:00",
+  "rows": [
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Page generation",
+      "scenario": "Enumerate two products with getPrerenderParams and compare their generated pages.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Build environments",
+      "scenario": "Replace the shop label in a named production configuration.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Tree shaking",
+      "scenario": "Read the imported export and verify the unused string is absent from the browser bundle.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Server rendering",
+      "scenario": "Render two product paths through the production Angular server.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Server-side build",
+      "scenario": "Run the generated server entry with a non-prerendered URL.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Server-side redirects",
+      "scenario": "Inspect the HTTP redirect from an old product route.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Static HTML export",
+      "scenario": "Read generated product HTML directly from the browser output with scripts disabled.",
+      "expected": "Production shelf pear",
+      "actual": [
+        "Production shelf pear",
+        "Production shelf pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Static HTML export",
+      "scenario": "Read generated product HTML directly from the browser output with scripts disabled.",
+      "expected": "Production shelf pear",
+      "actual": [
+        "Production shelf pear",
+        "Production shelf pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Hybrid rendering",
+      "scenario": "Contrast prerendered, request-rendered and browser-rendered routes from one build.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Sass compilation",
+      "scenario": "Compute the heading color supplied by a component SCSS variable.",
+      "expected": "rgb(26, 40, 86)",
+      "actual": [
+        "rgb(26, 40, 86)",
+        "rgb(26, 40, 86)"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Hydration",
+      "scenario": "Click a server-rendered button and compare the heading node captured before application startup.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Partial hydration",
+      "scenario": "Observe the deferred component initialization hook only after interacting with the server-rendered offer.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Service worker builds",
+      "scenario": "Look up the app entry script in the service worker file manifest.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Service workers",
+      "scenario": "Reload the cached store with the browser offline.",
+      "expected": "Production shelf",
+      "actual": [
+        "Production shelf",
+        "Production shelf"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "RSS feeds",
+      "scenario": "Generate the RSS endpoint with @astrojs/rss and resolve its item URL.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "Sitemap generation",
+      "scenario": "Find both paginated pages in the XML sitemap.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "Pagination",
+      "scenario": "Split three products into two static pages with the paginate helper.",
+      "expected": "2/1",
+      "actual": [
+        "2/1",
+        "2/1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "Syntax highlighting",
+      "scenario": "Find highlighted tokens in the Markdown code fence.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "Minification",
+      "scenario": "Collapse the source indentation between the heading and its link.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "Redirects",
+      "scenario": "Use the endpoint redirect helper and inspect the redirect destination.",
+      "expected": "303:/guide/",
+      "actual": [
+        "303:/guide/",
+        "303:/guide/"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Custom error pages",
+      "scenario": "Display the custom 404 page on an unknown path.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Streaming HTML",
+      "scenario": "Read the heading before the delayed component in a subsequent response chunk.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "Streaming HTML",
+      "scenario": "Read the heading before the delayed component in a subsequent response chunk.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Page data loading",
+      "scenario": "Use server component frontmatter to read different product headers per request.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "Page data loading",
+      "scenario": "Use server component frontmatter to read different product headers per request.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Server islands",
+      "scenario": "Compare the static fallback with separately rendered product information.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "Server islands",
+      "scenario": "Compare the static fallback with separately rendered product information.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "Environment variables",
+      "scenario": "Read a PUBLIC_ build variable from a browser script.",
+      "expected": "Orchard market",
+      "actual": [
+        "Orchard market",
+        "Orchard market"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Route parameters",
+      "scenario": "Read the current page number in a bracketed route.",
+      "expected": "Page 1",
+      "actual": [
+        "Page 1",
+        "Page 1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Client routing",
+      "scenario": "Activate a ClientRouter link and check that the same document remains active.",
+      "expected": "22",
+      "actual": [
+        "22",
+        "22"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "View transitions",
+      "scenario": "Observe the ClientRouter invoking the view transition API on navigation.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Link prefetch",
+      "scenario": "Observe a request for the destination before activating the hovered link.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "MDX pages",
+      "scenario": "Compile a Markdown heading and an imported Astro component using @astrojs/mdx.",
+      "expected": "Harvest/Pear season",
+      "actual": [
+        "Harvest/Pear season",
+        "Harvest/Pear season"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "MDX pages",
+      "scenario": "Compile a Markdown heading and an imported Astro component using @astrojs/mdx.",
+      "expected": "Harvest/Pear season",
+      "actual": [
+        "Harvest/Pear season",
+        "Harvest/Pear season"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Vue rendering",
+      "scenario": "Render a counter and click it after hydration with @astrojs/vue.",
+      "expected": "Pears 1/Pears 2",
+      "actual": [
+        "Pears 1/Pears 2",
+        "Pears 1/Pears 2"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Svelte rendering",
+      "scenario": "Render a counter and click it after hydration with @astrojs/svelte.",
+      "expected": "Plums 1/Plums 2",
+      "actual": [
+        "Plums 1/Plums 2",
+        "Plums 1/Plums 2"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "File uploads",
+      "scenario": "Upload a text file to a form action and read the server result without JavaScript.",
+      "expected": "2 ripe pears",
+      "actual": [
+        "2 ripe pears",
+        "2 ripe pears"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "File uploads",
+      "scenario": "Upload a text file to a form action and read the server result without JavaScript.",
+      "expected": "2 ripe pears",
+      "actual": [
+        "2 ripe pears",
+        "2 ripe pears"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "Schema validation",
+      "scenario": "Send a valid and invalid quantity to a Zod-validated action.",
+      "expected": "2 ripe pears/BAD_REQUEST",
+      "actual": [
+        "2 ripe pears/BAD_REQUEST",
+        "2 ripe pears/BAD_REQUEST"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "API routes",
+      "scenario": "Fetch two product keys from a compiled Qwik City endpoint.",
+      "expected": "pear/plum",
+      "actual": [
+        "pear/plum",
+        "pear/plum"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "API routes",
+      "scenario": "Fetch two product keys from a compiled Qwik City endpoint.",
+      "expected": "pear/plum",
+      "actual": [
+        "pear/plum",
+        "pear/plum"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Per-route caching",
+      "scenario": "Set a cache duration on the API without applying it to the home page.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Per-route caching",
+      "scenario": "Set a cache duration on the API without applying it to the home page.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Node request adapter",
+      "scenario": "Issue requests through createQwikCity from the Node production adapter.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "tooling",
+      "name": "Server-side build",
+      "scenario": "Render an application page with the compiled Qwik City server entry.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Server rendering",
+      "scenario": "Render different shop names for the same product path.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Server rendering",
+      "scenario": "Render different shop names for the same product path.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "MDX pages",
+      "scenario": "Render a Markdown heading and JSX element from a Qwik City index.mdx route.",
+      "expected": "Seasonal stock/Ripe pears",
+      "actual": [
+        "Seasonal stock/Ripe pears",
+        "Seasonal stock/Ripe pears"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "tooling",
+      "name": "MDX pages",
+      "scenario": "Render a Markdown heading and JSX element from a Qwik City index.mdx route.",
+      "expected": "Seasonal stock/Ripe pears",
+      "actual": [
+        "Seasonal stock/Ripe pears",
+        "Seasonal stock/Ripe pears"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Route parameters",
+      "scenario": "Read the bracketed SKU in a product page.",
+      "expected": "plum",
+      "actual": [
+        "plum",
+        "plum"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Page data loading",
+      "scenario": "Read the shop value from the routeLoader$ result without client JavaScript.",
+      "expected": "west",
+      "actual": [
+        "west",
+        "west"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Nested routes",
+      "scenario": "Display a product inside the shared shelf layout.",
+      "expected": "Fruit shelf/plum",
+      "actual": [
+        "Fruit shelf/plum",
+        "Fruit shelf/plum"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Metadata generation",
+      "scenario": "Read the document title derived from the page head export.",
+      "expected": "Product stock",
+      "actual": [
+        "Product stock",
+        "Product stock"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "CSS modules",
+      "scenario": "Check the scoped class and computed color on the product heading.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "tooling",
+      "name": "CSS modules",
+      "scenario": "Check the scoped class and computed color on the product heading.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Progressive enhancement",
+      "scenario": "Submit a native Qwik City form with JavaScript disabled.",
+      "expected": "Reserved 3",
+      "actual": [
+        "Reserved 3",
+        "Reserved 3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Server-side form submission",
+      "scenario": "Observe the native POST and server-rendered action result.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Server-side form submission",
+      "scenario": "Observe the native POST and server-rendered action result.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Schema validation",
+      "scenario": "Compare a valid quantity with a zero quantity rejected by zod$.",
+      "expected": "Reserved 3/Invalid",
+      "actual": [
+        "Reserved 3/Invalid",
+        "Reserved 3/Invalid"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Schema validation",
+      "scenario": "Compare a valid quantity with a zero quantity rejected by zod$.",
+      "expected": "Reserved 3/Invalid",
+      "actual": [
+        "Reserved 3/Invalid",
+        "Reserved 3/Invalid"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Client routing",
+      "scenario": "Click a Link and preserve the JavaScript document.",
+      "expected": "43:pear",
+      "actual": [
+        "43:pear",
+        "43:pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Loading states",
+      "scenario": "Observe pending feedback until the action completes.",
+      "expected": "Reserved 7",
+      "actual": [
+        "Reserved 7",
+        "Reserved 7"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Form handling",
+      "scenario": "Update the connected action result with a submitted quantity.",
+      "expected": "Reserved 7",
+      "actual": [
+        "Reserved 7",
+        "Reserved 7"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Server actions",
+      "scenario": "Submit two quantities with native and enhanced forms to the same routeAction$.",
+      "expected": "Reserved 3/Reserved 7",
+      "actual": [
+        "Reserved 3/Reserved 7",
+        "Reserved 3/Reserved 7"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Server functions",
+      "scenario": "Read a server-only runtime stock value from a browser-triggered server$ call.",
+      "expected": "stock: 14",
+      "actual": [
+        "stock: 14",
+        "stock: 14"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Server functions",
+      "scenario": "Read a server-only runtime stock value from a browser-triggered server$ call.",
+      "expected": "stock: 14",
+      "actual": [
+        "stock: 14",
+        "stock: 14"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "tooling",
+      "name": "Vite integration",
+      "scenario": "Discover an island entry in the Fresh Vite manifest.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "tooling",
+      "name": "Production bundling",
+      "scenario": "Locate the production client entry and the separate server entry.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "tooling",
+      "name": "Asset fingerprints",
+      "scenario": "Match a fingerprinted island script name in the output manifest.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "tooling",
+      "name": "Build CLI",
+      "scenario": "Generate Fresh output using the Vite build command.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "Static file serving",
+      "scenario": "Fetch a static text asset and inspect its ETag.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "IP filtering",
+      "scenario": "Apply a route-scoped deny list for the local test client.",
+      "expected": "403/200",
+      "actual": [
+        "403/200",
+        "403/200"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "WebSocket upgrade",
+      "scenario": "Send a product key over a local app.ws route running under deno serve.",
+      "expected": "reserved pear",
+      "actual": [
+        "reserved pear",
+        "reserved pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "tooling",
+      "name": "Server-side build",
+      "scenario": "Serve request-dependent HTML from _fresh/server.js using deno serve.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "Server-side build",
+      "scenario": "Serve request-dependent HTML from _fresh/server.js using deno serve.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "Route groups",
+      "scenario": "Access the product without adding its parenthesized folder to the path.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "File-based pages",
+      "scenario": "Read the product page from the fsRoutes directory with JavaScript off.",
+      "expected": "Pear orchard",
+      "actual": [
+        "Pear orchard",
+        "Pear orchard"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "Nested routes",
+      "scenario": "Check the nested product inside its shelf layout.",
+      "expected": "Fruit shelf/Pear orchard",
+      "actual": [
+        "Fruit shelf/Pear orchard",
+        "Fruit shelf/Pear orchard"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "Path aliases",
+      "scenario": "Import a label and an island through the configured @/ Deno alias.",
+      "expected": "Pear orchard/Add fruit 1",
+      "actual": [
+        "Pear orchard/Add fruit 1",
+        "Pear orchard/Add fruit 1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "tooling",
+      "name": "Path aliases",
+      "scenario": "Import a label and an island through the configured @/ Deno alias.",
+      "expected": "Pear orchard/Add fruit 1",
+      "actual": [
+        "Pear orchard/Add fruit 1",
+        "Pear orchard/Add fruit 1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "Progressive enhancement",
+      "scenario": "Submit a native HTML form with JavaScript disabled and read the rendered quantity.",
+      "expected": "4",
+      "actual": [
+        "4",
+        "4"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "Islands",
+      "scenario": "Activate an island discovered in islands/ and update the server-rendered button.",
+      "expected": "Add fruit 2",
+      "actual": [
+        "Add fruit 2",
+        "Add fruit 2"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "Partial hydration",
+      "scenario": "Activate the counter and preserve its surrounding static heading.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "Partial page updates",
+      "scenario": "Submit an f-client-nav form and keep a counter outside the named Partial.",
+      "expected": "6/Add fruit 2",
+      "actual": [
+        "6/Add fruit 2",
+        "6/Add fruit 2"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "Reactive state",
+      "scenario": "Filter a hundred catalogue products through a Preact signal.",
+      "expected": "Product 042",
+      "actual": [
+        "Product 042",
+        "Product 042"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "tooling",
+      "name": "JSX transforms",
+      "scenario": "Render the Preact TSX component on the server and activate it from its built JavaScript.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "Code splitting",
+      "scenario": "Compare client scripts requested by two different interactive islands.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "tooling",
+      "name": "Code splitting",
+      "scenario": "Compare client scripts requested by two different interactive islands.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18332817682,
+    "artifact_digest": "sha256:b7e6b53fc89e35fcd0522584361ca844ca7ef6643b62b140e088fd8cb6e97e8e",
+    "revision": "51705117b7c04caacdd7f501f66d0fc88c8725a8",
+    "run": 52973451048,
+    "job": 164014822980
+  }
+}

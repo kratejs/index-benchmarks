@@ -101,6 +101,7 @@ case "$SUITE" in
     python3 -B "$here/desktop/wails-build.py"
     ;;
   tauri) bash "$here/desktop/tauri.sh" ;;
+  engines-wasi) bash "$here/engine-extra/wasi/run.sh" ;;
   engines-portable) bash "$here/engine-extra/webassembly/run.sh" ;;
   engines-cancel) bash "$here/engine-extra/cancellation/run.sh" ;;
   engines-shells|engines-shermes)

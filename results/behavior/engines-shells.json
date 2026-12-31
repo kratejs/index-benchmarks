@@ -1,0 +1,148 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "engines-shells",
+  "revision": "575749513ce6fceead893341eabecbe24a3ff6de",
+  "run": "52973189869",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T13:30:36.481916+00:00",
+  "rows": [
+    {
+      "id": "v8",
+      "version": "16.2.100 d8",
+      "track": "engine",
+      "name": "Developer shell",
+      "scenario": "Load a second local script with d8.file.execute, call its function in the original context and print the shell version with the result.",
+      "expected": "16.2.100:42",
+      "actual": [
+        "16.2.100:42",
+        "16.2.100:42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "version": "56499f410f593162fe2b64c782ca684fe0a3617d with QJS_ENABLE_NAPI",
+      "track": "engine",
+      "name": "Native extensions",
+      "scenario": "Enable experimental Node-API in a pinned development build. Load a local C addon with --napi and read its numeric export. This option is absent from the 0.19.0 release.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "version": "3.0.0 with debugger",
+      "track": "engine",
+      "name": "Debug protocol",
+      "scenario": "Connect the bundled Python debugger over a private pseudo-terminal. Negotiate protocol version 9, evaluate 6 × 7, resume and compare the target output.",
+      "expected": "9:42:42",
+      "actual": [
+        "9:42:42",
+        "9:42:42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "version": "3.0.0 Linux AArch64 es.next",
+      "track": "engine",
+      "name": "Cross-compilation",
+      "scenario": "Run a JerryScript CLI cross-compiled with its Linux AArch64 toolchain under qemu-aarch64 on x86-64. Confirm the arithmetic result. No hardware claim.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "version": "115.10.0-1 Ubuntu libmozjs-115",
+      "track": "engine",
+      "name": "Embedding API",
+      "scenario": "Initialize SpiderMonkey in C++, create a global and a realm, and evaluate an arithmetic script through JS::Evaluate.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "version": "115.10.0-1 Ubuntu libmozjs-115",
+      "track": "engine",
+      "name": "Stack limit",
+      "scenario": "Call JS_SetNativeStackQuota with 1 MiB before evaluation. Run a six-step recursive sum and double it without approaching the quota.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "version": "115.10.0-1 Ubuntu libmozjs-115",
+      "track": "engine",
+      "name": "GC instrumentation",
+      "scenario": "Set a host GC callback, request one explicit collection through JS_GC and observe start and end notifications.",
+      "expected": "1:1",
+      "actual": [
+        "1:1",
+        "1:1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "version": "WebKitGTK 2.52.6-0ubuntu0.24.04.2 jsc",
+      "track": "engine",
+      "name": "Module loading",
+      "scenario": "Use the WebKitGTK developer shell to load an ECMAScript module and resolve a local static import in a second file.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "version": "WebKitGTK 2.52.6-0ubuntu0.24.04.2 jsc",
+      "track": "engine",
+      "name": "Dynamic imports",
+      "scenario": "Use import() in the WebKitGTK developer shell and print the resolved local module’s export from its promise callback.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "version": "WebKitGTK 2.52.6-0ubuntu0.24.04.2 jsc",
+      "track": "engine",
+      "name": "JIT compilation",
+      "scenario": "Enable synchronous compilation in the WebKitGTK shell and lower the warm-up threshold for a small loop. Verify that the baseline compiler ran and the result is 42. No timing is retained.",
+      "expected": "yes:yes",
+      "actual": [
+        "yes:yes",
+        "yes:yes"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18333198416,
+    "artifact_digest": "sha256:27fa51e838c8838f9ae4d0111c5478b0c0acb86ac6c0c47cb99ca6c55ff9181a",
+    "revision": "575749513ce6fceead893341eabecbe24a3ff6de",
+    "run": 52973189869,
+    "job": 164013952033
+  }
+}
