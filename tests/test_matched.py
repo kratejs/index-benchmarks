@@ -19,6 +19,42 @@ class MatchedStudies(unittest.TestCase):
             self.assertEqual(points(reference,weights),100)
             self.assertEqual(points({**reference,key:reference[key]*2},weights),95)
             self.assertEqual(points({**reference,key:reference[key]/2},weights),105)
+        weights=RULES['groups']['catalogue']['tooling']
+        reference={metric:value for metric,(value,weight) in weights.items()}
+        self.assertEqual(points({**reference,'rebuild_ms':reference['rebuild_ms']*2},weights),81.25)
+
+    def test_catalogue_edit_and_browser_checks(self):
+        for mutate in (
+            lambda r:r['checks'].update(round='0'),
+            lambda r:r['checks'].update(products=99),
+            lambda r:r['checks'].update(counts=[100]*6),
+            lambda r:r['checks'].update(errors=['load']),
+            lambda r:r['metrics'].update(input_ms=0.5),
+            lambda r:r['metrics'].update(total_transfer_kib=1),
+            lambda r:r['metrics'].update(heap_mib=1),
+        ):
+            report=load('catalogue')
+            mutate(report['trials'][0])
+            with self.assertRaises(ValueError):
+                verify('catalogue',report)
+
+    def test_api_replays_request_stream(self):
+        report=load('api')
+        row=report['trials'][0]
+        for group,key,invalid in (
+            ('checks','request_ns',[1]*1024),
+            ('checks','body_sha256','0'*64),
+            ('checks','invalid',0),
+            ('checks','reused',False),
+            ('metrics','idle_rss_mib',0.25),
+            ('metrics','cpu_ms_per_response',0.25),
+            ('metrics','requests_per_second',1),
+        ):
+            old=row[group][key]
+            row[group][key]=invalid
+            with self.assertRaises(ValueError):
+                verify('api',report)
+            row[group][key]=old
 
     def test_no_imputation_or_relabeling(self):
         for mutate in (

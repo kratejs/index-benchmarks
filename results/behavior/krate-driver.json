@@ -1,0 +1,109 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "krate-driver",
+  "revision": "5230889851451397aeb4acef3db8485307556953",
+  "run": "52967892694",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:56:34.886579+00:00",
+  "rows": [
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Window state restore",
+      "scenario": "Shared Go SDK with a simulated window backend. Save three states and reload them in a fresh process. Verify normal size and position, maximize and fullscreen requests. No OS windows.",
+      "version": "63d9ea1117",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Window state restore",
+      "scenario": "Shared Go SDK with a simulated window backend. Save three states and reload them in a fresh process. Verify normal size and position, maximize and fullscreen requests. No OS windows.",
+      "version": "63d9ea1117",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Window state restore",
+      "scenario": "Shared Go SDK with a simulated window backend. Save three states and reload them in a fresh process. Verify normal size and position, maximize and fullscreen requests. No OS windows.",
+      "version": "63d9ea1117",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "UI testing",
+      "scenario": "Krate on Xvfb. Launch an existing app directory through the test driver, fill and click via DOM events, call the key-value SDK and verify the separate page.screenshot() driver method rejects. No CLI build or native input.",
+      "version": "63d9ea1117",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Open external URLs",
+      "scenario": "Krate on Xvfb. From a page with permission invoke krate/os.openExternal on HTTPS. Verify the URL reaches a local xdg-open recorder and a file URL is refused. No browser or network request.",
+      "version": "63d9ea1117",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "UI testing",
+      "scenario": "Krate on Xvfb. Launch an existing app directory through the test driver, fill and click via DOM events, call the key-value SDK and verify the separate page.screenshot() driver method rejects. No CLI build or native input.",
+      "version": "63d9ea1117",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Open external URLs",
+      "scenario": "Krate on Xvfb. From a page with permission invoke krate/os.openExternal on HTTPS. Verify the URL reaches a local xdg-open recorder and a file URL is refused. No browser or network request.",
+      "version": "63d9ea1117",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18331361451,
+    "artifact_digest": "sha256:131b39a7077e76428ad410a04af0859d5a83640334811e33bdfa607517c170fe",
+    "revision": "5230889851451397aeb4acef3db8485307556953",
+    "run": 52967892694,
+    "job": 163996408062
+  }
+}

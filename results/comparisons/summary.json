@@ -2,6 +2,425 @@
   "protocol": "matched-1",
   "groups": [
     {
+      "group": "api",
+      "track": "server",
+      "title": "Dynamic JSON records",
+      "scope": "One Linux runner. Each trial starts a production server and warms it with 256 requests. One client reuses one HTTP/1.1 connection for 1,024 measured requests. Every sixteenth request must return 400. All status codes, content types and response bytes are verified. CPU covers the server process tree. Resident memory is sampled after warmup. Throughput includes the local client and validation.",
+      "system": {
+        "os": "Linux",
+        "release": "7.0.0-1020-azure",
+        "arch": "x86_64",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 4,
+        "image": "20261129.29.1"
+      },
+      "date": "2026-12-31",
+      "rounds": 19,
+      "weights": {
+        "request_p95_ms": [
+          0.5,
+          40
+        ],
+        "cpu_ms_per_response": [
+          0.25,
+          30
+        ],
+        "idle_rss_mib": [
+          100,
+          30
+        ],
+        "requests_per_second": [
+          4000,
+          0
+        ]
+      },
+      "entries": {
+        "express": {
+          "version": "5.3.0",
+          "samples": 19,
+          "index": 116.11274,
+          "averageIndex": 116.00716,
+          "metrics": {
+            "request_p95_ms": 0.293256,
+            "cpu_ms_per_response": 0.1611362,
+            "idle_rss_mib": 70.7304688,
+            "requests_per_second": 4689.0135835
+          },
+          "averages": {
+            "request_p95_ms": 0.2932728,
+            "cpu_ms_per_response": 0.1643825,
+            "idle_rss_mib": 70.6665296,
+            "requests_per_second": 4567.7617397
+          },
+          "minimum": 114.58214,
+          "maximum": 116.96794
+        },
+        "fastify": {
+          "version": "5.12.10",
+          "samples": 19,
+          "index": 118.23433,
+          "averageIndex": 118.50197,
+          "metrics": {
+            "request_p95_ms": 0.260684,
+            "cpu_ms_per_response": 0.137671,
+            "idle_rss_mib": 77.421875,
+            "requests_per_second": 5091.1882276
+          },
+          "averages": {
+            "request_p95_ms": 0.2615759,
+            "cpu_ms_per_response": 0.1390393,
+            "idle_rss_mib": 77.4060444,
+            "requests_per_second": 5043.8313126
+          },
+          "minimum": 117.05892,
+          "maximum": 120.38377
+        },
+        "hono": {
+          "version": "5.0.7",
+          "samples": 19,
+          "index": 117.80812,
+          "averageIndex": 117.91792,
+          "metrics": {
+            "request_p95_ms": 0.277356,
+            "cpu_ms_per_response": 0.1535761,
+            "idle_rss_mib": 67.6875,
+            "requests_per_second": 4814.0469754
+          },
+          "averages": {
+            "request_p95_ms": 0.2791207,
+            "cpu_ms_per_response": 0.1535823,
+            "idle_rss_mib": 67.7286184,
+            "requests_per_second": 4823.5511938
+          },
+          "minimum": 116.98174,
+          "maximum": 119.21803
+        },
+        "elysia": {
+          "version": "1.4.34 / Bun 1.5.0",
+          "samples": 19,
+          "index": 140.36075,
+          "averageIndex": 140.37228,
+          "metrics": {
+            "request_p95_ms": 0.179273,
+            "cpu_ms_per_response": 0.0444956,
+            "idle_rss_mib": 52.8632812,
+            "requests_per_second": 6851.0239293
+          },
+          "averages": {
+            "request_p95_ms": 0.1789125,
+            "cpu_ms_per_response": 0.0451223,
+            "idle_rss_mib": 52.8610197,
+            "requests_per_second": 6812.472737
+          },
+          "minimum": 135.82803,
+          "maximum": 144.45398
+        },
+        "axum": {
+          "version": "0.8.9",
+          "samples": 19,
+          "index": 175.74815,
+          "averageIndex": 175.87198,
+          "metrics": {
+            "request_p95_ms": 0.173161,
+            "cpu_ms_per_response": 0.0340445,
+            "idle_rss_mib": 2.7382812,
+            "requests_per_second": 7077.3867734
+          },
+          "averages": {
+            "request_p95_ms": 0.1693313,
+            "cpu_ms_per_response": 0.0357178,
+            "idle_rss_mib": 2.7245066,
+            "requests_per_second": 7008.8841381
+          },
+          "minimum": 170.72278,
+          "maximum": 181.12505
+        },
+        "actix-web": {
+          "version": "4.25.2",
+          "samples": 19,
+          "index": 174.80195,
+          "averageIndex": 172.9501,
+          "metrics": {
+            "request_p95_ms": 0.161049,
+            "cpu_ms_per_response": 0.0321739,
+            "idle_rss_mib": 3.4960938,
+            "requests_per_second": 7303.3280617
+          },
+          "averages": {
+            "request_p95_ms": 0.1656263,
+            "cpu_ms_per_response": 0.0382337,
+            "idle_rss_mib": 3.4983553,
+            "requests_per_second": 6947.3916752
+          },
+          "minimum": 167.14111,
+          "maximum": 177.26956
+        },
+        "gin": {
+          "version": "1.13.0 / Go 1.26.12",
+          "samples": 19,
+          "index": 150.76313,
+          "averageIndex": 150.18231,
+          "metrics": {
+            "request_p95_ms": 0.190364,
+            "cpu_ms_per_response": 0.0761145,
+            "idle_rss_mib": 11.2304688,
+            "requests_per_second": 6058.3053317
+          },
+          "averages": {
+            "request_p95_ms": 0.1924468,
+            "cpu_ms_per_response": 0.077278,
+            "idle_rss_mib": 11.2329359,
+            "requests_per_second": 5958.0568111
+          },
+          "minimum": 147.82528,
+          "maximum": 152.16291
+        },
+        "go-net-http": {
+          "version": "1.26.12",
+          "samples": 19,
+          "index": 149.6712,
+          "averageIndex": 149.44682,
+          "metrics": {
+            "request_p95_ms": 0.196305,
+            "cpu_ms_per_response": 0.0769748,
+            "idle_rss_mib": 11.5546875,
+            "requests_per_second": 6031.7129916
+          },
+          "averages": {
+            "request_p95_ms": 0.1961093,
+            "cpu_ms_per_response": 0.0782924,
+            "idle_rss_mib": 11.5526316,
+            "requests_per_second": 5926.0253145
+          },
+          "minimum": 147.22444,
+          "maximum": 151.23545
+        },
+        "krate": {
+          "version": "0.6.0",
+          "samples": 19,
+          "index": 94.18519,
+          "averageIndex": 94.09006,
+          "metrics": {
+            "request_p95_ms": 0.589837,
+            "cpu_ms_per_response": 0.4284411,
+            "idle_rss_mib": 81.3085938,
+            "requests_per_second": 2317.9781249
+          },
+          "averages": {
+            "request_p95_ms": 0.5848018,
+            "cpu_ms_per_response": 0.4314281,
+            "idle_rss_mib": 81.3217516,
+            "requests_per_second": 2300.5177042
+          },
+          "minimum": 92.39597,
+          "maximum": 95.68368
+        },
+        "next-js": {
+          "version": "16.5.3",
+          "samples": 19,
+          "index": 69.19451,
+          "averageIndex": 69.12897,
+          "metrics": {
+            "request_p95_ms": 1.17236,
+            "cpu_ms_per_response": 1.0657707,
+            "idle_rss_mib": 130.5273438,
+            "requests_per_second": 1194.5659164
+          },
+          "averages": {
+            "request_p95_ms": 1.1749276,
+            "cpu_ms_per_response": 1.0670046,
+            "idle_rss_mib": 130.1638569,
+            "requests_per_second": 1188.6086821
+          },
+          "minimum": 67.77803,
+          "maximum": 70.34818
+        },
+        "astro": {
+          "version": "7.5.5",
+          "samples": 19,
+          "index": 85.38595,
+          "averageIndex": 85.57181,
+          "metrics": {
+            "request_p95_ms": 0.729817,
+            "cpu_ms_per_response": 0.6008942,
+            "idle_rss_mib": 96.6796875,
+            "requests_per_second": 1827.8841343
+          },
+          "averages": {
+            "request_p95_ms": 0.7239354,
+            "cpu_ms_per_response": 0.601838,
+            "idle_rss_mib": 96.3332648,
+            "requests_per_second": 1822.4773798
+          },
+          "minimum": 84.18384,
+          "maximum": 86.86921
+        },
+        "nuxt": {
+          "version": "4.7.1",
+          "samples": 19,
+          "index": 98.57773,
+          "averageIndex": 98.69408,
+          "metrics": {
+            "request_p95_ms": 0.48944,
+            "cpu_ms_per_response": 0.3593789,
+            "idle_rss_mib": 83.2148438,
+            "requests_per_second": 2845.6515619
+          },
+          "averages": {
+            "request_p95_ms": 0.4796555,
+            "cpu_ms_per_response": 0.3591767,
+            "idle_rss_mib": 83.1868832,
+            "requests_per_second": 2839.1244717
+          },
+          "minimum": 97.54656,
+          "maximum": 99.90524
+        },
+        "sveltekit": {
+          "version": "3.7.0",
+          "samples": 19,
+          "index": 97.82778,
+          "averageIndex": 97.91261,
+          "metrics": {
+            "request_p95_ms": 0.474883,
+            "cpu_ms_per_response": 0.4022743,
+            "idle_rss_mib": 81.8710938,
+            "requests_per_second": 2773.1748747
+          },
+          "averages": {
+            "request_p95_ms": 0.4716486,
+            "cpu_ms_per_response": 0.4010543,
+            "idle_rss_mib": 81.8038651,
+            "requests_per_second": 2779.7236595
+          },
+          "minimum": 96.85092,
+          "maximum": 99.00093
+        },
+        "remix": {
+          "version": "3.5.0",
+          "samples": 19,
+          "index": 105.3608,
+          "averageIndex": 105.3896,
+          "metrics": {
+            "request_p95_ms": 0.404652,
+            "cpu_ms_per_response": 0.2580112,
+            "idle_rss_mib": 79.2773438,
+            "requests_per_second": 3395.9249166
+          },
+          "averages": {
+            "request_p95_ms": 0.4003657,
+            "cpu_ms_per_response": 0.258118,
+            "idle_rss_mib": 79.2337582,
+            "requests_per_second": 3341.3656239
+          },
+          "minimum": 104.43424,
+          "maximum": 106.84047
+        },
+        "react-router": {
+          "version": "8.5.5",
+          "samples": 19,
+          "index": 96.59159,
+          "averageIndex": 96.8063,
+          "metrics": {
+            "request_p95_ms": 0.523313,
+            "cpu_ms_per_response": 0.3582776,
+            "idle_rss_mib": 88.8007812,
+            "requests_per_second": 2634.4784986
+          },
+          "averages": {
+            "request_p95_ms": 0.5196949,
+            "cpu_ms_per_response": 0.3609043,
+            "idle_rss_mib": 88.5008224,
+            "requests_per_second": 2600.5737997
+          },
+          "minimum": 95.68232,
+          "maximum": 98.16442
+        },
+        "solidstart": {
+          "version": "2.2.6",
+          "samples": 19,
+          "index": 101.78464,
+          "averageIndex": 101.83087,
+          "metrics": {
+            "request_p95_ms": 0.461378,
+            "cpu_ms_per_response": 0.3021515,
+            "idle_rss_mib": 79.3085938,
+            "requests_per_second": 3002.477337
+          },
+          "averages": {
+            "request_p95_ms": 0.4557218,
+            "cpu_ms_per_response": 0.3021503,
+            "idle_rss_mib": 79.170847,
+            "requests_per_second": 2983.8571131
+          },
+          "minimum": 100.71081,
+          "maximum": 103.13357
+        },
+        "qwik-city": {
+          "version": "1.20.5",
+          "samples": 19,
+          "index": 99.36094,
+          "averageIndex": 99.56226,
+          "metrics": {
+            "request_p95_ms": 0.435939,
+            "cpu_ms_per_response": 0.3605371,
+            "idle_rss_mib": 86.8476562,
+            "requests_per_second": 2951.8859341
+          },
+          "averages": {
+            "request_p95_ms": 0.4342838,
+            "cpu_ms_per_response": 0.3620819,
+            "idle_rss_mib": 86.890625,
+            "requests_per_second": 2955.3088955
+          },
+          "minimum": 97.50143,
+          "maximum": 100.84915
+        },
+        "tanstack-start": {
+          "version": "1.170.3",
+          "samples": 19,
+          "index": 98.99935,
+          "averageIndex": 99.05216,
+          "metrics": {
+            "request_p95_ms": 0.468261,
+            "cpu_ms_per_response": 0.3385483,
+            "idle_rss_mib": 89.5195312,
+            "requests_per_second": 2800.3818211
+          },
+          "averages": {
+            "request_p95_ms": 0.4606304,
+            "cpu_ms_per_response": 0.3407056,
+            "idle_rss_mib": 89.5088405,
+            "requests_per_second": 2796.4705933
+          },
+          "minimum": 97.94782,
+          "maximum": 100.56879
+        },
+        "fresh": {
+          "version": "2.3.3",
+          "samples": 19,
+          "index": 118.836,
+          "averageIndex": 118.90907,
+          "metrics": {
+            "request_p95_ms": 0.297302,
+            "cpu_ms_per_response": 0.1545346,
+            "idle_rss_mib": 56.0507812,
+            "requests_per_second": 4125.6633545
+          },
+          "averages": {
+            "request_p95_ms": 0.2967966,
+            "cpu_ms_per_response": 0.1563414,
+            "idle_rss_mib": 55.9829359,
+            "requests_per_second": 4064.0887124
+          },
+          "minimum": 115.68904,
+          "maximum": 120.70848
+        }
+      },
+      "path": "results/comparisons/api.json",
+      "revision": "e59be80fdf689bc4731b6cc7d1ef3a0697278d82",
+      "job": 163997164953
+    },
+    {
       "group": "articles",
       "track": "tooling",
       "title": "100 Markdown articles",
@@ -88,6 +507,732 @@
       },
       "path": "results/comparisons/articles.json",
       "revision": "9ab0ca7af805afe55d68578b55d23fd48c42b03a"
+    },
+    {
+      "group": "catalogue",
+      "track": "web",
+      "title": "Search a 100-product catalogue",
+      "scope": "One Linux runner and Chromium. Rebuild after editing the page, then load production output in a fresh browser context over loopback. Verify all 100 items, the edit and six searches or clears. View and input include two animation frames. Transfer covers same-origin navigation and resources through the interactions. Heap is retained JavaScript after garbage collection. Build RSS is the OS high-water mark. Static and server deployment choices are documented with the fixtures.",
+      "system": {
+        "os": "Linux",
+        "release": "7.0.0-1018-aws",
+        "arch": "x86_64",
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "threads": 4,
+        "image": "20261129.29.1"
+      },
+      "date": "2026-12-31",
+      "rounds": 17,
+      "weights": {
+        "first_view_ms": [
+          200,
+          30
+        ],
+        "input_ms": [
+          50,
+          20
+        ],
+        "heap_mib": [
+          10,
+          15
+        ],
+        "total_transfer_kib": [
+          200,
+          15
+        ],
+        "rebuild_ms": [
+          5000,
+          20
+        ],
+        "peak_rss_mib": [
+          512,
+          0
+        ]
+      },
+      "entries": {
+        "krate": {
+          "version": "0.6.0",
+          "samples": 17,
+          "index": 160.49562,
+          "averageIndex": 160.37761,
+          "metrics": {
+            "first_view_ms": 22.4,
+            "input_ms": 45.45,
+            "heap_mib": 2.5097275,
+            "total_transfer_kib": 87.2861328,
+            "rebuild_ms": 174.429554,
+            "peak_rss_mib": 73.765625
+          },
+          "averages": {
+            "first_view_ms": 23.0294118,
+            "input_ms": 45.4852941,
+            "heap_mib": 2.5097295,
+            "total_transfer_kib": 87.2865924,
+            "rebuild_ms": 174.3738121,
+            "peak_rss_mib": 73.7801011
+          },
+          "minimum": 157.42189,
+          "maximum": 164.3139
+        },
+        "next-js": {
+          "version": "16.5.3",
+          "samples": 17,
+          "index": 140.59591,
+          "averageIndex": 140.81341,
+          "metrics": {
+            "first_view_ms": 21.4,
+            "input_ms": 45.45,
+            "heap_mib": 3.5749054,
+            "total_transfer_kib": 460.5966797,
+            "rebuild_ms": 660.188194,
+            "peak_rss_mib": 298.2578125
+          },
+          "averages": {
+            "first_view_ms": 21.3529412,
+            "input_ms": 45.5176471,
+            "heap_mib": 3.5735987,
+            "total_transfer_kib": 460.5975988,
+            "rebuild_ms": 657.4339489,
+            "peak_rss_mib": 299.8876379
+          },
+          "minimum": 133.95394,
+          "maximum": 143.71168
+        },
+        "astro": {
+          "version": "7.5.5",
+          "samples": 17,
+          "index": 169.78015,
+          "averageIndex": 170.03739,
+          "metrics": {
+            "first_view_ms": 23.4,
+            "input_ms": 45.65,
+            "heap_mib": 1.9786644,
+            "total_transfer_kib": 3.3583984,
+            "rebuild_ms": 619.789295,
+            "peak_rss_mib": 305.9804688
+          },
+          "averages": {
+            "first_view_ms": 23.1117647,
+            "input_ms": 45.7,
+            "heap_mib": 1.978659,
+            "total_transfer_kib": 3.358858,
+            "rebuild_ms": 620.3752426,
+            "peak_rss_mib": 305.8134191
+          },
+          "minimum": 167.88803,
+          "maximum": 174.02525
+        },
+        "nuxt": {
+          "version": "4.7.1",
+          "samples": 17,
+          "index": 143.6127,
+          "averageIndex": 142.68188,
+          "metrics": {
+            "first_view_ms": 18.8,
+            "input_ms": 45.45,
+            "heap_mib": 2.7423286,
+            "total_transfer_kib": 116.9921875,
+            "rebuild_ms": 1800.319543,
+            "peak_rss_mib": 432.3789062
+          },
+          "averages": {
+            "first_view_ms": 20.7411765,
+            "input_ms": 45.5029412,
+            "heap_mib": 2.7425052,
+            "total_transfer_kib": 116.9931066,
+            "rebuild_ms": 1813.6068282,
+            "peak_rss_mib": 432.7426471
+          },
+          "minimum": 137.89962,
+          "maximum": 145.34803
+        },
+        "sveltekit": {
+          "version": "3.7.0",
+          "samples": 17,
+          "index": 141.66008,
+          "averageIndex": 142.12689,
+          "metrics": {
+            "first_view_ms": 32.8,
+            "input_ms": 45.55,
+            "heap_mib": 2.5671997,
+            "total_transfer_kib": 97.8457031,
+            "rebuild_ms": 1214.027126,
+            "peak_rss_mib": 420.890625
+          },
+          "averages": {
+            "first_view_ms": 32.0588235,
+            "input_ms": 45.4852941,
+            "heap_mib": 2.5671934,
+            "total_transfer_kib": 97.8457031,
+            "rebuild_ms": 1214.8200306,
+            "peak_rss_mib": 421.109375
+          },
+          "minimum": 138.97564,
+          "maximum": 147.61894
+        },
+        "remix": {
+          "version": "3.5.0",
+          "samples": 17,
+          "index": 154.66567,
+          "averageIndex": 154.93904,
+          "metrics": {
+            "first_view_ms": 23.2,
+            "input_ms": 45.65,
+            "heap_mib": 2.4796638,
+            "total_transfer_kib": 160.4619141,
+            "rebuild_ms": 245.954924,
+            "peak_rss_mib": 143.3164062
+          },
+          "averages": {
+            "first_view_ms": 22.4294118,
+            "input_ms": 45.6088235,
+            "heap_mib": 2.4796668,
+            "total_transfer_kib": 160.4628332,
+            "rebuild_ms": 244.760515,
+            "peak_rss_mib": 144.2504596
+          },
+          "minimum": 151.29198,
+          "maximum": 156.89878
+        },
+        "react-router": {
+          "version": "8.5.5",
+          "samples": 17,
+          "index": 143.77563,
+          "averageIndex": 143.60091,
+          "metrics": {
+            "first_view_ms": 21.3,
+            "input_ms": 45.6,
+            "heap_mib": 3.059185,
+            "total_transfer_kib": 343.0488281,
+            "rebuild_ms": 592.594716,
+            "peak_rss_mib": 280.1328125
+          },
+          "averages": {
+            "first_view_ms": 21.7529412,
+            "input_ms": 45.5323529,
+            "heap_mib": 3.0591915,
+            "total_transfer_kib": 343.0497472,
+            "rebuild_ms": 594.5703476,
+            "peak_rss_mib": 280.7277114
+          },
+          "minimum": 141.09252,
+          "maximum": 145.48972
+        },
+        "solidstart": {
+          "version": "2.2.6",
+          "samples": 17,
+          "index": 143.79798,
+          "averageIndex": 143.47525,
+          "metrics": {
+            "first_view_ms": 29.6,
+            "input_ms": 45.55,
+            "heap_mib": 2.2497177,
+            "total_transfer_kib": 44.7070312,
+            "rebuild_ms": 2093.460699,
+            "peak_rss_mib": 476.5390625
+          },
+          "averages": {
+            "first_view_ms": 30.8411765,
+            "input_ms": 45.5323529,
+            "heap_mib": 2.2497085,
+            "total_transfer_kib": 44.7079504,
+            "rebuild_ms": 2099.8965429,
+            "peak_rss_mib": 478.0356158
+          },
+          "minimum": 138.18263,
+          "maximum": 145.51938
+        },
+        "vite-react": {
+          "version": "8.4.6",
+          "samples": 17,
+          "index": 146.79116,
+          "averageIndex": 146.34185,
+          "metrics": {
+            "first_view_ms": 42.1,
+            "input_ms": 45.65,
+            "heap_mib": 2.7033386,
+            "total_transfer_kib": 216.5390625,
+            "rebuild_ms": 218.859207,
+            "peak_rss_mib": 179.0117188
+          },
+          "averages": {
+            "first_view_ms": 44.3058824,
+            "input_ms": 45.5676471,
+            "heap_mib": 2.7033095,
+            "total_transfer_kib": 216.5395221,
+            "rebuild_ms": 217.9286905,
+            "peak_rss_mib": 179.4324449
+          },
+          "minimum": 143.98685,
+          "maximum": 148.76578
+        },
+        "angular": {
+          "version": "22.3.4",
+          "samples": 17,
+          "index": 136.62199,
+          "averageIndex": 136.42352,
+          "metrics": {
+            "first_view_ms": 39.4,
+            "input_ms": 45.85,
+            "heap_mib": 2.6578903,
+            "total_transfer_kib": 106.4394531,
+            "rebuild_ms": 1669.723505,
+            "peak_rss_mib": 519.9023438
+          },
+          "averages": {
+            "first_view_ms": 40.4411765,
+            "input_ms": 46.1647059,
+            "heap_mib": 2.6578944,
+            "total_transfer_kib": 106.4399127,
+            "rebuild_ms": 1675.1743483,
+            "peak_rss_mib": 520.0117188
+          },
+          "minimum": 134.47326,
+          "maximum": 139.89074
+        },
+        "qwik-city": {
+          "version": "1.20.5",
+          "samples": 17,
+          "index": 146.52633,
+          "averageIndex": 145.26406,
+          "metrics": {
+            "first_view_ms": 19.9,
+            "input_ms": 47.5,
+            "heap_mib": 2.4105453,
+            "total_transfer_kib": 70.1445312,
+            "rebuild_ms": 1663.261136,
+            "peak_rss_mib": 332.6835938
+          },
+          "averages": {
+            "first_view_ms": 23.7647059,
+            "input_ms": 47.2147059,
+            "heap_mib": 2.4105451,
+            "total_transfer_kib": 70.1445887,
+            "rebuild_ms": 1660.5507097,
+            "peak_rss_mib": 335.3292739
+          },
+          "minimum": 140.06417,
+          "maximum": 149.29777
+        },
+        "tanstack-start": {
+          "version": "1.170.3",
+          "samples": 17,
+          "index": 133.39252,
+          "averageIndex": 133.66189,
+          "metrics": {
+            "first_view_ms": 51.8,
+            "input_ms": 45.6,
+            "heap_mib": 3.120903,
+            "total_transfer_kib": 343.0742188,
+            "rebuild_ms": 647.444707,
+            "peak_rss_mib": 320.4726562
+          },
+          "averages": {
+            "first_view_ms": 51.1,
+            "input_ms": 45.5088235,
+            "heap_mib": 3.1245268,
+            "total_transfer_kib": 343.0751379,
+            "rebuild_ms": 641.9770491,
+            "peak_rss_mib": 320.4774816
+          },
+          "minimum": 132.4861,
+          "maximum": 135.99238
+        },
+        "gatsby": {
+          "version": "5.16.3",
+          "samples": 17,
+          "index": 130.65311,
+          "averageIndex": 131.30135,
+          "metrics": {
+            "first_view_ms": 26.2,
+            "input_ms": 45.65,
+            "heap_mib": 2.9414902,
+            "total_transfer_kib": 206.3056641,
+            "rebuild_ms": 4113.879755,
+            "peak_rss_mib": 413.640625
+          },
+          "averages": {
+            "first_view_ms": 25.0235294,
+            "input_ms": 45.5823529,
+            "heap_mib": 2.9414886,
+            "total_transfer_kib": 206.3065832,
+            "rebuild_ms": 4107.139111,
+            "peak_rss_mib": 414.2532169
+          },
+          "minimum": 126.26909,
+          "maximum": 135.51154
+        },
+        "fresh": {
+          "version": "2.3.3",
+          "samples": 17,
+          "index": 141.43937,
+          "averageIndex": 141.74136,
+          "metrics": {
+            "first_view_ms": 26.9,
+            "input_ms": 45.65,
+            "heap_mib": 2.2055626,
+            "total_transfer_kib": 55.3134766,
+            "rebuild_ms": 2901.213572,
+            "peak_rss_mib": 550.1757812
+          },
+          "averages": {
+            "first_view_ms": 26.6470588,
+            "input_ms": 45.6235294,
+            "heap_mib": 2.2055646,
+            "total_transfer_kib": 55.3143957,
+            "rebuild_ms": 2899.3019101,
+            "peak_rss_mib": 549.318704
+          },
+          "minimum": 136.41865,
+          "maximum": 145.84087
+        }
+      },
+      "path": "results/comparisons/catalogue.json",
+      "revision": "ecfebfa06985ca09fd199c6abdd65062d5b46b66",
+      "job": 163995574136,
+      "browser": "161.0.8219.4",
+      "hosts": {
+        "krate": "static",
+        "next-js": "static",
+        "astro": "static",
+        "nuxt": "static",
+        "sveltekit": "static",
+        "remix": "static",
+        "react-router": "static",
+        "solidstart": "server",
+        "vite-react": "static",
+        "angular": "static",
+        "qwik-city": "static",
+        "tanstack-start": "server",
+        "gatsby": "static",
+        "fresh": "server",
+        "hugo": "static",
+        "eleventy": "static",
+        "zola": "static"
+      }
+    },
+    {
+      "group": "catalogue",
+      "track": "tooling",
+      "title": "Search a 100-product catalogue",
+      "scope": "One Linux runner and Chromium. Rebuild after editing the page, then load production output in a fresh browser context over loopback. Verify all 100 items, the edit and six searches or clears. View and input include two animation frames. Transfer covers same-origin navigation and resources through the interactions. Heap is retained JavaScript after garbage collection. Build RSS is the OS high-water mark. Static and server deployment choices are documented with the fixtures.",
+      "system": {
+        "os": "Linux",
+        "release": "7.0.0-1018-aws",
+        "arch": "x86_64",
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "threads": 4,
+        "image": "20261129.29.1"
+      },
+      "date": "2026-12-31",
+      "rounds": 17,
+      "weights": {
+        "rebuild_ms": [
+          5000,
+          75
+        ],
+        "peak_rss_mib": [
+          512,
+          25
+        ]
+      },
+      "entries": {
+        "krate": {
+          "version": "0.6.0",
+          "samples": 17,
+          "index": 208.17756,
+          "averageIndex": 208.25199,
+          "metrics": {
+            "rebuild_ms": 174.429554,
+            "peak_rss_mib": 73.765625
+          },
+          "averages": {
+            "rebuild_ms": 174.3738121,
+            "peak_rss_mib": 73.7801011
+          },
+          "minimum": 207.72189,
+          "maximum": 208.99533
+        },
+        "next-js": {
+          "version": "16.5.3",
+          "samples": 17,
+          "index": 159.68989,
+          "averageIndex": 159.70826,
+          "metrics": {
+            "rebuild_ms": 660.188194,
+            "peak_rss_mib": 298.2578125
+          },
+          "averages": {
+            "rebuild_ms": 657.4339489,
+            "peak_rss_mib": 299.8876379
+          },
+          "minimum": 158.54696,
+          "maximum": 160.2728
+        },
+        "astro": {
+          "version": "7.5.5",
+          "samples": 17,
+          "index": 161.12712,
+          "averageIndex": 161.10148,
+          "metrics": {
+            "rebuild_ms": 619.789295,
+            "peak_rss_mib": 305.9804688
+          },
+          "averages": {
+            "rebuild_ms": 620.3752426,
+            "peak_rss_mib": 305.8134191
+          },
+          "minimum": 160.1973,
+          "maximum": 161.72007
+        },
+        "nuxt": {
+          "version": "4.7.1",
+          "samples": 17,
+          "index": 129.09404,
+          "averageIndex": 128.95269,
+          "metrics": {
+            "rebuild_ms": 1800.319543,
+            "peak_rss_mib": 432.3789062
+          },
+          "averages": {
+            "rebuild_ms": 1813.6068282,
+            "peak_rss_mib": 432.7426471
+          },
+          "minimum": 128.23353,
+          "maximum": 129.60298
+        },
+        "sveltekit": {
+          "version": "3.7.0",
+          "samples": 17,
+          "index": 140.03184,
+          "averageIndex": 140.03732,
+          "metrics": {
+            "rebuild_ms": 1214.027126,
+            "peak_rss_mib": 420.890625
+          },
+          "averages": {
+            "rebuild_ms": 1214.8200306,
+            "peak_rss_mib": 421.109375
+          },
+          "minimum": 139.08281,
+          "maximum": 140.61717
+        },
+        "remix": {
+          "version": "3.5.0",
+          "samples": 17,
+          "index": 192.99573,
+          "averageIndex": 193.03941,
+          "metrics": {
+            "rebuild_ms": 245.954924,
+            "peak_rss_mib": 143.3164062
+          },
+          "averages": {
+            "rebuild_ms": 244.760515,
+            "peak_rss_mib": 144.2504596
+          },
+          "minimum": 192.1094,
+          "maximum": 193.97988
+        },
+        "react-router": {
+          "version": "8.5.5",
+          "samples": 17,
+          "index": 163.10847,
+          "averageIndex": 163.0243,
+          "metrics": {
+            "rebuild_ms": 592.594716,
+            "peak_rss_mib": 280.1328125
+          },
+          "averages": {
+            "rebuild_ms": 594.5703476,
+            "peak_rss_mib": 280.7277114
+          },
+          "minimum": 161.99243,
+          "maximum": 164.00164
+        },
+        "solidstart": {
+          "version": "2.2.6",
+          "samples": 17,
+          "index": 124.10711,
+          "averageIndex": 124.09341,
+          "metrics": {
+            "rebuild_ms": 2093.460699,
+            "peak_rss_mib": 476.5390625
+          },
+          "averages": {
+            "rebuild_ms": 2099.8965429,
+            "peak_rss_mib": 478.0356158
+          },
+          "minimum": 122.91459,
+          "maximum": 124.9263
+        },
+        "vite-react": {
+          "version": "8.4.6",
+          "samples": 17,
+          "index": 194.08749,
+          "averageIndex": 194.20929,
+          "metrics": {
+            "rebuild_ms": 218.859207,
+            "peak_rss_mib": 179.0117188
+          },
+          "averages": {
+            "rebuild_ms": 217.9286905,
+            "peak_rss_mib": 179.4324449
+          },
+          "minimum": 193.47851,
+          "maximum": 194.99126
+        },
+        "angular": {
+          "version": "22.3.4",
+          "samples": 17,
+          "index": 129.57361,
+          "averageIndex": 129.44698,
+          "metrics": {
+            "rebuild_ms": 1669.723505,
+            "peak_rss_mib": 519.9023438
+          },
+          "averages": {
+            "rebuild_ms": 1675.1743483,
+            "peak_rss_mib": 520.0117188
+          },
+          "minimum": 127.99789,
+          "maximum": 130.05809
+        },
+        "qwik-city": {
+          "version": "1.20.5",
+          "samples": 17,
+          "index": 133.61395,
+          "averageIndex": 133.64178,
+          "metrics": {
+            "rebuild_ms": 1663.261136,
+            "peak_rss_mib": 332.6835938
+          },
+          "averages": {
+            "rebuild_ms": 1660.5507097,
+            "peak_rss_mib": 335.3292739
+          },
+          "minimum": 132.72193,
+          "maximum": 135.0916
+        },
+        "tanstack-start": {
+          "version": "1.170.3",
+          "samples": 17,
+          "index": 159.45993,
+          "averageIndex": 159.75365,
+          "metrics": {
+            "rebuild_ms": 647.444707,
+            "peak_rss_mib": 320.4726562
+          },
+          "averages": {
+            "rebuild_ms": 641.9770491,
+            "peak_rss_mib": 320.4774816
+          },
+          "minimum": 159.11726,
+          "maximum": 160.57015
+        },
+        "gatsby": {
+          "version": "5.16.3",
+          "samples": 17,
+          "index": 107.2784,
+          "averageIndex": 107.23648,
+          "metrics": {
+            "rebuild_ms": 4113.879755,
+            "peak_rss_mib": 413.640625
+          },
+          "averages": {
+            "rebuild_ms": 4107.139111,
+            "peak_rss_mib": 414.2532169
+          },
+          "minimum": 106.35867,
+          "maximum": 107.78969
+        },
+        "fresh": {
+          "version": "2.3.3",
+          "samples": 17,
+          "index": 114.16652,
+          "averageIndex": 114.12214,
+          "metrics": {
+            "rebuild_ms": 2901.213572,
+            "peak_rss_mib": 550.1757812
+          },
+          "averages": {
+            "rebuild_ms": 2899.3019101,
+            "peak_rss_mib": 549.318704
+          },
+          "minimum": 111.79987,
+          "maximum": 115.64406
+        },
+        "hugo": {
+          "version": "0.173.2",
+          "samples": 17,
+          "index": 263.06928,
+          "averageIndex": 263.0378,
+          "metrics": {
+            "rebuild_ms": 26.763631,
+            "peak_rss_mib": 46.8242188
+          },
+          "averages": {
+            "rebuild_ms": 26.7697482,
+            "peak_rss_mib": 46.8697151
+          },
+          "minimum": 261.48745,
+          "maximum": 263.84929
+        },
+        "eleventy": {
+          "version": "3.2.0",
+          "samples": 17,
+          "index": 205.61496,
+          "averageIndex": 205.65121,
+          "metrics": {
+            "rebuild_ms": 182.863204,
+            "peak_rss_mib": 85.3867188
+          },
+          "averages": {
+            "rebuild_ms": 182.6414662,
+            "peak_rss_mib": 85.6918658
+          },
+          "minimum": 204.95336,
+          "maximum": 206.92366
+        },
+        "zola": {
+          "version": "0.23.6",
+          "samples": 17,
+          "index": 283.83618,
+          "averageIndex": 283.67313,
+          "metrics": {
+            "rebuild_ms": 15.057858,
+            "peak_rss_mib": 26.2148438
+          },
+          "averages": {
+            "rebuild_ms": 15.1469211,
+            "peak_rss_mib": 26.2357537
+          },
+          "minimum": 282.66139,
+          "maximum": 284.33251
+        }
+      },
+      "path": "results/comparisons/catalogue.json",
+      "revision": "ecfebfa06985ca09fd199c6abdd65062d5b46b66",
+      "job": 163995574136,
+      "browser": "161.0.8219.4",
+      "hosts": {
+        "krate": "static",
+        "next-js": "static",
+        "astro": "static",
+        "nuxt": "static",
+        "sveltekit": "static",
+        "remix": "static",
+        "react-router": "static",
+        "solidstart": "server",
+        "vite-react": "static",
+        "angular": "static",
+        "qwik-city": "static",
+        "tanstack-start": "server",
+        "gatsby": "static",
+        "fresh": "server",
+        "hugo": "static",
+        "eleventy": "static",
+        "zola": "static"
+      }
     },
     {
       "group": "engine",

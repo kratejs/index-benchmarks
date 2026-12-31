@@ -1,11 +1,11 @@
 {
   "protocol": "feature-check-1",
   "suite": "tauri-network",
-  "revision": "ecfebfa06985ca09fd199c6abdd65062d5b46b66",
-  "run": "52967607608",
+  "revision": "6bcd1e57d2c76be8266222514ef5d3679b5b7726",
+  "run": "52968499968",
   "attempt": "1",
   "platform": "Linux x86_64",
-  "time": "2026-12-31T12:52:33.075261+00:00",
+  "time": "2026-12-31T12:58:54.262092+00:00",
   "rows": [
     {
       "id": "tauri",
@@ -103,13 +103,13 @@
       "track": "native",
       "name": "Downloads",
       "version": "2.13.1",
-      "scenario": "Tauri WebKitGTK on Xvfb. Request a loopback attachment, choose a temporary destination in on_download, wait for completion and compare the saved bytes.",
-      "expected": "true",
+      "scenario": "Tauri WebKitGTK on Xvfb. Give the child view a separate WebKit context. Request a loopback attachment, choose a destination in on_download and compare the saved bytes. The original shared-context run reported completion without passing the destination check.",
+      "expected": "requested=true, completed=true, bytes=true",
       "actual": [
-        "false",
-        "false"
+        "requested=true, completed=true, bytes=true",
+        "requested=true, completed=true, bytes=true"
       ],
-      "passed": false
+      "passed": true
     },
     {
       "id": "tauri",
@@ -126,10 +126,10 @@
     }
   ],
   "github": {
-    "artifact": 18330448180,
-    "artifact_digest": "sha256:574d1893737105ad0946751ceb23566b2955f5e70387aaee53351155c5e00c3c",
-    "revision": "ecfebfa06985ca09fd199c6abdd65062d5b46b66",
-    "run": 52967607608,
-    "job": 163995473616
+    "artifact": 18331516203,
+    "artifact_digest": "sha256:c914a9330c7ae7b8ce5ad97ff94e6132587498383b22ed39d11e30a1b88e0686",
+    "revision": "6bcd1e57d2c76be8266222514ef5d3679b5b7726",
+    "run": 52968499968,
+    "job": 163998420285
   }
 }

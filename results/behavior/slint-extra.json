@@ -1,0 +1,96 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "slint-extra",
+  "revision": "791a85ce89e44c12f99367fea865ae6a48ccb711",
+  "run": "52968483303",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:57:46.858119+00:00",
+  "rows": [
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "Accessible roles",
+      "scenario": "Slint with the internal Rust test backend. Query a button by accessible name and check its role. No screen reader launched.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "Clipboard access",
+      "scenario": "Slint with the internal Rust test backend. Copy selected Unicode text between two LineEdit controls using the in-memory test clipboard.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "Drag and drop",
+      "scenario": "Slint with the internal Rust test backend. Move synthetic pointer input from DragArea to DropArea. Check the copied text and the completion action within this application.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "Internationalization",
+      "scenario": "Slint with the internal Rust test backend. Compile a German PO file and switch a translated property from English to German at runtime.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "Reduced motion",
+      "scenario": "Slint with the internal Rust test backend. Compare a half-complete animation with the immediate transition under a simulated reduced-motion preference.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "UI testing",
+      "scenario": "Slint with the internal Rust test backend. Use the preliminary ElementHandle API to find a button, invoke its accessible action and verify the callback. No Python add-on tested.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18331286782,
+    "artifact_digest": "sha256:052bd8f7563cc6d6b6abbd240abae329af704a9cebbf04d6db51dd15a986214d",
+    "revision": "791a85ce89e44c12f99367fea865ae6a48ccb711",
+    "run": 52968483303,
+    "job": 163998363581
+  }
+}
