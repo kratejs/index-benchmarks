@@ -20,7 +20,7 @@ HOSTS = {
 TOOLS = ("node","opon","deno","bun")
 FIXTURES = {
     "launch": ("console.log(42);",42),
-    "json": (Path("automation/engine.js").read_text(),sum(i*13 % 997 for i in range(0,25000,7))),
+    "json": (Path(__file__).with_name("engine.js").read_text(),sum(i*13 % 997 for i in range(0,25000,7))),
     "search": ("""let hits = 0;
 for (let i=0; i<15000; i++) {
   const text = "section/" + (i%127) + "/guide/" + i;
