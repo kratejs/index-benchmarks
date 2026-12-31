@@ -49,6 +49,10 @@ case "$SUITE" in
   pages-apps)
     python3 -B "$here/cloudflare/apps.py"
     ;;
+  web-extras)
+    npx --yes playwright@1.66.1 install --with-deps chromium --only-shell
+    python3 -B "$here/web/extras.py"
+    ;;
   web-routing|web-rendering|web-modules)
     npx --yes playwright@1.66.1 install --with-deps chromium --only-shell
     python3 -B "$here/web/depth.py" "$SUITE"
@@ -101,6 +105,7 @@ case "$SUITE" in
     python3 -B "$here/desktop/wails-build.py"
     ;;
   tauri) bash "$here/desktop/tauri.sh" ;;
+  engines-emhermes) bash "$here/engine-extra/emhermes/run.sh" ;;
   engines-wasi) bash "$here/engine-extra/wasi/run.sh" ;;
   engines-portable) bash "$here/engine-extra/webassembly/run.sh" ;;
   engines-cancel) bash "$here/engine-extra/cancellation/run.sh" ;;

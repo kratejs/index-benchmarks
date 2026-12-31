@@ -28,3 +28,7 @@ The extra desktop exercises cover Wails package manifests, local Krate services,
 ## Cloudflare previews
 
 The `pages-static` job builds two Markdown sites per generator with different markers. It serves the default output directories locally with Wrangler, then compares the HTML and text asset to the generated files. The `pages-apps` job exercises production adapter builds. Each trial checks two request-dependent endpoint responses, the availability of the Workers WebSocketPair constructor and the bytes of a new asset. The adapters use Wrangler or their own Cloudflare Vite previews. These checks use loopback with no Cloudflare account, DNS change or remote deployment. They do not establish the behavior of dashboard imports, production bindings or a live zone.
+
+The `web-extras` job checks framework-specific features in two independently built applications per tool, including localized docs, responsive images and request handling. The Next.js static export checks use a working dynamic control and a working static page before checking the limitations of a plain static host.
+
+The `engines-emhermes` job compiles a Hermes shell to WebAssembly and runs it in Node with Emscripten pthreads enabled. [Build details and limits](engine-extra/emhermes/NOTES.md) include the outcome of a single-threaded build.

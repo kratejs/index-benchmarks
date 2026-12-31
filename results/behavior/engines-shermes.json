@@ -1,0 +1,44 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "engines-shermes",
+  "revision": "575749513ce6fceead893341eabecbe24a3ff6de",
+  "run": "52973189869",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T13:35:22.488033+00:00",
+  "rows": [
+    {
+      "id": "hermes",
+      "version": "0eb9b94e72438fa29e298f1756b96e38cfa3e033 with HERMESVM_ALLOW_JIT=1",
+      "track": "engine",
+      "name": "Standalone binary",
+      "scenario": "Compile a local JavaScript file with shermes, remove its source and run the resulting native executable using the same build’s runtime libraries.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hermes",
+      "version": "0eb9b94e72438fa29e298f1756b96e38cfa3e033 with HERMESVM_ALLOW_JIT=1",
+      "track": "engine",
+      "name": "JIT compilation",
+      "scenario": "Enable the optional JIT on this pinned source revision, use a threshold of two calls and verify the compiler reports the tripling function and the script prints 42.",
+      "expected": "yes:yes",
+      "actual": [
+        "yes:yes",
+        "yes:yes"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18332683167,
+    "artifact_digest": "sha256:53217ccf7aa03cb4f888ca7b4d0bedfbebf5c9aeb51823085cf8f06d7bd4dd1c",
+    "revision": "575749513ce6fceead893341eabecbe24a3ff6de",
+    "run": 52973189869,
+    "job": 164013951625
+  }
+}

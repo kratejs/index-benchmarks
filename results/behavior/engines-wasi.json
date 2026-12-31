@@ -1,0 +1,31 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "engines-wasi",
+  "revision": "5a16636c99cc920837c49b3e3e11576a016d4af0",
+  "run": "52973824103",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T13:33:29.444283+00:00",
+  "rows": [
+    {
+      "id": "spidermonkey",
+      "version": "mozilla-release 6adea71a4273defa0fa5ffd899e91a01f730df13, build 20261211005322",
+      "track": "engine",
+      "name": "WASI target",
+      "scenario": "Instantiate Mozilla’s published js.wasm shell with the Node WASI preview1 host and no preopened directories. Read the result of a JavaScript expression.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18332728583,
+    "artifact_digest": "sha256:f1f4ef5b9e3c64334d8f0dd961cec85d5b539bf1b30bb752fc0e5c56e6b0e5ef",
+    "revision": "5a16636c99cc920837c49b3e3e11576a016d4af0",
+    "run": 52973824103,
+    "job": 164016038202
+  }
+}

@@ -1,0 +1,5 @@
+## Build scope
+
+The application is a single line of JavaScript, `print(6*7)`. The fixture uses [Hermes’s two-stage Emscripten build](https://github.com/meta/hermes/blob/0eb9b94e72438fa29e298f1756b96e38cfa3e033/doc/Emscripten.md) with the compiler and linker settings for [Emscripten pthreads](https://emscripten.org/docs/porting/pthreads.html). The host is Node on a local CPU. A browser would also require suitable thread support and isolation settings.
+
+The initial single-threaded build on macOS printed 42 and exited with status 1 on both runs. A diagnostic link of the companion application reported a thread creation failure during native function cleanup. This revision’s [host function finalizer](https://github.com/meta/hermes/blob/0eb9b94e72438fa29e298f1756b96e38cfa3e033/API/hermes/hermes.cpp#L1171) uses a worker through [SerialExecutor](https://github.com/meta/hermes/blob/0eb9b94e72438fa29e298f1756b96e38cfa3e033/lib/Support/SerialExecutor.cpp#L80). Only runs that print 42 **and exit successfully** match the expected outcome.

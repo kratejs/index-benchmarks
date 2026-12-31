@@ -1,0 +1,1162 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "web-modules",
+  "revision": "5a16636c99cc920837c49b3e3e11576a016d4af0",
+  "run": "52973824103",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T13:36:27.474472+00:00",
+  "rows": [
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "web",
+      "name": "Typed links",
+      "scenario": "Compile href with the route parameter, then substitute an incorrect key and expect a diagnostic.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "web",
+      "name": "Streaming HTML",
+      "scenario": "Receive the Frame fallback and its delayed product markup in separate response chunks.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Streaming HTML",
+      "scenario": "Receive the Frame fallback and its delayed product markup in separate response chunks.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "web",
+      "name": "Content Security Policy",
+      "scenario": "Compare per-request middleware nonces and match a script nonce to its policy.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Content Security Policy",
+      "scenario": "Compare per-request middleware nonces and match a script nonce to its policy.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Node request adapter",
+      "scenario": "Request a product over the Node Fetch server listener.",
+      "expected": "<p>Ripe pear</p>",
+      "actual": [
+        "<p>Ripe pear</p>",
+        "<p>Ripe pear</p>"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Static file serving",
+      "scenario": "Read a text file through the staticFiles middleware.",
+      "expected": "Keep pears cool.",
+      "actual": [
+        "Keep pears cool.",
+        "Keep pears cool."
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Content negotiation",
+      "scenario": "Use Accept.getPreferred to choose text or JSON in the same endpoint.",
+      "expected": "pear/pear",
+      "actual": [
+        "pear/pear",
+        "pear/pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "web",
+      "name": "Custom error pages",
+      "scenario": "Render the router defaultHandler for an unknown path.",
+      "expected": "404:<h1>Missing product</h1>",
+      "actual": [
+        "404:<h1>Missing product</h1>",
+        "404:<h1>Missing product</h1>"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "web",
+      "name": "Link prefetch",
+      "scenario": "Hover a link with intent prefetch and observe its product request before navigation.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "web",
+      "name": "Route parameters",
+      "scenario": "Load the plum product through a named route parameter.",
+      "expected": "Ripe plum",
+      "actual": [
+        "Ripe plum",
+        "Ripe plum"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "web",
+      "name": "Client routing",
+      "scenario": "Update the product frame and history while keeping the current document.",
+      "expected": "51:/fruit/plum",
+      "actual": [
+        "51:/fruit/plum",
+        "51:/fruit/plum"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Typed links",
+      "scenario": "Compare href with the expected SKU parameter and an incorrect parameter after route type generation.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "tooling",
+      "name": "Source maps",
+      "scenario": "Generate both client and server maps and match the product route source.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "server",
+      "name": "Request middleware",
+      "scenario": "Add a shelf header after route processing in server middleware.",
+      "expected": "orchard",
+      "actual": [
+        "orchard",
+        "orchard"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "server",
+      "name": "Response headers",
+      "scenario": "Read Cache-Control from the product route headers export.",
+      "expected": "private, max-age=10",
+      "actual": [
+        "private, max-age=10",
+        "private, max-age=10"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Streaming HTML",
+      "scenario": "Observe the pending state in the first response fragment and the resolved loader value later.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "server",
+      "name": "Streaming HTML",
+      "scenario": "Observe the pending state in the first response fragment and the resolved loader value later.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "tooling",
+      "name": "Server-side build",
+      "scenario": "Dispatch a product route and an order route from separate serverBundles outputs.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "File uploads",
+      "scenario": "Pass file content through a route action using @remix-run/form-data-parser.",
+      "expected": "note:ripe pears",
+      "actual": [
+        "note:ripe pears",
+        "note:ripe pears"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "server",
+      "name": "Multipart form parsing",
+      "scenario": "Parse a text field alongside the uploaded order file with @remix-run/form-data-parser.",
+      "expected": "pear/note:ripe pears",
+      "actual": [
+        "pear/note:ripe pears",
+        "pear/note:ripe pears"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Static hosting",
+      "scenario": "Open a direct product URL on a file-only server with an index fallback.",
+      "expected": "plum",
+      "actual": [
+        "plum",
+        "plum"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "tooling",
+      "name": "Static hosting",
+      "scenario": "Open a direct product URL on a file-only server with an index fallback.",
+      "expected": "plum",
+      "actual": [
+        "plum",
+        "plum"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Single-page app mode",
+      "scenario": "Build with ssr disabled and load a product route from its browser shell.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "tooling",
+      "name": "Single-page app mode",
+      "scenario": "Build with ssr disabled and load a product route from its browser shell.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Client routing",
+      "scenario": "Activate a product link and preserve the same JavaScript document.",
+      "expected": "77:/fruit/pear",
+      "actual": [
+        "77:/fruit/pear",
+        "77:/fruit/pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Scroll restoration",
+      "scenario": "Navigate from the bottom of a long page and restore the previous position on back.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "Response headers",
+      "scenario": "Read a custom header set by the server HTTP helper.",
+      "expected": "west",
+      "actual": [
+        "west",
+        "west"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Session management",
+      "scenario": "Update a cart with useSession, continue the cart and compare a new visitor.",
+      "expected": "1/2/1",
+      "actual": [
+        "1/2/1",
+        "1/2/1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "Session management",
+      "scenario": "Update a cart with useSession, continue the cart and compare a new visitor.",
+      "expected": "1/2/1",
+      "actual": [
+        "1/2/1",
+        "1/2/1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "Cookie sessions",
+      "scenario": "Restore a cart from its response cookie and compare with a request without it.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Server-side redirects",
+      "scenario": "Return an HTTP redirect from a guarded query before the page starts streaming.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "Server-side redirects",
+      "scenario": "Return an HTTP redirect from a guarded query before the page starts streaming.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Route guards",
+      "scenario": "Compare a redirected request with an allowed request on a members page.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "tooling",
+      "name": "Asset pipeline",
+      "scenario": "Read an unmodified public asset from the Vite browser output.",
+      "expected": "Keep pears cool.",
+      "actual": [
+        "Keep pears cool.",
+        "Keep pears cool."
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Streaming HTML",
+      "scenario": "Observe a Suspense fallback before the delayed query result in the HTML stream.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "Streaming HTML",
+      "scenario": "Observe a Suspense fallback before the delayed query result in the HTML stream.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "tooling",
+      "name": "Asset fingerprints",
+      "scenario": "Match an imported image to a hashed file fetched by the browser.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Link prefetch",
+      "scenario": "Observe the lazy product module requested when hovering its link before a click.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Route preloading",
+      "scenario": "Observe the stock preload callback before opening the product route.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Nested routes",
+      "scenario": "Render a product inside its parent shelf route.",
+      "expected": "Fruit shelf/Ripe pear",
+      "actual": [
+        "Fruit shelf/Ripe pear",
+        "Fruit shelf/Ripe pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Metadata generation",
+      "scenario": "Read the page title set by @solidjs/meta.",
+      "expected": "Pear price",
+      "actual": [
+        "Pear price",
+        "Pear price"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Error boundaries",
+      "scenario": "Keep the product heading visible when a failed details component invokes ErrorBoundary.",
+      "expected": "Ripe pear/Try again later",
+      "actual": [
+        "Ripe pear/Try again later",
+        "Ripe pear/Try again later"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "tooling",
+      "name": "Build CLI",
+      "scenario": "Run the configured Vite build and locate the generated Start server.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Typed links",
+      "scenario": "Use generated route types to accept a product link and reject the wrong parameter name.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Server-side redirects",
+      "scenario": "Render a route that calls a redirecting server function and inspect the HTTP redirect.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "server",
+      "name": "Server-side redirects",
+      "scenario": "Render a route that calls a redirecting server function and inspect the HTTP redirect.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Streaming HTML",
+      "scenario": "Enable render streaming and read a product heading before its deferred price arrives.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "server",
+      "name": "Streaming HTML",
+      "scenario": "Enable render streaming and read a product heading before its deferred price arrives.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Selective rendering",
+      "scenario": "Compare a product rendered in HTML with a browser-only route from the same build.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "server",
+      "name": "Selective rendering",
+      "scenario": "Compare a product rendered in HTML with a browser-only route from the same build.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Loading states",
+      "scenario": "Observe the product pending component before the loader returns.",
+      "expected": "Market price pear",
+      "actual": [
+        "Market price pear",
+        "Market price pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "tooling",
+      "name": "Path aliases",
+      "scenario": "Read a product label imported through Vite resolve.tsconfigPaths.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Route stylesheets",
+      "scenario": "Check a product stylesheet in server HTML and its computed browser color.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "tooling",
+      "name": "Route stylesheets",
+      "scenario": "Check a product stylesheet in server HTML and its computed browser color.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "tooling",
+      "name": "Production bundling",
+      "scenario": "Load a split production page bundle from the Start client build.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Scroll restoration",
+      "scenario": "Restore the home page scroll position after visiting a product.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Error boundaries",
+      "scenario": "Activate a route whose loader fails and render its route-specific error component.",
+      "expected": "Product unavailable",
+      "actual": [
+        "Product unavailable",
+        "Product unavailable"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Static HTML export",
+      "scenario": "Prerender the home page and linked product into HTML files.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "tooling",
+      "name": "Static HTML export",
+      "scenario": "Prerender the home page and linked product into HTML files.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Sitemap generation",
+      "scenario": "Find the linked product path in the generated sitemap XML.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "tooling",
+      "name": "Sitemap generation",
+      "scenario": "Find the linked product path in the generated sitemap XML.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "File-based pages",
+      "scenario": "Resolve the generated page path from src/pages/guide.mdx.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "MDX pages",
+      "scenario": "Render Markdown and JSX from a page built by gatsby-plugin-mdx.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "MDX pages",
+      "scenario": "Render Markdown and JSX from a page built by gatsby-plugin-mdx.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Programmatic pages",
+      "scenario": "Use createPage and two page contexts to generate product HTML.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "GraphQL schema customization",
+      "scenario": "Define and resolve a custom Query field in the rendered home page.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Webpack integration",
+      "scenario": "Read the value injected by onCreateWebpackConfig into the page component.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "GraphQL type generation",
+      "scenario": "Enable generateOnBuild and find the custom field in generated query declarations.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "RSS feeds",
+      "scenario": "Check the article URL and publication title in plugin-generated XML.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Web app manifest",
+      "scenario": "Generate a linked web manifest using gatsby-plugin-manifest.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Script loading",
+      "scenario": "Run the local Script component using the post-hydrate strategy.",
+      "expected": "7",
+      "actual": [
+        "7",
+        "7"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Sass compilation",
+      "scenario": "Inspect a Sass variable compiled with gatsby-plugin-sass.",
+      "expected": "19px",
+      "actual": [
+        "19px",
+        "19px"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Route parameters",
+      "scenario": "Read a path parameter from a client-only bracket route.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Client-only routes",
+      "scenario": "Use a shared client route fallback without a generated file for that product.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Service workers",
+      "scenario": "Precache the home page with gatsby-plugin-offline, visit it under worker control and reload offline.",
+      "expected": "Fruit shelf",
+      "actual": [
+        "Fruit shelf",
+        "Fruit shelf"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Service workers",
+      "scenario": "Precache the home page with gatsby-plugin-offline, visit it under worker control and reload offline.",
+      "expected": "Fruit shelf",
+      "actual": [
+        "Fruit shelf",
+        "Fruit shelf"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Legacy browser builds",
+      "scenario": "Inspect the legacy script fallback from @vitejs/plugin-legacy.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Service worker builds",
+      "scenario": "Inspect the vite-plugin-pwa precache manifest for the generated entry.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Minification",
+      "scenario": "Compare an emitted style rule and worker code with their spaced input.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "SVG components",
+      "scenario": "Render an imported SVG as a React component with an id prop via vite-plugin-svgr.",
+      "expected": "4",
+      "actual": [
+        "4",
+        "4"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Sass compilation",
+      "scenario": "Measure the computed padding supplied by an SCSS variable.",
+      "expected": "13px",
+      "actual": [
+        "13px",
+        "13px"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Web Workers",
+      "scenario": "Send a quantity and a price to a bundled worker and read its reply.",
+      "expected": "21",
+      "actual": [
+        "21",
+        "21"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "WebAssembly imports",
+      "scenario": "Instantiate a bundled WebAssembly addition function and add delivery to the subtotal.",
+      "expected": "23",
+      "actual": [
+        "23",
+        "23"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Type checking",
+      "scenario": "Reject a mistyped price through vite-plugin-checker after a successful typed build.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Development proxy",
+      "scenario": "Forward an API path through the Vite development server to another local listener.",
+      "expected": "/api/pear",
+      "actual": [
+        "/api/pear",
+        "/api/pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Dependency prebundling",
+      "scenario": "Serve a prebundled React module to the browser in development.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Watch mode",
+      "scenario": "Edit the product price while build.watch runs and compare two emitted bundles.",
+      "expected": "7/13",
+      "actual": [
+        "7/13",
+        "7/13"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18333791101,
+    "artifact_digest": "sha256:fdb04f523b91453b731eed1677feb4d19214446fcc6798b3093b58686262c668",
+    "revision": "5a16636c99cc920837c49b3e3e11576a016d4af0",
+    "run": 52973824103,
+    "job": 164016037730
+  }
+}
