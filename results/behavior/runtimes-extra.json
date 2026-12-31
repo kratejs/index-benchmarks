@@ -1,0 +1,733 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "runtimes-extra",
+  "revision": "2bbf10404d38b04498b24abc3aff521704da5029",
+  "run": "52971926725",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T13:24:29.293767+00:00",
+  "rows": [
+    {
+      "id": "node-js",
+      "version": "v24.24.0",
+      "track": "runtime",
+      "name": "REPL",
+      "scenario": "Send 6 × 7 to the interactive prompt and read the computed value.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "version": "v24.24.0",
+      "track": "runtime",
+      "name": "File watching",
+      "scenario": "Observe a change to one private text file and read its updated contents in the file event handler.",
+      "expected": "two",
+      "actual": [
+        "two",
+        "two"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "version": "v24.24.0",
+      "track": "runtime",
+      "name": "Watch mode",
+      "scenario": "Start a local app under --watch, edit its source once and observe both generations print their distinct markers.",
+      "expected": "first:second",
+      "actual": [
+        "first:second",
+        "first:second"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "version": "v24.24.0",
+      "track": "runtime",
+      "name": "Debugger interface",
+      "scenario": "Open the inspector on an ephemeral loopback port. Connect locally over WebSocket and use Runtime.evaluate to compute 6 × 7.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "version": "v24.24.0",
+      "track": "runtime",
+      "name": "Native extensions",
+      "scenario": "Load a tiny C addon from the local node_modules using Node-API and read a numeric export.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "version": "v24.24.0 with npm 11.21.3",
+      "track": "runtime",
+      "name": "Package installation",
+      "scenario": "Install a local file dependency into an empty project with lifecycle scripts disabled. Confirm the directory exists and import its exported value.",
+      "expected": "yes:6",
+      "actual": [
+        "yes:6",
+        "yes:6"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "version": "v24.24.0 with npm 11.21.3",
+      "track": "runtime",
+      "name": "Package workspaces",
+      "scenario": "Install a package.json workspace and verify the linked package resolves to its source folder and exports the expected number.",
+      "expected": "yes:7",
+      "actual": [
+        "yes:7",
+        "yes:7"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "version": "v26.15.1",
+      "track": "runtime",
+      "name": "Standalone binary",
+      "scenario": "Build a local application with node --build-sea, delete its script and run the executable on the build host.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "version": "v24.24.0",
+      "track": "runtime",
+      "name": "CPU profiler",
+      "scenario": "Run a tiny program with --cpu-prof and verify the generated profile contains call nodes and ordered timestamps.",
+      "expected": "yes",
+      "actual": [
+        "yes",
+        "yes"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "version": "v24.24.0",
+      "track": "runtime",
+      "name": "Diagnostic reports",
+      "scenario": "Write a diagnostic report from an isolated process and check the runtime version and both stack sections. Discard the file.",
+      "expected": "yes",
+      "actual": [
+        "yes",
+        "yes"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "version": "v24.24.0",
+      "track": "runtime",
+      "name": "Heap snapshots",
+      "scenario": "Have the example process request a heap snapshot from itself with the configured signal. Check for graph nodes and edges, then discard the snapshot.",
+      "expected": "yes",
+      "actual": [
+        "yes",
+        "yes"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "version": "v24.24.0",
+      "track": "runtime",
+      "name": "Source maps",
+      "scenario": "Supply an inline source map, construct an Error without throwing it and look for the original TypeScript location in its stack.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "version": "v24.24.0",
+      "track": "runtime",
+      "name": "DNS resolution",
+      "scenario": "Use dns.lookup for the local host entry and confirm it resolves to an IPv4 or IPv6 loopback address.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "version": "1.5.0",
+      "track": "runtime",
+      "name": "REPL",
+      "scenario": "Send 6 × 7 to the interactive prompt and read the computed value.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "version": "1.5.0",
+      "track": "runtime",
+      "name": "File watching",
+      "scenario": "Observe a change to one private text file and read its updated contents in the file event handler.",
+      "expected": "two",
+      "actual": [
+        "two",
+        "two"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "version": "1.5.0",
+      "track": "runtime",
+      "name": "Watch mode",
+      "scenario": "Start a local app under --watch, edit its source once and observe both generations print their distinct markers.",
+      "expected": "first:second",
+      "actual": [
+        "first:second",
+        "first:second"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "version": "1.5.0",
+      "track": "runtime",
+      "name": "Debugger interface",
+      "scenario": "Open the inspector on an ephemeral loopback port. Connect locally over WebSocket and use Runtime.evaluate to compute 6 × 7.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "version": "1.5.0",
+      "track": "runtime",
+      "name": "Native extensions",
+      "scenario": "Load a tiny C addon from the local node_modules using Node-API and read a numeric export.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "version": "1.5.0",
+      "track": "runtime",
+      "name": "Package installation",
+      "scenario": "Install a local file dependency into an empty project with lifecycle scripts disabled. Confirm the directory exists and import its exported value.",
+      "expected": "yes:6",
+      "actual": [
+        "yes:6",
+        "yes:6"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "version": "1.5.0",
+      "track": "runtime",
+      "name": "Package workspaces",
+      "scenario": "Install a package.json workspace and verify the linked package resolves to its source folder and exports the expected number.",
+      "expected": "yes:7",
+      "actual": [
+        "yes:7",
+        "yes:7"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "version": "1.5.0",
+      "track": "runtime",
+      "name": "Standalone binary",
+      "scenario": "Build a local application with bun build --compile, delete its script and run the executable on the build host.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "version": "1.5.0",
+      "track": "runtime",
+      "name": "Foreign function interface",
+      "scenario": "Load a local C library, call its signed integer addition function and close the library.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "version": "1.5.0",
+      "track": "runtime",
+      "name": "Object storage",
+      "scenario": "Use Bun.S3Client to write and read a local text object through a loopback S3-compatible PUT/GET fixture with disposable example credentials.",
+      "expected": "yes:hello",
+      "actual": [
+        "yes:hello",
+        "yes:hello"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "version": "1.5.0",
+      "track": "runtime",
+      "name": "Redis client",
+      "scenario": "Send SET and GET through Bun.RedisClient to a minimal loopback Redis protocol fixture. Confirm the stored bytes and returned text.",
+      "expected": "yes:answer",
+      "actual": [
+        "yes:answer",
+        "yes:answer"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "version": "1.5.0",
+      "track": "runtime",
+      "name": "Ahead-of-time compilation",
+      "scenario": "Compile a local script with bun compile, remove its source and run the experimental AOT executable on the same host.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "version": "1.5.0",
+      "track": "runtime",
+      "name": "Scheduled tasks",
+      "scenario": "Parse a daily UTC schedule after a fixed timestamp. Register a callback and stop the job before its first tick.",
+      "expected": "2024-01-02T00:00:00.000Z",
+      "actual": [
+        "2024-01-02T00:00:00.000Z",
+        "2024-01-02T00:00:00.000Z"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "version": "1.5.0",
+      "track": "runtime",
+      "name": "DNS resolution",
+      "scenario": "Resolve localhost through Bun.dns.lookup and check the returned list for a loopback address.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "version": "2.9.10",
+      "track": "runtime",
+      "name": "REPL",
+      "scenario": "Send 6 × 7 to the interactive prompt and read the computed value.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "version": "2.9.10",
+      "track": "runtime",
+      "name": "File watching",
+      "scenario": "Observe a change to one private text file and read its updated contents in the file event handler.",
+      "expected": "two",
+      "actual": [
+        "two",
+        "two"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "version": "2.9.10",
+      "track": "runtime",
+      "name": "Watch mode",
+      "scenario": "Start a local app under --watch, edit its source once and observe both generations print their distinct markers.",
+      "expected": "first:second",
+      "actual": [
+        "first:second",
+        "first:second"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "version": "2.9.10",
+      "track": "runtime",
+      "name": "Debugger interface",
+      "scenario": "Open the inspector on an ephemeral loopback port. Connect locally over WebSocket and use Runtime.evaluate to compute 6 × 7.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "version": "2.9.10",
+      "track": "runtime",
+      "name": "Native extensions",
+      "scenario": "Load a tiny C addon from the local node_modules using Node-API and read a numeric export.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "version": "2.9.10",
+      "track": "runtime",
+      "name": "Package installation",
+      "scenario": "Install a local file dependency into an empty project with lifecycle scripts disabled. Confirm the directory exists and import its exported value.",
+      "expected": "yes:6",
+      "actual": [
+        "yes:6",
+        "yes:6"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "version": "2.9.10",
+      "track": "runtime",
+      "name": "Package workspaces",
+      "scenario": "Install a package.json workspace and verify the linked package resolves to its source folder and exports the expected number.",
+      "expected": "yes:7",
+      "actual": [
+        "yes:7",
+        "yes:7"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "version": "2.9.10",
+      "track": "runtime",
+      "name": "Standalone binary",
+      "scenario": "Build a local application with deno compile with a matching local denort, delete its script and run the executable on the build host.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "version": "2.9.10",
+      "track": "runtime",
+      "name": "Foreign function interface",
+      "scenario": "Load a local C library, call its signed integer addition function and close the library.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "version": "2.9.10",
+      "track": "runtime",
+      "name": "Language server",
+      "scenario": "Initialize a local deno lsp subprocess over stdio and check that it advertises hover, completion and definition providers.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "version": "2.9.10",
+      "track": "runtime",
+      "name": "DNS resolution",
+      "scenario": "Resolve an A record using a temporary UDP nameserver on loopback. Verify both the address and receipt of the local question.",
+      "expected": "192.0.2.42:yes",
+      "actual": [
+        "192.0.2.42:yes",
+        "192.0.2.42:yes"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "version": "2.9.10",
+      "track": "runtime",
+      "name": "Dependency auditing",
+      "scenario": "Install a fixture from a loopback registry. Verify deno audit sends the package name and version and parses a local empty advisory response. No live feeds are used.",
+      "expected": "yes:yes",
+      "actual": [
+        "yes:yes",
+        "yes:yes"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "version": "2.9.10 with JSR CLI 0.16.1",
+      "track": "runtime",
+      "name": "Package archives",
+      "scenario": "Use deno pack with the pinned JSR CLI and inspect the local tarball for an npm manifest, JavaScript and declarations.",
+      "expected": "yes",
+      "actual": [
+        "yes",
+        "yes"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "version": "2.9.10 with JSR CLI 0.16.1",
+      "track": "runtime",
+      "name": "Package publishing",
+      "scenario": "Run deno publish --dry-run on a local package. Confirm the simulated name, version and file list without uploading anything.",
+      "expected": "yes",
+      "actual": [
+        "yes",
+        "yes"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "version": "2.9.10",
+      "track": "runtime",
+      "name": "Scheduled tasks",
+      "scenario": "Register an annual callback with --unstable-cron and abort via its signal. Confirm the schedule promise settles before any tick.",
+      "expected": "closed",
+      "actual": [
+        "closed",
+        "closed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "version": "2.9.10",
+      "track": "runtime",
+      "name": "Benchmark runner",
+      "scenario": "Register a single arithmetic example with Deno.bench and verify the JSON runner result by name and completion status. No timing is retained.",
+      "expected": "yes",
+      "actual": [
+        "yes",
+        "yes"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "track": "engine",
+      "name": "Embedding API",
+      "scenario": "Use a C++ addon to allocate a separate V8 isolate on the Node platform and evaluate 6 × 7 in a fresh context.",
+      "expected": "1:42",
+      "actual": [
+        "1:42",
+        "1:42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "track": "engine",
+      "name": "Host object bridge",
+      "scenario": "Bind a C++ tripling function through ObjectTemplate and FunctionTemplate and call it on a JavaScript object.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "track": "engine",
+      "name": "Memory limits",
+      "scenario": "Configure 8 MiB initial and 128 MiB maximum heap targets before isolate initialization. Check the reported heap limit is in the 64–160 MiB range.",
+      "expected": "1",
+      "actual": [
+        "1",
+        "1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "track": "engine",
+      "name": "Stack limit",
+      "scenario": "Set a 512 KiB native stack boundary below the host call frame. Run a six-step recursive sum in that separate isolate.",
+      "expected": "21",
+      "actual": [
+        "21",
+        "21"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "track": "engine",
+      "name": "CPU profiler",
+      "scenario": "Start a CpuProfiler session, call a native function and stop profiling. Verify a profile root exists and the function computed 42.",
+      "expected": "1:42",
+      "actual": [
+        "1:42",
+        "1:42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "track": "engine",
+      "name": "Heap profiling",
+      "scenario": "Get the newly initialized isolate’s heap profiler from C++ and verify the interface is available.",
+      "expected": "1",
+      "actual": [
+        "1",
+        "1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "track": "engine",
+      "name": "Heap snapshots",
+      "scenario": "Call TakeHeapSnapshot on the small isolate. Confirm a root and graph nodes exist, then delete the snapshot in memory.",
+      "expected": "1:1",
+      "actual": [
+        "1:1",
+        "1:1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "track": "engine",
+      "name": "GC instrumentation",
+      "scenario": "Register a GC prologue callback and check that the collection during snapshot capture invokes it.",
+      "expected": "1",
+      "actual": [
+        "1",
+        "1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "track": "engine",
+      "name": "Binary snapshots",
+      "scenario": "Create a V8 startup snapshot through Node. Restore the saved value from the blob in another process after deleting its builder.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "track": "engine",
+      "name": "Debug protocol",
+      "scenario": "Use an in-process Inspector session and read the result of a Runtime.evaluate message.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "track": "engine",
+      "name": "Worker isolation",
+      "scenario": "Set different values for the same global in the main Node isolate and an independent Worker. Compare the values after a message.",
+      "expected": "other:main",
+      "actual": [
+        "other:main",
+        "other:main"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "track": "engine",
+      "name": "JIT compilation",
+      "scenario": "Request eager Sparkplug compilation and confirm the baseline trace names the function whose call returned 42. This exercises the baseline tier.",
+      "expected": "yes",
+      "actual": [
+        "yes",
+        "yes"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18332593753,
+    "artifact_digest": "sha256:adee64c99e31c95a93cd007d44bc0cff0b2303023e6e51db6006626cff409995",
+    "revision": "2bbf10404d38b04498b24abc3aff521704da5029",
+    "run": 52971926725,
+    "job": 164009791391
+  }
+}

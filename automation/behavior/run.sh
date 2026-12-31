@@ -39,6 +39,16 @@ case "$SUITE" in
   routes) python3 -B "$here/web/run.py" remix react-router fresh ;;
   frameworks) python3 -B "$here/web/run.py" krate next-js astro nuxt sveltekit ;;
   clients) python3 -B "$here/web/run.py" angular gatsby solidstart tanstack-start qwik-city ;;
+  pages-static)
+    export TOOLS="$PWD/tools"
+    cp "$here/cloudflare"/{package.json,package-lock.json} .
+    npm ci --prefix "$PWD" --ignore-scripts --no-audit --no-fund
+    python3 -B "$here/services/install.py" "$TOOLS" static
+    python3 -B "$here/cloudflare/static.py"
+    ;;
+  pages-apps)
+    python3 -B "$here/cloudflare/apps.py"
+    ;;
   web-routing|web-rendering)
     npx --yes playwright@1.66.1 install --with-deps chromium --only-shell
     python3 -B "$here/web/depth.py" "$SUITE"
