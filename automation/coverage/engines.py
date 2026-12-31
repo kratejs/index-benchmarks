@@ -14,6 +14,7 @@ def apt(name):
 
 
 tools = {
+    'opon': ('./opon/target/release/opon', '1afc85aa53'),
     'v8': ('node', output('node','-p','process.versions.v8')+' via Node '+output('node','-v')),
     'javascriptcore': ('./jsc', apt('libjavascriptcoregtk-4.1-dev')),
     'spidermonkey': ('js115', apt('libmozjs-115-dev')),
@@ -39,7 +40,7 @@ for key,(src,_) in cases.items():
     Path(key+'.js').write_text(src+'\nif(typeof print==="function"){print(answer)}else{console.log(answer)}\n')
 rows = {t: [] for t in tools}
 failed = set()
-for n in range(9):
+for n in range(len(tools)+1):
     ids=list(tools)
     for tool in ids[n:]+ids[:n]:
         if tool in failed:
@@ -59,9 +60,9 @@ for n in range(9):
             continue
         if n:
             rows[tool].append(row)
-        if n == 8:
+        if n == len(tools):
             save('engine','shell',tool,version,
-                 'Linux x64. Eight fresh processes per task after warmup, rotating order. Each latency includes shell startup. V8 uses Node.js. Exact checksums required for 1,000 JSON round trips and 4,096 sorted integers.',
+                 'Linux x64. Nine fresh processes per task after warmup, rotating order. Each latency includes shell startup. V8 uses Node.js. Exact checksums required for 1,000 JSON round trips and 4,096 sorted integers.',
                  rows[tool],shell=cmd,checksums={k:v for k,(_,v) in cases.items()})
 if failed:
     raise SystemExit(str(failed))

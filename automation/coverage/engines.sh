@@ -18,4 +18,9 @@ make -j2 -C quickjs-2026-06-04 qjs
 tar xzf jerry.tgz
 (cd jerryscript-3.0.0 && python3 tools/build.py --build-type=MinSizeRel --compile-flag=-Wno-error)
 cc jsc.c -o jsc $(pkg-config --cflags --libs javascriptcoregtk-4.1)
+git init -q opon
+git -C opon fetch --depth=1 https://github.com/kratejs/opon.git 1afc85aa53c4002c6ee5ad22c98072c0c5811ce7
+git -C opon checkout --detach FETCH_HEAD
+test "$(git -C opon rev-parse HEAD)" = 1afc85aa53c4002c6ee5ad22c98072c0c5811ce7
+(cd opon && cargo build --release --locked -p opon-cli)
 python3 engines.py
