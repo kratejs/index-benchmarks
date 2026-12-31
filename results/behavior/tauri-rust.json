@@ -1,0 +1,135 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "tauri-rust",
+  "revision": "03325cc786fd729b1949bf8603ea4ebabcee087f",
+  "run": "52965313221",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:35:38.360228+00:00",
+  "rows": [
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Child processes",
+      "version": "2.13.1",
+      "scenario": "Tauri Rust MockRuntime without OS windows. Run /bin/echo ok via Shell plugin 2.6.0 and compare the exit code and exact stdout. No JS permissions tested.",
+      "expected": "exit 0, stdout \"ok\\n\"",
+      "actual": [
+        "exit 0, stdout \"ok\\n\\n\"",
+        "exit 0, stdout \"ok\\n\\n\""
+      ],
+      "passed": false
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "File system API",
+      "version": "2.13.1",
+      "scenario": "Tauri Rust MockRuntime without OS windows. Use the filesystem plugin’s Rust API to grant scope to a temporary file, check a sibling is outside scope and read the contents. No frontend ACL tested.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Host process messaging",
+      "version": "2.13.1",
+      "scenario": "Tauri Rust MockRuntime without OS windows. Invoke a registered Rust command through the Tauri IPC test harness, deserialize its result and observe an emitted event.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Logging",
+      "version": "2.13.1",
+      "scenario": "Tauri Rust MockRuntime without OS windows. Configure the Log plugin with a temporary folder and read back an info message.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Multiple windows",
+      "version": "2.13.1",
+      "scenario": "Tauri Rust MockRuntime without OS windows. Create two simulated windows and verify both labels in the app’s window registry. No OS window lifecycle tested.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Persistent settings",
+      "version": "2.13.1",
+      "scenario": "Tauri Rust MockRuntime without OS windows. Write a setting through the Store plugin, save to disk, overwrite memory and reload the saved value.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Plugin API",
+      "version": "2.13.1",
+      "scenario": "Tauri Rust MockRuntime without OS windows. Register a custom plugin and check the state it added during application setup.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Window permissions",
+      "version": "2.13.1",
+      "scenario": "Tauri Rust MockRuntime without OS windows. Resolve a capability for the main window only. Send identical Rust command invocations from two simulated windows and verify one succeeds and one is denied.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "SQLite client",
+      "version": "2.13.1",
+      "scenario": "Tauri Rust MockRuntime without OS windows. Preload a temporary SQLite database through SQL plugin 2.7.0 and run a migration. Independently verify the stored row.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18330211253,
+    "artifact_digest": "sha256:3c522308c0ace5982d6dfb944aeb12c35fd91f7a21fb41e52935a698cbc16208",
+    "revision": "03325cc786fd729b1949bf8603ea4ebabcee087f",
+    "run": 52965313221,
+    "job": 163987857873
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "details_sha256": "94ee7e0de603f2bb90a2c8decf7cd48f5d2a1f96eb94939271882156543b4672",
+  "example": {
+    "axis": "fileSize",
+    "lines": 62,
+    "path": "packages/fetch-router/src/lib/router.ts",
+    "start": 731,
+    "value": 692
+  },
+  "github": {
+    "artifact": 18329883949,
+    "artifact_digest": "sha256:16dc5dbe1ae73123d2ff7f3182e5a2a0eef41dc5981340af351b0e344de5ddb9",
+    "job": 163989268284,
+    "revision": "ca33a669f4d48e4ab1b140b07e6b3e8694963602",
+    "run": 52965742767
+  },
+  "index_weight": 0,
+  "languages": {
+    "ts": 122
+  },
+  "parsers": {
+    "TypeScript 6.0.3": 1,
+    "tree-sitter": 121
+  },
+  "practices": {
+    "CI configuration": ".github/workflows/format.yml",
+    "Change log": "packages/fs/CHANGELOG.md",
+    "Contribution guide": "CONTRIBUTING.md",
+    "Dependency lockfile": "pnpm-lock.yaml",
+    "Licence file": "LICENSE",
+    "Readme": "README.md",
+    "Security policy": "SECURITY.md",
+    "Test files": "scripts/utils/git.test.ts"
+  },
+  "product": "remix",
+  "ranked": false,
+  "rejected": {},
+  "result": {
+    "axes": {
+      "branching": 89.5,
+      "duplication": 100.0,
+      "fileSize": 79.2,
+      "length": 98.5,
+      "nesting": 97.8,
+      "parameters": 100.0
+    },
+    "lines": 1069,
+    "reasons": [],
+    "routines": 100,
+    "score": 94.2
+  },
+  "skipped_headers": [],
+  "source": {
+    "paths": [
+      "packages/remix/src",
+      "packages/fetch-router/src"
+    ],
+    "repo": "remix-run/remix",
+    "revision": "28ad6c994d52a862484341a0626d96fe1bef71fc"
+  },
+  "summary": {
+    "bins": {
+      "branching": [
+        [
+          1,
+          207
+        ],
+        [
+          2,
+          104
+        ],
+        [
+          3,
+          124
+        ],
+        [
+          4,
+          86
+        ],
+        [
+          5,
+          51
+        ],
+        [
+          6,
+          37
+        ],
+        [
+          7,
+          38
+        ],
+        [
+          8,
+          52
+        ],
+        [
+          9,
+          26
+        ],
+        [
+          10,
+          76
+        ],
+        [
+          16,
+          22
+        ],
+        [
+          17,
+          141
+        ],
+        [
+          19,
+          58
+        ],
+        [
+          20,
+          47
+        ]
+      ],
+      "fileSize": [
+        [
+          8,
+          3
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          37,
+          35
+        ],
+        [
+          41,
+          12
+        ],
+        [
+          89,
+          39
+        ],
+        [
+          95,
+          43
+        ],
+        [
+          110,
+          48
+        ],
+        [
+          119,
+          38
+        ],
+        [
+          195,
+          149
+        ],
+        [
+          256,
+          128
+        ],
+        [
+          692,
+          562
+        ]
+      ],
+      "length": [
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          66
+        ],
+        [
+          4,
+          24
+        ],
+        [
+          5,
+          55
+        ],
+        [
+          6,
+          30
+        ],
+        [
+          8,
+          32
+        ],
+        [
+          9,
+          36
+        ],
+        [
+          10,
+          30
+        ],
+        [
+          11,
+          44
+        ],
+        [
+          12,
+          36
+        ],
+        [
+          13,
+          39
+        ],
+        [
+          14,
+          28
+        ],
+        [
+          15,
+          45
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          17,
+          34
+        ],
+        [
+          18,
+          36
+        ],
+        [
+          19,
+          38
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          26,
+          52
+        ],
+        [
+          36,
+          72
+        ],
+        [
+          37,
+          37
+        ],
+        [
+          38,
+          38
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          47,
+          47
+        ],
+        [
+          58,
+          58
+        ],
+        [
+          62,
+          62
+        ]
+      ],
+      "nesting": [
+        [
+          0,
+          269
+        ],
+        [
+          1,
+          247
+        ],
+        [
+          2,
+          310
+        ],
+        [
+          3,
+          162
+        ],
+        [
+          4,
+          58
+        ],
+        [
+          6,
+          23
+        ]
+      ],
+      "parameters": [
+        [
+          0,
+          63
+        ],
+        [
+          1,
+          439
+        ],
+        [
+          2,
+          359
+        ],
+        [
+          3,
+          125
+        ],
+        [
+          4,
+          83
+        ]
+      ]
+    },
+    "duplicateLines": 0,
+    "eligible": 122,
+    "files": 122,
+    "routines": 100
+  },
+  "version": "structure-0.6"
+}

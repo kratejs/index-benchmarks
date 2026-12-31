@@ -1,0 +1,234 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "flutter",
+  "revision": "018933dc2c0fc0555ba78c6bef3dbdb70446c1c6",
+  "run": "52962446781",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:16:54.533310+00:00",
+  "rows": [
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "File system API",
+      "version": "3.50.4",
+      "scenario": "Write and read a temporary file through dart:io in the Flutter test engine.",
+      "expected": "sample",
+      "actual": [
+        "sample",
+        "sample"
+      ]
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "Background tasks",
+      "version": "3.50.4",
+      "scenario": "Compute a result on another Dart isolate using Isolate.run.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ]
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "Dark theme",
+      "version": "3.50.4",
+      "scenario": "Read the active Material theme from a rendered text field.",
+      "expected": "Brightness.dark",
+      "actual": [
+        "Brightness.dark",
+        "Brightness.dark"
+      ]
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "High DPI",
+      "version": "3.50.4",
+      "scenario": "Simulate a 1280 by 960 display at scale 2 in the widget test view and measure logical width.",
+      "expected": "640",
+      "actual": [
+        "640",
+        "640"
+      ]
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "Focus management",
+      "version": "3.50.4",
+      "scenario": "Tap an editable widget in the test engine and check its FocusNode.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "Text input",
+      "version": "3.50.4",
+      "scenario": "Inject text through the widget test keyboard and read the field controller.",
+      "expected": "abc",
+      "actual": [
+        "abc",
+        "abc"
+      ]
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "UI testing",
+      "version": "3.50.4",
+      "scenario": "Submit a field through the widget test input connection and observe onSubmitted.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "Keyboard events",
+      "version": "3.50.4",
+      "scenario": "Send a synthetic X keypress and observe a key-down event in KeyboardListener.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "Switch controls",
+      "version": "3.50.4",
+      "scenario": "Tap a Material Switch and inspect the rebuilt state.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "Accessible roles",
+      "version": "3.50.4",
+      "scenario": "Read the switch state in Flutter’s semantics tree. No OS screen reader is involved.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "Virtualized lists",
+      "version": "3.50.4",
+      "scenario": "Build 1,000 fixed-height rows and check that only an initial subset is constructed.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "Scroll views",
+      "version": "3.50.4",
+      "scenario": "Drag a ListView and inspect its new offset.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "Drag and drop",
+      "version": "3.50.4",
+      "scenario": "Move a string between two widgets through a simulated pointer drag.",
+      "expected": "note",
+      "actual": [
+        "note",
+        "note"
+      ]
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "Animation",
+      "version": "3.50.4",
+      "scenario": "Advance a 200 ms animation controller by 100 ms using the widget clock.",
+      "expected": "0.50",
+      "actual": [
+        "0.50",
+        "0.50"
+      ]
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "UI timers",
+      "version": "3.50.4",
+      "scenario": "Advance the widget test clock 35 ms with a periodic 10 ms Dart Timer.",
+      "expected": "3",
+      "actual": [
+        "3",
+        "3"
+      ]
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "Screenshot automation",
+      "version": "3.50.4",
+      "scenario": "Render a 60 by 30 widget subtree at scale 2 and read the image dimensions.",
+      "expected": "120x60",
+      "actual": [
+        "120x60",
+        "120x60"
+      ]
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "Images",
+      "version": "3.50.4",
+      "scenario": "Display a generated image in a RawImage widget and inspect its source width.",
+      "expected": "120",
+      "actual": [
+        "120",
+        "120"
+      ]
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "Platform channels",
+      "version": "3.50.4",
+      "scenario": "Send a method call through the test binary messenger to a Dart stub. This excludes the native host.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ]
+    }
+  ],
+  "github": {
+    "artifact": 18328439630,
+    "artifact_digest": "sha256:e0a630dad770a4f734a34898e277cfcba915808ff02c9b111328f396249bd2a2",
+    "revision": "018933dc2c0fc0555ba78c6bef3dbdb70446c1c6",
+    "run": 52962446781,
+    "job": 163978353198
+  }
+}

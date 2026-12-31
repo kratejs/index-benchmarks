@@ -1,0 +1,654 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "krate-desktop",
+  "revision": "5b551bf443d49322f1b264ddbe6d47ab0d4cddfb",
+  "run": "52962970361",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:27:27.397754+00:00",
+  "rows": [
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "File system API",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Write and read binary bytes through the SDK with temporary storage.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "File system API",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Write and read binary bytes through the SDK with temporary storage.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "File system API",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Write and read binary bytes through the SDK with temporary storage.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Window permissions",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Deny a database query in a restricted window and accept it in the main window.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Window permissions",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Deny a database query in a restricted window and accept it in the main window.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Window permissions",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Deny a database query in a restricted window and accept it in the main window.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Persistent settings",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Set and retrieve typed key-value entries including bytes, a set and a date.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Persistent settings",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Set and retrieve typed key-value entries including bytes, a set and a date.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Persistent settings",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Set and retrieve typed key-value entries including bytes, a set and a date.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "SQLite client",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Commit a transaction and confirm rollback on a uniqueness violation.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "SQLite client",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Commit a transaction and confirm rollback on a uniqueness violation.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "SQLite client",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Commit a transaction and confirm rollback on a uniqueness violation.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Host process messaging",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Deliver three ordered host messages and a single end marker via the shell protocol.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Host process messaging",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Deliver three ordered host messages and a single end marker via the shell protocol.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Host process messaging",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Deliver three ordered host messages and a single end marker via the shell protocol.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Crash reporting",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Write a synthetic crash report and read and delete it through SDK operations.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Crash reporting",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Write a synthetic crash report and read and delete it through SDK operations.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Crash reporting",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Write a synthetic crash report and read and delete it through SDK operations.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Single instance",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Pass arguments from later launches through the instance channel and reclaim it after shutdown.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Single instance",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Pass arguments from later launches through the instance channel and reclaim it after shutdown.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Single instance",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Pass arguments from later launches through the instance channel and reclaim it after shutdown.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Application updater",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Use a loopback feed to apply and roll back a release in a temporary sample installation.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Application updater",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Use a loopback feed to apply and roll back a release in a temporary sample installation.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Application updater",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Use a loopback feed to apply and roll back a release in a temporary sample installation.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Hot reload",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Edit host code, TSX and CSS and inspect the dev rebuild targets and updated host bundle. No GUI refresh measured.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Hot reload",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Edit host code, TSX and CSS and inspect the dev rebuild targets and updated host bundle. No GUI refresh measured.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Hot reload",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Edit host code, TSX and CSS and inspect the dev rebuild targets and updated host bundle. No GUI refresh measured.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Windows installer",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Package sample executables into MSIX and inspect archive structure and block map. No installation performed.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Windows installer",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Package sample executables into MSIX and inspect archive structure and block map. No installation performed.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Windows installer",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Package sample executables into MSIX and inspect archive structure and block map. No installation performed.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Code signing workflow",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Verify executable and MSIX signing order with a stand-in signtool. No genuine certificate is used.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Code signing workflow",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Verify executable and MSIX signing order with a stand-in signtool. No genuine certificate is used.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Code signing workflow",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Verify executable and MSIX signing order with a stand-in signtool. No genuine certificate is used.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "macOS application bundle",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Assemble a universal application from sample binaries and verify its metadata and archive.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "macOS application bundle",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Assemble a universal application from sample binaries and verify its metadata and archive.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Linux packaging",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Build and inspect a Debian package for a sample WebView app including its WebKit dependencies.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Linux packaging",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Check dependencies in generated Debian, RPM, Snap and Flatpak package data for the native renderer.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Deep link handling",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Check the generated Linux desktop entry registers a custom URL scheme. No OS activation tested.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "File associations",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component, no OS WebView or GPUI launch. Inspect the generated package MIME declaration for a custom file extension. No installation performed.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "IME composition",
+      "version": "63d9ea1117",
+      "scenario": "Krate native renderer with in-memory windows. Send preedit and commit events, then inspect text and composition event order.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Accessible roles",
+      "version": "63d9ea1117",
+      "scenario": "Krate native renderer with in-memory windows. Request the accessibility tree and verify its named roles and focus updates.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Dark theme",
+      "version": "63d9ea1117",
+      "scenario": "Krate native renderer with in-memory windows. Simulate a system theme change and check CSS pixels and matchMedia.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Drag and drop",
+      "version": "63d9ea1117",
+      "scenario": "Krate native renderer with in-memory windows. Send a file drop and inspect the destination view, screen coordinates and accepted path.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Window management",
+      "version": "63d9ea1117",
+      "scenario": "Krate native renderer with in-memory windows. Exercise drag and resize requests with and without a pointer press.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Split panes",
+      "version": "63d9ea1117",
+      "scenario": "Krate native renderer with in-memory windows. Drag a split divider and inspect the resized view and its input routing.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Multiple windows",
+      "version": "63d9ea1117",
+      "scenario": "Krate native renderer with in-memory windows. Open a second window during a pending confirmation and check that the second page navigates.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Clipboard access",
+      "version": "63d9ea1117",
+      "scenario": "Krate native renderer with in-memory windows. Copy Markdown using the simulated clipboard. A failed fetch must preserve its previous contents.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "File dialogs",
+      "version": "63d9ea1117",
+      "scenario": "Krate native renderer with in-memory windows. Simulate picker responses to single and multiple file inputs and read the selected files. No OS picker opens.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Page zoom",
+      "version": "63d9ea1117",
+      "scenario": "Krate native renderer with in-memory windows. Apply twofold zoom and verify a 400-pixel viewport has 200 logical pixels.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Find in page",
+      "version": "63d9ea1117",
+      "scenario": "Krate native renderer with in-memory windows. Find three case-insensitive matches for cat and advance the active selection.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Screenshot automation",
+      "version": "63d9ea1117",
+      "scenario": "Krate native renderer with in-memory windows. Capture viewport and full page and verify their 400 by 300 and 400 by 952 dimensions.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Software rendering",
+      "version": "63d9ea1117",
+      "scenario": "Krate native renderer with in-memory windows. Read a page pixel before and after a deferred script changes the background.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Software blitting",
+      "version": "63d9ea1117",
+      "scenario": "Run the CPU painter on a red and blue scene, then inspect clipped rectangles and untouched pixels.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ]
+    }
+  ],
+  "github": {
+    "artifact": 18330400392,
+    "artifact_digest": "sha256:4b29ab9b433d714f4a7df7084e136426cd2cd62f74d4d8ff9160f252a89009a5",
+    "revision": "5b551bf443d49322f1b264ddbe6d47ab0d4cddfb",
+    "run": 52962970361,
+    "job": 163980093612
+  }
+}

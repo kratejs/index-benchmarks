@@ -1,0 +1,102 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "wails",
+  "revision": "018933dc2c0fc0555ba78c6bef3dbdb70446c1c6",
+  "run": "52962446781",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:17:10.708043+00:00",
+  "rows": [
+    {
+      "id": "wails",
+      "track": "native",
+      "name": "Host process messaging",
+      "version": "2.17.8",
+      "scenario": "Wails with WebKitGTK on Xvfb. Send a JS result back to Go via a runtime event.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ]
+    },
+    {
+      "id": "wails",
+      "track": "native",
+      "name": "Linux WebView integration",
+      "version": "2.17.8",
+      "scenario": "Wails with WebKitGTK on Xvfb. Read the embedded DOM in WebKitGTK and verify its computed value through a runtime message.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "wails",
+      "track": "native",
+      "name": "Clipboard access",
+      "version": "2.17.8",
+      "scenario": "Wails with WebKitGTK on Xvfb. Round-trip Unicode text through the isolated X11 clipboard.",
+      "expected": "café",
+      "actual": [
+        "café",
+        "café"
+      ]
+    },
+    {
+      "id": "wails",
+      "track": "native",
+      "name": "Window management",
+      "version": "2.17.8",
+      "scenario": "Wails with WebKitGTK on Xvfb. Change the application size and read it back.",
+      "expected": "540x340",
+      "actual": [
+        "540x340",
+        "540x340"
+      ]
+    },
+    {
+      "id": "wails",
+      "track": "native",
+      "name": "Display information",
+      "version": "2.17.8",
+      "scenario": "Wails with WebKitGTK on Xvfb. Query the virtual display through ScreenGetAll and check its logical width.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "wails",
+      "track": "native",
+      "name": "Logging",
+      "version": "2.17.8",
+      "scenario": "Wails with WebKitGTK on Xvfb. Send an info message and observe it in a configured logger.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "wails",
+      "track": "native",
+      "name": "Application lifecycle",
+      "version": "2.17.8",
+      "scenario": "Wails with WebKitGTK on Xvfb. Check that startup, DOM-ready and shutdown callbacks fire.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    }
+  ],
+  "github": {
+    "artifact": 18329206088,
+    "artifact_digest": "sha256:996553af295c8e6fd7d5950652da28132819dee3f659206e5a548bad20403128",
+    "revision": "018933dc2c0fc0555ba78c6bef3dbdb70446c1c6",
+    "run": 52962446781,
+    "job": 163978353251
+  }
+}

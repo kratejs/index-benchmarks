@@ -1,0 +1,135 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "krate-services",
+  "revision": "03325cc786fd729b1949bf8603ea4ebabcee087f",
+  "run": "52965313221",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:36:05.486970+00:00",
+  "rows": [
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Notifications",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate Linux component on a private session bus. Verify requests and click callbacks with simulated notification services. No user alerts displayed.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Notifications",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate Linux component on a private session bus. Verify requests and click callbacks with simulated notification services. No user alerts displayed.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Power management",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate Linux component on a private session bus. Inspect simulated idle and lock state, acquire and release a sleep inhibitor and listen for service events. No system sleep requested.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Power management",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate Linux component on a private session bus. Inspect simulated idle and lock state, acquire and release a sleep inhibitor and listen for service events. No system sleep requested.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Dark theme",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate Linux component on a private session bus. Read a simulated dark preference through the desktop portal and process a preference change.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "System tray",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate Linux component on a private session bus. Use a simulated StatusNotifierWatcher to check tray registration, icon data, tooltip and activation.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Global shortcuts",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate Linux component on a private session bus. Request a shortcut from a simulated desktop portal and check its activation.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Credential storage",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate Linux component on a private session bus. Use an isolated Linux Secret Service and temporary keyring to set, retrieve and delete synthetic SDK entries.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Credential storage",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate Linux component on a private session bus. Use an isolated Linux Secret Service and temporary keyring to set, retrieve and delete synthetic SDK entries.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18329986880,
+    "artifact_digest": "sha256:2a992431aa7a7feae3530d884c373285214ebee233011230170703ce3773f1af",
+    "revision": "03325cc786fd729b1949bf8603ea4ebabcee087f",
+    "run": 52965313221,
+    "job": 163987857920
+  }
+}

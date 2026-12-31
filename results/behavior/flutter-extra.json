@@ -1,0 +1,57 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "flutter-extra",
+  "revision": "6c7bac238880a1106e65d035f69c1b5c41ddf50c",
+  "run": "52966023993",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:39:02.950454+00:00",
+  "rows": [
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "Right-to-left layout",
+      "version": "3.50.4",
+      "scenario": "Flutter widget test. Switch text direction and check that a start-aligned child moves from the left edge to the right edge.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "Application lifecycle",
+      "version": "3.50.4",
+      "scenario": "Flutter widget test. Deliver simulated inactive and resumed states and check the AppLifecycleListener callback order.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "flutter",
+      "track": "native",
+      "name": "Native menus",
+      "version": "3.50.4",
+      "scenario": "Flutter widget test. Build a PlatformMenuBar and inspect the File and Read labels serialized to the mock menu channel. No macOS menu opened.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18330781241,
+    "artifact_digest": "sha256:570b277fa737296a1487c75d8cb3d55800412ecd13272cd37b03a3b7061b56b5",
+    "revision": "6c7bac238880a1106e65d035f69c1b5c41ddf50c",
+    "run": 52966023993,
+    "job": 163990202064
+  }
+}

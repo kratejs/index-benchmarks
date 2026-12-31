@@ -1,0 +1,200 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "slint",
+  "revision": "1a6fc4fdf0c717f22481af5f485245199f53b096",
+  "run": "52964207325",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:27:01.363015+00:00",
+  "rows": [
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "Animation",
+      "scenario": "Slint in-memory software window. Advance a simulated clock through a linear transition and check start, midpoint and final positions.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "Background tasks",
+      "scenario": "Slint in-memory software window. Send a worker result through invoke_from_event_loop and a queue-based platform proxy to change a UI property.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "Focus management",
+      "scenario": "Slint in-memory software window. Move focus from a key handler into a TextInput and inspect both focus states.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "High DPI",
+      "scenario": "Slint in-memory software window. Apply a 2× scale event and resize to 200×120 logical units. Inspect the resulting physical window size.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "Images",
+      "scenario": "Slint in-memory software window. Load a 3×3 RGB resource into an Image, scale it to 24×24 and verify the center pixel.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "Keyboard events",
+      "scenario": "Slint in-memory software window. Send a Z key press and inspect the text delivered to the focused FocusScope.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "Screenshot automation",
+      "scenario": "Slint in-memory software window. Capture a 320×240 snapshot and verify the RGB values at the center of the image tile.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "Scroll views",
+      "scenario": "Slint in-memory software window. Move a ScrollView down by 90 pixels and verify the previously hidden white rectangle is visible.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "Software rendering",
+      "scenario": "Slint in-memory software window. Render the window to a CPU buffer and compare a background pixel against the declared color.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "Switch controls",
+      "scenario": "Slint in-memory software window. Press and release the switch and check its toggled callback and checked state.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "Text input",
+      "scenario": "Slint in-memory software window. Send two keys to a focused TextInput and inspect the resulting value.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "UI timers",
+      "scenario": "Slint in-memory software window. Use the platform clock to check that a 20 ms one-shot timer waits for its deadline and fires once.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "Virtualized lists",
+      "scenario": "Slint in-memory software window. Count created delegates in a 1,000-row ListView before and after scrolling past 300 rows.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "true",
+        "true"
+      ],
+      "expected": "true",
+      "id": "slint",
+      "name": "Window management",
+      "scenario": "Slint in-memory software window. Resize the software window and read the changed physical width and height.",
+      "track": "native",
+      "version": "1.19.1",
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18328683832,
+    "artifact_digest": "sha256:c0d3b01cc2617c55f8cabab964d79a915e7ebe866770f3108ae3166b4b58af11",
+    "revision": "1a6fc4fdf0c717f22481af5f485245199f53b096",
+    "run": 52964207325,
+    "job": 163984190559
+  }
+}

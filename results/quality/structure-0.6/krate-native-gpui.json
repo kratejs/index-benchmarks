@@ -1,0 +1,190 @@
+{
+  "details_sha256": "d2f0bdcbefa3eea6b9d03987560f6e7ff256ff2ef972ab5e39114eaa3e72ae80",
+  "example": {
+    "axis": "length",
+    "lines": 76,
+    "path": "crates/krate-soft/src/win32/gpui.rs",
+    "start": 161,
+    "value": 76
+  },
+  "github": {
+    "artifact": 18330675527,
+    "artifact_digest": "sha256:a87b45e6aeb82d44271b4a0e3fb9423fda7ad18723382ec7ab086ba066ab9236",
+    "job": 163989268891,
+    "revision": "ca33a669f4d48e4ab1b140b07e6b3e8694963602",
+    "run": 52965742767
+  },
+  "index_weight": 0,
+  "languages": {
+    "rust": 1
+  },
+  "parsers": {
+    "tree-sitter": 1
+  },
+  "practices": {
+    "CI configuration": ".github/workflows/ci.yml",
+    "Change log": "CHANGELOG.md",
+    "Contribution guide": "CONTRIBUTING.md",
+    "Dependency lockfile": "Cargo.lock",
+    "Licence file": "LICENSE",
+    "Readme": "README.md",
+    "Security policy": "SECURITY.md",
+    "Test files": "scripts/ci-scope.test.mjs"
+  },
+  "product": "krate-native-gpui",
+  "ranked": false,
+  "rejected": {},
+  "result": {
+    "axes": {
+      "branching": 100.0,
+      "duplication": 100.0,
+      "fileSize": 100.0,
+      "length": 90.1,
+      "nesting": 93.2,
+      "parameters": 98.2
+    },
+    "lines": 231,
+    "reasons": [],
+    "routines": 21,
+    "score": 96.9
+  },
+  "skipped_headers": [],
+  "source": {
+    "paths": [
+      "crates/krate-soft/src/win32/gpui.rs"
+    ],
+    "repo": "kratejs/krate",
+    "revision": "63d9ea1117201055b5e7b4374b80e627dddd43f1"
+  },
+  "summary": {
+    "bins": {
+      "branching": [
+        [
+          1,
+          41
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          3,
+          41
+        ],
+        [
+          6,
+          26
+        ],
+        [
+          7,
+          29
+        ],
+        [
+          9,
+          76
+        ]
+      ],
+      "fileSize": [
+        [
+          262,
+          231
+        ]
+      ],
+      "length": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          76,
+          76
+        ]
+      ],
+      "nesting": [
+        [
+          0,
+          48
+        ],
+        [
+          1,
+          52
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          3,
+          26
+        ],
+        [
+          4,
+          76
+        ]
+      ],
+      "parameters": [
+        [
+          0,
+          29
+        ],
+        [
+          1,
+          58
+        ],
+        [
+          2,
+          36
+        ],
+        [
+          3,
+          82
+        ],
+        [
+          5,
+          26
+        ]
+      ]
+    },
+    "duplicateLines": 0,
+    "eligible": 1,
+    "files": 1,
+    "routines": 21
+  },
+  "version": "structure-0.6"
+}

@@ -1,0 +1,330 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "qt",
+  "revision": "018933dc2c0fc0555ba78c6bef3dbdb70446c1c6",
+  "run": "52962446781",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:16:20.611674+00:00",
+  "rows": [
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Multiple windows",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Show two independent top-level windows and count visible windows.",
+      "expected": "2",
+      "actual": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Window management",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Resize a visible window and read its logical size.",
+      "expected": "420x260",
+      "actual": [
+        "420x260",
+        "420x260"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Window state restore",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Move a dock panel and restore its saved position.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Focus management",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Activate the first window and focus its text editor.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Keyboard events",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Type abc into a line edit and send Backspace with QTest.",
+      "expected": "ab",
+      "actual": [
+        "ab",
+        "ab"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "UI testing",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Replace selected text through simulated Qt Test keystrokes.",
+      "expected": "box",
+      "actual": [
+        "box",
+        "box"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "IME composition",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Dispatch synthetic preedit and commit events to the editor. This does not exercise an OS input method.",
+      "expected": "boxé",
+      "actual": [
+        "boxé",
+        "boxé"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Accessible roles",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Read the accessible role and name of a labelled line editor.",
+      "expected": "EditableText:Title",
+      "actual": [
+        "EditableText:Title",
+        "EditableText:Title"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "High DPI",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Render a 420-pixel logical window at a configured scale of two.",
+      "expected": "840:2",
+      "actual": [
+        "840:2",
+        "840:2"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Display information",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Read the dimensions of the virtual screen and its scaled pixel ratio.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Images",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Save a coloured QImage as PNG and reload a pixel.",
+      "expected": "#22aa55",
+      "actual": [
+        "#22aa55",
+        "#22aa55"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Screenshot automation",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Capture an isolated offscreen window through QScreen.grabWindow and inspect its colour.",
+      "expected": "#22aa55",
+      "actual": [
+        "#22aa55",
+        "#22aa55"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Scroll views",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Scroll a child widget down by 101 logical pixels.",
+      "expected": "-101",
+      "actual": [
+        "-101",
+        "-101"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Animation",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Advance a property animation halfway through its 0 to 100 range.",
+      "expected": "50",
+      "actual": [
+        "50",
+        "50"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Drag and drop",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Send synthetic drag-enter and drop events carrying MIME text to a Qt text field.",
+      "expected": "moved",
+      "actual": [
+        "moved",
+        "moved"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Clipboard access",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Round-trip text through the offscreen platform clipboard. The OS clipboard is outside this test.",
+      "expected": "mock clipboard",
+      "actual": [
+        "mock clipboard",
+        "mock clipboard"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "File dialogs",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Select an image in an offscreen Qt file dialog without a platform picker.",
+      "expected": "image.png",
+      "actual": [
+        "image.png",
+        "image.png"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Persistent settings",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Write a setting to an INI file and read it from a new QSettings instance.",
+      "expected": "blue",
+      "actual": [
+        "blue",
+        "blue"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "File system API",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Write and reopen a temporary file using QFile.",
+      "expected": "payload",
+      "actual": [
+        "payload",
+        "payload"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "SQLite client",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Create an in-memory table, insert two numbers and select their sum.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "PDF export",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Draw to QPdfWriter and count page objects in the file. No physical printer is involved.",
+      "expected": "PDF:2",
+      "actual": [
+        "PDF:2",
+        "PDF:2"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Printing",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Draw to QPrinter in PDF mode and count page objects in the file. No physical printer is involved.",
+      "expected": "PDF:2",
+      "actual": [
+        "PDF:2",
+        "PDF:2"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Background tasks",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Compute a result on a worker and verify its thread differs from the application thread.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "UI timers",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Run a repeating QTimer until three UI event loop callbacks arrive.",
+      "expected": "3",
+      "actual": [
+        "3",
+        "3"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Child processes",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Launch Python as a child and collect its standard output.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ]
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "HTTP client",
+      "version": "6.12.1",
+      "scenario": "Qt offscreen via PySide6. Fetch a fixture from a loopback HTTP server with QNetworkAccessManager.",
+      "expected": "loopback",
+      "actual": [
+        "loopback",
+        "loopback"
+      ]
+    }
+  ],
+  "github": {
+    "artifact": 18329625919,
+    "artifact_digest": "sha256:4bd77049933e5987143c182b521564af7b4a681bcf7057f0d4f2e2f5115f22e7",
+    "revision": "018933dc2c0fc0555ba78c6bef3dbdb70446c1c6",
+    "run": 52962446781,
+    "job": 163978353206
+  }
+}

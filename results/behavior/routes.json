@@ -1,0 +1,846 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "routes",
+  "revision": "018933dc2c0fc0555ba78c6bef3dbdb70446c1c6",
+  "run": "52962446781",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:14:39.522327+00:00",
+  "rows": [
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "web",
+      "name": "Fetch-based routing",
+      "scenario": "Dispatch a Request object to a mounted GET handler.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Fetch-based routing",
+      "scenario": "Dispatch a Request object to a mounted GET handler.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Route groups",
+      "scenario": "Compare the mounted path and the same suffix without its prefix.",
+      "expected": "202/404",
+      "actual": [
+        "202/404",
+        "202/404"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Route parameters",
+      "scenario": "Resolve two distinct dynamic product keys.",
+      "expected": "pear/plum",
+      "actual": [
+        "pear/plum",
+        "pear/plum"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Router middleware",
+      "scenario": "Middleware adds a response header after the action.",
+      "expected": "west",
+      "actual": [
+        "west",
+        "west"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Request context",
+      "scenario": "Compare two consecutive requests with different region headers.",
+      "expected": "west/local",
+      "actual": [
+        "west/local",
+        "west/local"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Query decoding",
+      "scenario": "Read a query containing an escaped plus sign and a space.",
+      "expected": "a+b pie",
+      "actual": [
+        "a+b pie",
+        "a+b pie"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "JSON response helper",
+      "scenario": "Parse the product object and inspect its content type.",
+      "expected": "application/json:pear",
+      "actual": [
+        "application/json:pear",
+        "application/json:pear"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Custom status codes",
+      "scenario": "Set the status of a JSON action response.",
+      "expected": "202",
+      "actual": [
+        "202",
+        "202"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "HEAD requests",
+      "scenario": "HEAD on the GET route must preserve status and suppress the body.",
+      "expected": "202/0",
+      "actual": [
+        "202/0",
+        "202/0"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "HTTP request testing",
+      "scenario": "Dispatch an unregistered method in memory.",
+      "expected": "405",
+      "actual": [
+        "405",
+        "405"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Custom error handler",
+      "scenario": "Catch an action exception in router middleware and return a custom response.",
+      "expected": "503:out-of-stock",
+      "actual": [
+        "503:out-of-stock",
+        "503:out-of-stock"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "URL-encoded forms",
+      "scenario": "Read a URL-encoded field through formData middleware.",
+      "expected": "red pear",
+      "actual": [
+        "red pear",
+        "red pear"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Cookie sessions",
+      "scenario": "Use a response cookie to re-open a cart, then compare a new visitor.",
+      "expected": "red pear/empty",
+      "actual": [
+        "red pear/empty",
+        "red pear/empty"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Request cookies",
+      "scenario": "Read a specific cookie alongside an unrelated one.",
+      "expected": "peach",
+      "actual": [
+        "peach",
+        "peach"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "web",
+      "name": "Cookie management",
+      "scenario": "Serialize an HTTP-only cookie then recover its value.",
+      "expected": "true:peach",
+      "actual": [
+        "true:peach",
+        "true:peach"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Cookie management",
+      "scenario": "Serialize an HTTP-only cookie then recover its value.",
+      "expected": "true:peach",
+      "actual": [
+        "true:peach",
+        "true:peach"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Signed cookies",
+      "scenario": "Serialize a signed value and parse it with the issuing cookie definition.",
+      "expected": "true:kiwi",
+      "actual": [
+        "true:kiwi",
+        "true:kiwi"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Multipart form parsing",
+      "scenario": "Submit a file and field as multipart form data and read both.",
+      "expected": "basket-9:fig",
+      "actual": [
+        "basket-9:fig",
+        "basket-9:fig"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Schema validation",
+      "scenario": "Parse an object with a valid name and one with a numeric name.",
+      "expected": "true/false",
+      "actual": [
+        "true/false",
+        "true/false"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Range requests",
+      "scenario": "Enable acceptRanges and read bytes two through five of a text file.",
+      "expected": "206:cdef",
+      "actual": [
+        "206:cdef",
+        "206:cdef"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "MIME sniffing protection",
+      "scenario": "Inspect file response nosniff header.",
+      "expected": "nosniff",
+      "actual": [
+        "nosniff",
+        "nosniff"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Cache validators",
+      "scenario": "Compare nonempty ETags across two reads of the same file.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Conditional GET",
+      "scenario": "Repeat a file request with its ETag.",
+      "expected": "304:0",
+      "actual": [
+        "304:0",
+        "304:0"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "web",
+      "name": "Server-side redirects",
+      "scenario": "Build a 303 response to a relative URL.",
+      "expected": "303:/fruit",
+      "actual": [
+        "303:/fruit",
+        "303:/fruit"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Server-side redirects",
+      "scenario": "Build a 303 response to a relative URL.",
+      "expected": "303:/fruit",
+      "actual": [
+        "303:/fruit",
+        "303:/fruit"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Compression negotiation",
+      "scenario": "Request gzip for a compressible response.",
+      "expected": "gzip",
+      "actual": [
+        "gzip",
+        "gzip"
+      ]
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Response compression",
+      "scenario": "Decode the compressed response and compare all 5,400 original bytes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Route parameters",
+      "scenario": "Resolve a nested item URL through the static route handler.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "server",
+      "name": "Route parameters",
+      "scenario": "Resolve a nested item URL through the static route handler.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Page data loading",
+      "scenario": "Read a response payload from the matched route loader.",
+      "expected": "PEAR",
+      "actual": [
+        "PEAR",
+        "PEAR"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "server",
+      "name": "Page data loading",
+      "scenario": "Read a response payload from the matched route loader.",
+      "expected": "PEAR",
+      "actual": [
+        "PEAR",
+        "PEAR"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Server rendering",
+      "scenario": "Render the loaded item with StaticRouterProvider.",
+      "expected": "<section>Shelf<strong>PEAR</strong></section>",
+      "actual": [
+        "<section>Shelf<strong>PEAR</strong></section>",
+        "<section>Shelf<strong>PEAR</strong></section>"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "server",
+      "name": "Server rendering",
+      "scenario": "Render the loaded item with StaticRouterProvider.",
+      "expected": "<section>Shelf<strong>PEAR</strong></section>",
+      "actual": [
+        "<section>Shelf<strong>PEAR</strong></section>",
+        "<section>Shelf<strong>PEAR</strong></section>"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Nested routes",
+      "scenario": "Render child content inside the parent outlet.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Server-side form submission",
+      "scenario": "Send an encoded POST to a nested route action.",
+      "expected": "7",
+      "actual": [
+        "7",
+        "7"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "server",
+      "name": "Server-side form submission",
+      "scenario": "Send an encoded POST to a nested route action.",
+      "expected": "7",
+      "actual": [
+        "7",
+        "7"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Server-side redirects",
+      "scenario": "Check the loader redirect status and target.",
+      "expected": "303:/shop/item/pear",
+      "actual": [
+        "303:/shop/item/pear",
+        "303:/shop/item/pear"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "server",
+      "name": "Server-side redirects",
+      "scenario": "Check the loader redirect status and target.",
+      "expected": "303:/shop/item/pear",
+      "actual": [
+        "303:/shop/item/pear",
+        "303:/shop/item/pear"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "API routes",
+      "scenario": "Dispatch a resource loader that has no page component.",
+      "expected": "23",
+      "actual": [
+        "23",
+        "23"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "server",
+      "name": "API routes",
+      "scenario": "Dispatch a resource loader that has no page component.",
+      "expected": "23",
+      "actual": [
+        "23",
+        "23"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Routing base path",
+      "scenario": "Navigate from a mounted in-memory app to a product.",
+      "expected": "/store/item/pear",
+      "actual": [
+        "/store/item/pear",
+        "/store/item/pear"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Cookie management",
+      "scenario": "Serialize a cookie with HTTP-only attributes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "server",
+      "name": "Cookie management",
+      "scenario": "Serialize a cookie with HTTP-only attributes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "server",
+      "name": "Request cookies",
+      "scenario": "Parse an incoming Cookie header with an unrelated field.",
+      "expected": "peach",
+      "actual": [
+        "peach",
+        "peach"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "server",
+      "name": "Signed cookies",
+      "scenario": "Issue and read a signed value through createCookie.",
+      "expected": "true:peach",
+      "actual": [
+        "true:peach",
+        "true:peach"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "server",
+      "name": "Cookie sessions",
+      "scenario": "Recover a cart through a Set-Cookie round trip.",
+      "expected": "kiwi",
+      "actual": [
+        "kiwi",
+        "kiwi"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Session management",
+      "scenario": "Compare a restored session with an unrelated empty one.",
+      "expected": "kiwi/empty",
+      "actual": [
+        "kiwi/empty",
+        "kiwi/empty"
+      ]
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "server",
+      "name": "Session management",
+      "scenario": "Compare a restored session with an unrelated empty one.",
+      "expected": "kiwi/empty",
+      "actual": [
+        "kiwi/empty",
+        "kiwi/empty"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "Application mounting",
+      "scenario": "Mount a child app at /shop and request its product.",
+      "expected": "apple",
+      "actual": [
+        "apple",
+        "apple"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "Route parameters",
+      "scenario": "Read the selected and a different product ID.",
+      "expected": "apple/pear",
+      "actual": [
+        "apple/pear",
+        "apple/pear"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "Route parameters",
+      "scenario": "Read the selected and a different product ID.",
+      "expected": "apple/pear",
+      "actual": [
+        "apple/pear",
+        "apple/pear"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "HTTP request testing",
+      "scenario": "Dispatch an unmatched path through app.handler without a listener.",
+      "expected": "404",
+      "actual": [
+        "404",
+        "404"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "Request middleware",
+      "scenario": "Check the response header added after ctx.next.",
+      "expected": "east",
+      "actual": [
+        "east",
+        "east"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "Request context",
+      "scenario": "Read the request-specific value sent from middleware to a child app.",
+      "expected": "east",
+      "actual": [
+        "east",
+        "east"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "Request context",
+      "scenario": "Read the request-specific value sent from middleware to a child app.",
+      "expected": "east",
+      "actual": [
+        "east",
+        "east"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "CORS",
+      "scenario": "Inspect the response to a request with an allowed origin.",
+      "expected": "http://localhost:4444",
+      "actual": [
+        "http://localhost:4444",
+        "http://localhost:4444"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "Query decoding",
+      "scenario": "Read a query containing a plus sign and space.",
+      "expected": "a+b jam",
+      "actual": [
+        "a+b jam",
+        "a+b jam"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "Custom status codes",
+      "scenario": "Set the status through ctx.json.",
+      "expected": "202",
+      "actual": [
+        "202",
+        "202"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "JSON request binding",
+      "scenario": "Parse a JSON POST through ctx.req.json.",
+      "expected": "plum",
+      "actual": [
+        "plum",
+        "plum"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "JSON response helper",
+      "scenario": "Verify that ctx.json sets a JSON content type.",
+      "expected": "application/json",
+      "actual": [
+        "application/json",
+        "application/json"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "Server-side redirects",
+      "scenario": "Return a redirect to the replacement product.",
+      "expected": "303:/shop/fruit/pear",
+      "actual": [
+        "303:/shop/fruit/pear",
+        "303:/shop/fruit/pear"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "Server-side redirects",
+      "scenario": "Return a redirect to the replacement product.",
+      "expected": "303:/shop/fruit/pear",
+      "actual": [
+        "303:/shop/fruit/pear",
+        "303:/shop/fruit/pear"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "Trailing slash redirects",
+      "scenario": "Remove the trailing slash and preserve the query.",
+      "expected": "/shop/fruit/apple?q=fig",
+      "actual": [
+        "/shop/fruit/apple?q=fig",
+        "/shop/fruit/apple?q=fig"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "URL-encoded forms",
+      "scenario": "Read an encoded order field through the request context.",
+      "expected": "red pear",
+      "actual": [
+        "red pear",
+        "red pear"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "Multipart form parsing",
+      "scenario": "Read a text field and file through ctx.req.formData.",
+      "expected": "jam:order-3",
+      "actual": [
+        "jam:order-3",
+        "jam:order-3"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "File uploads",
+      "scenario": "Read the bytes of an uploaded text file in the order handler.",
+      "expected": "order-3",
+      "actual": [
+        "order-3",
+        "order-3"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "File uploads",
+      "scenario": "Read the bytes of an uploaded text file in the order handler.",
+      "expected": "order-3",
+      "actual": [
+        "order-3",
+        "order-3"
+      ]
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "HEAD requests",
+      "scenario": "Use HEAD on a GET route and check status and body length.",
+      "expected": "202:0",
+      "actual": [
+        "202:0",
+        "202:0"
+      ]
+    }
+  ],
+  "github": {
+    "artifact": 18328392535,
+    "artifact_digest": "sha256:32225989eb55128917c2fc3eef6162b49ecc9f3a66f078660b7ddbfc0926a6f2",
+    "revision": "018933dc2c0fc0555ba78c6bef3dbdb70446c1c6",
+    "run": 52962446781,
+    "job": 163978353099
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "details_sha256": "6ac80dd0fccf6d87345f00ad94597c8b61df78e9f46728e15d5242e2c5906a8f",
+  "example": {
+    "axis": "fileSize",
+    "lines": 172,
+    "path": "Source/JavaScriptCore/interpreter/Interpreter.cpp",
+    "start": 1582,
+    "value": 1569
+  },
+  "github": {
+    "artifact": 18329883949,
+    "artifact_digest": "sha256:16dc5dbe1ae73123d2ff7f3182e5a2a0eef41dc5981340af351b0e344de5ddb9",
+    "job": 163989268284,
+    "revision": "ca33a669f4d48e4ab1b140b07e6b3e8694963602",
+    "run": 52965742767
+  },
+  "index_weight": 0,
+  "languages": {
+    "cpp": 7
+  },
+  "parsers": {
+    "srcML 1.2.0": 5,
+    "tree-sitter": 2
+  },
+  "practices": {
+    "Change log": "Tools/Scripts/webkitpy/style/checkers/changelog.py",
+    "Code owners": ".github/CODEOWNERS",
+    "Contribution guide": "JSTests/ChakraCore/CONTRIBUTING.md",
+    "Dependency lockfile": "Tools/IonGraph/bun.lock",
+    "Formatter configuration": ".clang-format",
+    "Licence file": "Tools/IonGraph/LICENSE",
+    "Linter configuration": "Tools/WebKitBot/.eslintrc",
+    "Readme": "ReadMe.md",
+    "Security policy": "Source/bmalloc/mimalloc/mimalloc/SECURITY.md",
+    "Test files": "LayoutTests/media/video-test.js"
+  },
+  "product": "javascriptcore",
+  "ranked": false,
+  "rejected": {},
+  "result": {
+    "axes": {
+      "branching": 84.7,
+      "duplication": 100.0,
+      "fileSize": 49.5,
+      "length": 89.4,
+      "nesting": 92.5,
+      "parameters": 95.4
+    },
+    "lines": 2551,
+    "reasons": [],
+    "routines": 146,
+    "score": 85.3
+  },
+  "skipped_headers": [],
+  "source": {
+    "paths": [
+      "Source/JavaScriptCore/interpreter"
+    ],
+    "repo": "WebKit/WebKit",
+    "revision": "cf5670cf41eb2b4c135d1fb4d6c62c3907c64fa9"
+  },
+  "summary": {
+    "bins": {
+      "branching": [
+        [
+          1,
+          295
+        ],
+        [
+          2,
+          182
+        ],
+        [
+          3,
+          297
+        ],
+        [
+          4,
+          93
+        ],
+        [
+          5,
+          283
+        ],
+        [
+          6,
+          109
+        ],
+        [
+          7,
+          27
+        ],
+        [
+          8,
+          282
+        ],
+        [
+          9,
+          228
+        ],
+        [
+          10,
+          121
+        ],
+        [
+          12,
+          127
+        ],
+        [
+          13,
+          69
+        ],
+        [
+          15,
+          39
+        ],
+        [
+          18,
+          46
+        ],
+        [
+          23,
+          61
+        ],
+        [
+          40,
+          292
+        ]
+      ],
+      "fileSize": [
+        [
+          53,
+          45
+        ],
+        [
+          54,
+          43
+        ],
+        [
+          109,
+          93
+        ],
+        [
+          331,
+          323
+        ],
+        [
+          349,
+          331
+        ],
+        [
+          541,
+          525
+        ],
+        [
+          1569,
+          1191
+        ]
+      ],
+      "length": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          21
+        ],
+        [
+          4,
+          44
+        ],
+        [
+          5,
+          65
+        ],
+        [
+          6,
+          72
+        ],
+        [
+          7,
+          21
+        ],
+        [
+          8,
+          56
+        ],
+        [
+          9,
+          63
+        ],
+        [
+          10,
+          110
+        ],
+        [
+          11,
+          22
+        ],
+        [
+          12,
+          60
+        ],
+        [
+          13,
+          78
+        ],
+        [
+          14,
+          56
+        ],
+        [
+          15,
+          30
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          17,
+          85
+        ],
+        [
+          19,
+          76
+        ],
+        [
+          20,
+          60
+        ],
+        [
+          21,
+          63
+        ],
+        [
+          22,
+          110
+        ],
+        [
+          23,
+          46
+        ],
+        [
+          24,
+          96
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          27,
+          108
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          32,
+          64
+        ],
+        [
+          34,
+          34
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          45,
+          90
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          48,
+          48
+        ],
+        [
+          50,
+          150
+        ],
+        [
+          54,
+          54
+        ],
+        [
+          55,
+          55
+        ],
+        [
+          61,
+          61
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          67,
+          67
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          172,
+          172
+        ]
+      ],
+      "nesting": [
+        [
+          0,
+          309
+        ],
+        [
+          1,
+          800
+        ],
+        [
+          2,
+          595
+        ],
+        [
+          3,
+          275
+        ],
+        [
+          4,
+          304
+        ],
+        [
+          5,
+          46
+        ],
+        [
+          6,
+          222
+        ]
+      ],
+      "parameters": [
+        [
+          0,
+          562
+        ],
+        [
+          1,
+          669
+        ],
+        [
+          2,
+          345
+        ],
+        [
+          3,
+          434
+        ],
+        [
+          4,
+          151
+        ],
+        [
+          5,
+          70
+        ],
+        [
+          6,
+          222
+        ],
+        [
+          7,
+          92
+        ],
+        [
+          8,
+          6
+        ]
+      ]
+    },
+    "duplicateLines": 0,
+    "eligible": 7,
+    "files": 7,
+    "routines": 146
+  },
+  "version": "structure-0.6"
+}

@@ -1,0 +1,930 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "clients",
+  "revision": "018933dc2c0fc0555ba78c6bef3dbdb70446c1c6",
+  "run": "52962446781",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:15:51.853862+00:00",
+  "rows": [
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "State management",
+      "scenario": "Change a signal and read a dependent computed value.",
+      "expected": "21/35",
+      "actual": [
+        "21/35",
+        "21/35"
+      ]
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Dependency injection",
+      "scenario": "Resolve a custom token from an Angular injection context.",
+      "expected": "west",
+      "actual": [
+        "west",
+        "west"
+      ]
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Form handling",
+      "scenario": "Patch two controls and inspect the grouped values.",
+      "expected": "pear:3",
+      "actual": [
+        "pear:3",
+        "pear:3"
+      ]
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Client-side validation",
+      "scenario": "Compare invalid blank form with valid completed form.",
+      "expected": "true/true",
+      "actual": [
+        "true/true",
+        "true/true"
+      ]
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Build CLI",
+      "scenario": "Build an application through ng build and read its browser entry.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Production bundling",
+      "scenario": "Inspect an optimised application bundle for the compiled component.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Custom output directory",
+      "scenario": "Check the configured store/browser folder for the generated index.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "TypeScript compilation",
+      "scenario": "Read the compiled class field in the bundle without its type annotation.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Asset fingerprints",
+      "scenario": "Verify a hashed JavaScript filename in the entry HTML.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Source maps",
+      "scenario": "Inspect the source map for the original TypeScript entry.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Subresource integrity",
+      "scenario": "Verify the generated script carries a SHA integrity attribute.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Asset pipeline",
+      "scenario": "Read the public text asset from its configured output path.",
+      "expected": "order-22",
+      "actual": [
+        "order-22",
+        "order-22"
+      ]
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Build CLI",
+      "scenario": "Build the site and inspect the index document.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "File-based pages",
+      "scenario": "Resolve a TSX file from src/pages as an independent HTML page.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Static HTML export",
+      "scenario": "Inspect the home and product documents without a server.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Static HTML export",
+      "scenario": "Inspect the home and product documents without a server.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Programmatic pages",
+      "scenario": "Create a special page in gatsby-node and render its page context.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Plugin API",
+      "scenario": "Use the createPages lifecycle hook to generate a named page.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Page data loading",
+      "scenario": "Render the title from a page GraphQL query.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Metadata generation",
+      "scenario": "Inspect the Head component output.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Custom error pages",
+      "scenario": "Build a customised 404 document.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Environment variables",
+      "scenario": "Read a prefixed environment variable from page code.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "TypeScript support",
+      "scenario": "Compile a typed string and use it in a TSX page.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "TypeScript support",
+      "scenario": "Compile a typed string and use it in a TSX page.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "CSS modules",
+      "scenario": "Verify a generated component class appears in the compiled stylesheet.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "CSS modules",
+      "scenario": "Verify a generated component class appears in the compiled stylesheet.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "tooling",
+      "name": "Build CLI",
+      "scenario": "Use vite build with the SolidStart plugin.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "tooling",
+      "name": "Vite integration",
+      "scenario": "Check both client assets and a runnable server entry.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "tooling",
+      "name": "Server-side build",
+      "scenario": "Execute the generated server entry against a local Request.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Server rendering",
+      "scenario": "Inspect server HTML for two different product names.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "Server rendering",
+      "scenario": "Inspect server HTML for two different product names.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "File-based pages",
+      "scenario": "Resolve the product page and the index page through FileRoutes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Path aliases",
+      "scenario": "Import the product label with the default tilde alias.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "tooling",
+      "name": "Path aliases",
+      "scenario": "Import the product label with the default tilde alias.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "CSS modules",
+      "scenario": "Find the generated heading class in the bundled CSS.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "tooling",
+      "name": "CSS modules",
+      "scenario": "Find the generated heading class in the bundled CSS.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Route parameters",
+      "scenario": "Use a bracketed page and API route to resolve two keys.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "Route parameters",
+      "scenario": "Use a bracketed page and API route to resolve two keys.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "Custom status codes",
+      "scenario": "Dispatch an API handler that returns a 202 status.",
+      "expected": "202",
+      "actual": [
+        "202",
+        "202"
+      ]
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "JSON response helper",
+      "scenario": "Read an API route’s Response.json media type.",
+      "expected": "application/json",
+      "actual": [
+        "application/json",
+        "application/json"
+      ]
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "Request cookies",
+      "scenario": "Read a cart cookie with the HTTP helper.",
+      "expected": "plum",
+      "actual": [
+        "plum",
+        "plum"
+      ]
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "Request middleware",
+      "scenario": "Inspect a header added after next.",
+      "expected": "east",
+      "actual": [
+        "east",
+        "east"
+      ]
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "Request context",
+      "scenario": "Read a request-specific value populated by middleware.",
+      "expected": "west",
+      "actual": [
+        "west",
+        "west"
+      ]
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "HEAD requests",
+      "scenario": "Dispatch HEAD to a GET-only API route.",
+      "expected": "202",
+      "actual": [
+        "202",
+        "202"
+      ]
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "tooling",
+      "name": "Route generation",
+      "scenario": "Generate the dynamic product entry in routeTree.gen.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "tooling",
+      "name": "Vite integration",
+      "scenario": "Build TanStack Start through its Vite plugin and inspect the generated browser assets.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "tooling",
+      "name": "Server-side build",
+      "scenario": "Invoke a generated server entry with a local request.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Server rendering",
+      "scenario": "Read two independently rendered product pages from the production handler.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "server",
+      "name": "Server rendering",
+      "scenario": "Read two independently rendered product pages from the production handler.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Nested routes",
+      "scenario": "Read root layout content and a child route together.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "File-based pages",
+      "scenario": "Resolve both index.tsx and a dynamic product route.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Page data loading",
+      "scenario": "Read a product name from useLoaderData.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Query parameter validation",
+      "scenario": "Parse a valid count and replace invalid input with a default.",
+      "expected": "307:/fruit/plum?count=1",
+      "actual": [
+        "307:/fruit/plum?count=1",
+        "307:/fruit/plum?count=1"
+      ]
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Metadata generation",
+      "scenario": "Read a dynamic title from the document head.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "CSS modules",
+      "scenario": "Match the locally scoped class to its stylesheet.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "tooling",
+      "name": "CSS modules",
+      "scenario": "Match the locally scoped class to its stylesheet.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Route parameters",
+      "scenario": "Use file route parameters in a product page and an API endpoint.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "server",
+      "name": "Route parameters",
+      "scenario": "Use file route parameters in a product page and an API endpoint.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "server",
+      "name": "Custom status codes",
+      "scenario": "Return an explicit API response status.",
+      "expected": "202",
+      "actual": [
+        "202",
+        "202"
+      ]
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "server",
+      "name": "JSON response helper",
+      "scenario": "Read the media type of a JSON endpoint.",
+      "expected": "application/json",
+      "actual": [
+        "application/json",
+        "application/json"
+      ]
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "server",
+      "name": "JSON request binding",
+      "scenario": "Parse JSON inside a file route POST handler.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ]
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "server",
+      "name": "Multipart form parsing",
+      "scenario": "Parse a multipart text field in an API handler.",
+      "expected": "plum",
+      "actual": [
+        "plum",
+        "plum"
+      ]
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Route parameters",
+      "scenario": "Read a dynamic parameter from the Qwik City request event.",
+      "expected": "kiwi",
+      "actual": [
+        "kiwi",
+        "kiwi"
+      ]
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Request middleware",
+      "scenario": "Set a response header in onRequest before onGet.",
+      "expected": "kiwi",
+      "actual": [
+        "kiwi",
+        "kiwi"
+      ]
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Request context",
+      "scenario": "Compare sharedMap values in requests with and without a region header.",
+      "expected": "west/local",
+      "actual": [
+        "west/local",
+        "west/local"
+      ]
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "JSON response helper",
+      "scenario": "Use event.json to return an object with the expected content type.",
+      "expected": "application/json:kiwi",
+      "actual": [
+        "application/json:kiwi",
+        "application/json:kiwi"
+      ]
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Custom status codes",
+      "scenario": "Return a nondefault JSON response status.",
+      "expected": "202",
+      "actual": [
+        "202",
+        "202"
+      ]
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Request cookies",
+      "scenario": "Read the cart value from the request event cookie API.",
+      "expected": "orange",
+      "actual": [
+        "orange",
+        "orange"
+      ]
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Query decoding",
+      "scenario": "Decode a query with a plus sign and a space.",
+      "expected": "a+b pie",
+      "actual": [
+        "a+b pie",
+        "a+b pie"
+      ]
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Environment variables",
+      "scenario": "Read a runtime variable through the request event adapter.",
+      "expected": "market",
+      "actual": [
+        "market",
+        "market"
+      ]
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Response headers",
+      "scenario": "Set a cache-control header through the event API.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Server-side redirects",
+      "scenario": "Follow the event redirect response up to its Location header.",
+      "expected": "303:/fruit/pear",
+      "actual": [
+        "303:/fruit/pear",
+        "303:/fruit/pear"
+      ]
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "HEAD requests",
+      "scenario": "Dispatch a HEAD request to an explicit onHead callback.",
+      "expected": "204:0",
+      "actual": [
+        "204:0",
+        "204:0"
+      ]
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "JSON request binding",
+      "scenario": "Parse JSON in a Qwik City endpoint.",
+      "expected": "fig",
+      "actual": [
+        "fig",
+        "fig"
+      ]
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "URL-encoded forms",
+      "scenario": "Parse encoded form fields through event.parseBody.",
+      "expected": "red pear",
+      "actual": [
+        "red pear",
+        "red pear"
+      ]
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Multipart form parsing",
+      "scenario": "Parse an uploaded file and a text field.",
+      "expected": "jam:item-7",
+      "actual": [
+        "jam:item-7",
+        "jam:item-7"
+      ]
+    }
+  ],
+  "github": {
+    "artifact": 18327923486,
+    "artifact_digest": "sha256:0f4c4797597c2d7660b1a259a889be30942618c42bfc8544ae0847ecf76dcc2e",
+    "revision": "018933dc2c0fc0555ba78c6bef3dbdb70446c1c6",
+    "run": 52962446781,
+    "job": 163978352684
+  }
+}

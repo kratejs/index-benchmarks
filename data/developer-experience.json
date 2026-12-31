@@ -88,11 +88,28 @@
     "summary": "One React Router 6.7 user saw an effect run again when its search-parameter setter changed identity. For filter-heavy pages, test browser history and count network calls while changing filters.",
     "sources": [
       {
+        "title": "State of React 2025 · framework results",
+        "url": "https://2025.stateofreact.com/en-US/libraries/back-end-infrastructure/#meta_frameworks_ratios"
+      },
+      {
+        "title": "State of React 2025 · experience and sentiment",
+        "url": "https://2025.stateofreact.com/en-US/libraries/#all_libraries"
+      },
+      {
+        "title": "Published survey counts · react_router",
+        "url": "https://2025.stateofreact.com/page-data/en-US/libraries/page-data.json"
+      },
+      {
+        "title": "State of React 2025 · survey method",
+        "url": "https://2025.stateofreact.com/en-US/about/"
+      },
+      {
         "title": "Search parameters and effects · #9991 (2023)",
         "url": "https://github.com/remix-run/react-router/issues/9991"
       }
     ],
-    "scope": "Individual report. No comparable survey rating found."
+    "scope": "739 of 894 React Router users who expressed an opinion reported a positive experience. Another 1,059 users gave no opinion. Remix was a separate choice. The survey combines React Router versions and modes. The percentage uses the survey’s published whole-number figure.",
+    "rating": "82% positive · State of React 2025"
   },
   "solidstart": {
     "summary": "A developer struggled to access Cloudflare bindings locally. The project later pointed to Cloudflare’s Vite plugin for SolidStart v2. If your app depends on edge storage, try the same read and write locally and in a preview deployment.",
@@ -160,6 +177,22 @@
     "summary": "Developers reported a flash of unstyled content with CSS Modules. One team traced its production case to CSS caching at the host. Compare a cold page load in production with local development before rewriting styles.",
     "sources": [
       {
+        "title": "State of JS 2026 · meta-frameworks",
+        "url": "https://2026.stateofjs.com/en-US/libraries/meta-frameworks/#meta_frameworks_ratios"
+      },
+      {
+        "title": "State of JS 2026 · experience and sentiment",
+        "url": "https://2026.stateofjs.com/en-US/libraries/#all_tools_experience"
+      },
+      {
+        "title": "Published survey counts · tanstack_start",
+        "url": "https://2026.stateofjs.com/page-data/en-US/libraries/page-data.json"
+      },
+      {
+        "title": "State of JS 2026 · survey method",
+        "url": "https://2026.stateofjs.com/en-US/about/"
+      },
+      {
         "title": "CSS Modules on first render · #3023 (2024)",
         "url": "https://github.com/TanStack/router/issues/3023"
       },
@@ -168,7 +201,8 @@
         "url": "https://2025.stateofjs.com/en-US/libraries/meta-frameworks/"
       }
     ],
-    "scope": "Developer discussion. State of JS 2025 lists Start in write-ins, which measure mentions only."
+    "scope": "217 of 240 TanStack Start users who expressed an opinion reported a positive experience. Another 119 users gave no opinion. This question names Start separately from TanStack Router and Query. The percentage uses the survey’s published whole-number figure.",
+    "rating": "90% positive · State of JS 2026"
   },
   "gatsby": {
     "summary": "An upgrade request flagged Gatsby 5.14’s React version constraint. The same thread later announced React 19 support in 5.16. Check the extensions your site depends on before deciding whether an older migration warning still matters.",
@@ -214,11 +248,28 @@
     "summary": "A contributor proposed combining cached output and Git changes to speed up incremental builds on CI. In a content-heavy project, compare a clean build against one that reuses output after deleting a page.",
     "sources": [
       {
+        "title": "State of JS 2023 · meta-framework experience",
+        "url": "https://2023.stateofjs.com/en-US/libraries/meta-frameworks/#meta_frameworks_experience"
+      },
+      {
+        "title": "State of JS 2023 · retention",
+        "url": "https://2023.stateofjs.com/en-US/libraries/meta-frameworks/#meta_frameworks_ratios"
+      },
+      {
+        "title": "Published survey counts · eleventy",
+        "url": "https://2023.stateofjs.com/page-data/en-US/libraries/page-data.json"
+      },
+      {
+        "title": "State of JS 2023 · survey method",
+        "url": "https://2023.stateofjs.com/en-US/about/"
+      },
+      {
         "title": "Incremental builds on CI · #2775 (2023)",
         "url": "https://github.com/11ty/buildawesome/issues/2775"
       }
     ],
-    "scope": "Eleventy 2.0 proposal in the renamed project tracker. No comparable rating found."
+    "scope": "In the published 2023 results, 686 of 1,165 Eleventy users said they would use it again. More recent editions count write-ins only. This describes the 2023 user sample. The percentage uses the survey’s published whole-number figure.",
+    "rating": "58% would use again · State of JS 2023"
   },
   "zola": {
     "summary": "A contributor wanted to publish content in formats beyond Markdown. If writers already use Pandoc, try moving a chapter with links and metadata through the full pipeline to see how much conversion you need.",

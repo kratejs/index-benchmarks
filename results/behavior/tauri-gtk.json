@@ -1,0 +1,161 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "tauri-gtk",
+  "revision": "6c7bac238880a1106e65d035f69c1b5c41ddf50c",
+  "run": "52966023993",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:41:01.386100+00:00",
+  "rows": [
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Linux packaging",
+      "version": "CLI 2.13.1",
+      "scenario": "Create a Debian package with the CLI bundler and inspect its executable and desktop entry. No installation.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Linux WebView integration",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. Load the embedded document in WebKitGTK and report a DOM calculation to a Rust command.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Display information",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. Verify the reported Xvfb monitor resolution is 1280×900.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Dark theme",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. Read the active GTK window theme and confirm the API returns a recognized light or dark variant.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Clipboard access",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. Write and read Unicode text through the Clipboard plugin on the virtual display.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Global shortcuts",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. Register a key combination, simulate it with xdotool, check the callback and remove the registration.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Single instance",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. Start the application again and check the first process receives the second launch argument.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Page zoom",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. Set 2× zoom and verify the document’s CSS viewport width halves.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Native menus",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. Attach an application menu, read back an updated item label and inspect the submenu and visibility.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Window management",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. Resize a GTK window and verify the reported inner width.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Window state restore",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. Persist the window size through the Window State plugin and verify the width on a fresh launch.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18330840788,
+    "artifact_digest": "sha256:49b963a4f8a9857f3f08d4d27d14ac5052a46aff6f14464e355a75185db271b6",
+    "revision": "6c7bac238880a1106e65d035f69c1b5c41ddf50c",
+    "run": 52966023993,
+    "job": 163990202071
+  }
+}

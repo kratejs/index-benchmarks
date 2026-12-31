@@ -1,0 +1,83 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "avalonia-extra",
+  "revision": "6c7bac238880a1106e65d035f69c1b5c41ddf50c",
+  "run": "52966023993",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:38:55.039391+00:00",
+  "rows": [
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Text input",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless. Replace selected text in a focused TextBox via key text input and inspect the result.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "IME composition",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless. Use the TextBox input method client to display uncommitted text, cancel the preedit and commit a character. No OS input method used.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Right-to-left layout",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless. Set a panel to right-to-left flow and check that the nested text control inherits the new direction.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Internationalization",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless. Load English and German ResX strings through .NET resources and verify the caption changes in an Avalonia control.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Application lifecycle",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless. Start a headless desktop application and verify its startup and exit events around an explicit shutdown.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18329229411,
+    "artifact_digest": "sha256:8be235f12f4ecad9f5177f93ac423c2e5aa04759526ee61e1c20b4ce182d500d",
+    "revision": "6c7bac238880a1106e65d035f69c1b5c41ddf50c",
+    "run": 52966023993,
+    "job": 163990201700
+  }
+}

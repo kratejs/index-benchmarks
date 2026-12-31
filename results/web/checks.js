@@ -1099,11 +1099,28 @@ const experienceData={
     "summary": "One React Router 6.7 user saw an effect run again when its search-parameter setter changed identity. For filter-heavy pages, test browser history and count network calls while changing filters.",
     "sources": [
       {
+        "title": "State of React 2025 · framework results",
+        "url": "https://2025.stateofreact.com/en-US/libraries/back-end-infrastructure/#meta_frameworks_ratios"
+      },
+      {
+        "title": "State of React 2025 · experience and sentiment",
+        "url": "https://2025.stateofreact.com/en-US/libraries/#all_libraries"
+      },
+      {
+        "title": "Published survey counts · react_router",
+        "url": "https://2025.stateofreact.com/page-data/en-US/libraries/page-data.json"
+      },
+      {
+        "title": "State of React 2025 · survey method",
+        "url": "https://2025.stateofreact.com/en-US/about/"
+      },
+      {
         "title": "Search parameters and effects · #9991 (2023)",
         "url": "https://github.com/remix-run/react-router/issues/9991"
       }
     ],
-    "scope": "Individual report. No comparable survey rating found."
+    "scope": "739 of 894 React Router users who expressed an opinion reported a positive experience. Another 1,059 users gave no opinion. Remix was a separate choice. The survey combines React Router versions and modes. The percentage uses the survey’s published whole-number figure.",
+    "rating": "82% positive · State of React 2025"
   },
   "solidstart": {
     "summary": "A developer struggled to access Cloudflare bindings locally. The project later pointed to Cloudflare’s Vite plugin for SolidStart v2. If your app depends on edge storage, try the same read and write locally and in a preview deployment.",
@@ -1171,6 +1188,22 @@ const experienceData={
     "summary": "Developers reported a flash of unstyled content with CSS Modules. One team traced its production case to CSS caching at the host. Compare a cold page load in production with local development before rewriting styles.",
     "sources": [
       {
+        "title": "State of JS 2026 · meta-frameworks",
+        "url": "https://2026.stateofjs.com/en-US/libraries/meta-frameworks/#meta_frameworks_ratios"
+      },
+      {
+        "title": "State of JS 2026 · experience and sentiment",
+        "url": "https://2026.stateofjs.com/en-US/libraries/#all_tools_experience"
+      },
+      {
+        "title": "Published survey counts · tanstack_start",
+        "url": "https://2026.stateofjs.com/page-data/en-US/libraries/page-data.json"
+      },
+      {
+        "title": "State of JS 2026 · survey method",
+        "url": "https://2026.stateofjs.com/en-US/about/"
+      },
+      {
         "title": "CSS Modules on first render · #3023 (2024)",
         "url": "https://github.com/TanStack/router/issues/3023"
       },
@@ -1179,7 +1212,8 @@ const experienceData={
         "url": "https://2025.stateofjs.com/en-US/libraries/meta-frameworks/"
       }
     ],
-    "scope": "Developer discussion. State of JS 2025 lists Start in write-ins, which measure mentions only."
+    "scope": "217 of 240 TanStack Start users who expressed an opinion reported a positive experience. Another 119 users gave no opinion. This question names Start separately from TanStack Router and Query. The percentage uses the survey’s published whole-number figure.",
+    "rating": "90% positive · State of JS 2026"
   },
   "gatsby": {
     "summary": "An upgrade request flagged Gatsby 5.14’s React version constraint. The same thread later announced React 19 support in 5.16. Check the extensions your site depends on before deciding whether an older migration warning still matters.",
@@ -1225,11 +1259,28 @@ const experienceData={
     "summary": "A contributor proposed combining cached output and Git changes to speed up incremental builds on CI. In a content-heavy project, compare a clean build against one that reuses output after deleting a page.",
     "sources": [
       {
+        "title": "State of JS 2023 · meta-framework experience",
+        "url": "https://2023.stateofjs.com/en-US/libraries/meta-frameworks/#meta_frameworks_experience"
+      },
+      {
+        "title": "State of JS 2023 · retention",
+        "url": "https://2023.stateofjs.com/en-US/libraries/meta-frameworks/#meta_frameworks_ratios"
+      },
+      {
+        "title": "Published survey counts · eleventy",
+        "url": "https://2023.stateofjs.com/page-data/en-US/libraries/page-data.json"
+      },
+      {
+        "title": "State of JS 2023 · survey method",
+        "url": "https://2023.stateofjs.com/en-US/about/"
+      },
+      {
         "title": "Incremental builds on CI · #2775 (2023)",
         "url": "https://github.com/11ty/buildawesome/issues/2775"
       }
     ],
-    "scope": "Eleventy 2.0 proposal in the renamed project tracker. No comparable rating found."
+    "scope": "In the published 2023 results, 686 of 1,165 Eleventy users said they would use it again. More recent editions count write-ins only. This describes the 2023 user sample. The percentage uses the survey’s published whole-number figure.",
+    "rating": "58% would use again · State of JS 2023"
   },
   "zola": {
     "summary": "A contributor wanted to publish content in formats beyond Markdown. If writers already use Pandoc, try moving a chapter with links and metadata through the full pipeline to see how much conversion you need.",
@@ -1640,6 +1691,9 @@ const qualityReadings={
       "eligible": 85,
       "parsed": 85
     },
+    "parsers": {
+      "tree-sitter": 85
+    },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
       "Change log": "CHANGES.md",
@@ -1668,7 +1722,8 @@ const qualityReadings={
       ],
       "repo": "actix/actix-web",
       "revision": "abda0a5bf7b0bd49de6bb01a9016584fa11e9876"
-    }
+    },
+    "version": "structure-0.6"
   },
   "angular": {
     "example": {
@@ -1680,7 +1735,11 @@ const qualityReadings={
     },
     "files": {
       "eligible": 409,
-      "parsed": 408
+      "parsed": 409
+    },
+    "parsers": {
+      "TypeScript 6.0.3": 1,
+      "tree-sitter": 408
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -1695,16 +1754,16 @@ const qualityReadings={
     },
     "result": {
       "axes": {
-        "branching": 92.6,
+        "branching": 92.7,
         "duplication": 100.0,
-        "fileSize": 93.0,
+        "fileSize": 93.1,
         "length": 94.4,
         "nesting": 94.4,
-        "parameters": 93.7
+        "parameters": 93.8
       },
-      "lines": 32733,
+      "lines": 32904,
       "reasons": [],
-      "routines": 2817,
+      "routines": 2849,
       "score": 94.7
     },
     "source": {
@@ -1713,7 +1772,8 @@ const qualityReadings={
       ],
       "repo": "angular/angular",
       "revision": "219dac6cdd33f8e1846876c9e7e142cdfbe21a61"
-    }
+    },
+    "version": "structure-0.6"
   },
   "astro": {
     "example": {
@@ -1725,7 +1785,11 @@ const qualityReadings={
     },
     "files": {
       "eligible": 626,
-      "parsed": 623
+      "parsed": 626
+    },
+    "parsers": {
+      "TypeScript 6.0.3": 3,
+      "tree-sitter": 623
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -1745,12 +1809,12 @@ const qualityReadings={
         "duplication": 99.5,
         "fileSize": 90.6,
         "length": 89.6,
-        "nesting": 96.7,
+        "nesting": 96.8,
         "parameters": 99.0
       },
-      "lines": 44829,
+      "lines": 44869,
       "reasons": [],
-      "routines": 3923,
+      "routines": 3924,
       "score": 94.0
     },
     "source": {
@@ -1759,7 +1823,8 @@ const qualityReadings={
       ],
       "repo": "withastro/astro",
       "revision": "08d50a29ff9723f6b814a09adb1f26b8a65b158f"
-    }
+    },
+    "version": "structure-0.6"
   },
   "avalonia": {
     "example": {
@@ -1772,6 +1837,9 @@ const qualityReadings={
     "files": {
       "eligible": 546,
       "parsed": 546
+    },
+    "parsers": {
+      "tree-sitter": 546
     },
     "practices": {
       "CI configuration": ".github/workflows/build.yml",
@@ -1803,7 +1871,8 @@ const qualityReadings={
       ],
       "repo": "AvaloniaUI/Avalonia",
       "revision": "8fda205ba2bb5e90534eebf3594d90560b14fae4"
-    }
+    },
+    "version": "structure-0.6"
   },
   "axum": {
     "example": {
@@ -1816,6 +1885,9 @@ const qualityReadings={
     "files": {
       "eligible": 49,
       "parsed": 49
+    },
+    "parsers": {
+      "tree-sitter": 49
     },
     "practices": {
       "CI configuration": ".github/workflows/CI.yml",
@@ -1846,7 +1918,8 @@ const qualityReadings={
       ],
       "repo": "tokio-rs/axum",
       "revision": "133278535090f868058bdc2969e74d63a00fd161"
-    }
+    },
+    "version": "structure-0.6"
   },
   "boa": {
     "example": {
@@ -1859,6 +1932,9 @@ const qualityReadings={
     "files": {
       "eligible": 343,
       "parsed": 343
+    },
+    "parsers": {
+      "tree-sitter": 343
     },
     "practices": {
       "CI configuration": ".github/workflows/rust.yml",
@@ -1892,13 +1968,24 @@ const qualityReadings={
       ],
       "repo": "boa-dev/boa",
       "revision": "868f9dd6fef18ae558cbe19296c9451a629092a8"
-    }
+    },
+    "version": "structure-0.6"
   },
   "bun": {
-    "example": null,
+    "example": {
+      "axis": "fileSize",
+      "lines": 1090,
+      "path": "src/runtime/api/bun/js_bun_spawn_bindings.rs",
+      "start": 318,
+      "value": 1551
+    },
     "files": {
       "eligible": 81,
-      "parsed": 70
+      "parsed": 81
+    },
+    "parsers": {
+      "tree-sitter": 70,
+      "tree-sitter with rust syntax adapter": 11
     },
     "practices": {
       "CI configuration": ".github/workflows/lint.yml",
@@ -1915,19 +2002,17 @@ const qualityReadings={
     },
     "result": {
       "axes": {
-        "branching": 78.7,
+        "branching": 78.9,
         "duplication": 100.0,
-        "fileSize": 34.1,
-        "length": 79.9,
-        "nesting": 91.5,
-        "parameters": 97.6
+        "fileSize": 31.2,
+        "length": 79.8,
+        "nesting": 91.4,
+        "parameters": 97.9
       },
-      "lines": 20824,
-      "reasons": [
-        "Fewer than 95% of eligible files parsed"
-      ],
-      "routines": 1617,
-      "score": null
+      "lines": 27156,
+      "reasons": [],
+      "routines": 2110,
+      "score": 79.9
     },
     "source": {
       "paths": [
@@ -1935,7 +2020,8 @@ const qualityReadings={
       ],
       "repo": "oven-sh/bun",
       "revision": "eb0b80c9f7029945e9587a05bdaf62cca6cfbf98"
-    }
+    },
+    "version": "structure-0.6"
   },
   "deno": {
     "example": {
@@ -1947,7 +2033,11 @@ const qualityReadings={
     },
     "files": {
       "eligible": 76,
-      "parsed": 75
+      "parsed": 76
+    },
+    "parsers": {
+      "tree-sitter": 75,
+      "tree-sitter with rust syntax adapter": 1
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.generated.yml",
@@ -1962,17 +2052,17 @@ const qualityReadings={
     },
     "result": {
       "axes": {
-        "branching": 86.8,
+        "branching": 87.0,
         "duplication": 99.9,
-        "fileSize": 36.4,
-        "length": 79.2,
-        "nesting": 93.9,
-        "parameters": 96.7
+        "fileSize": 36.9,
+        "length": 79.4,
+        "nesting": 94.0,
+        "parameters": 96.8
       },
-      "lines": 32011,
+      "lines": 32392,
       "reasons": [],
-      "routines": 2492,
-      "score": 82.1
+      "routines": 2552,
+      "score": 82.3
     },
     "source": {
       "paths": [
@@ -1980,13 +2070,24 @@ const qualityReadings={
       ],
       "repo": "denoland/deno",
       "revision": "c47fc1c0d453d6b077002749dcbf7e1d988b6139"
-    }
+    },
+    "version": "structure-0.6"
   },
   "electron": {
-    "example": null,
+    "example": {
+      "axis": "fileSize",
+      "lines": 185,
+      "path": "shell/browser/api/electron_api_web_contents.cc",
+      "start": 6660,
+      "value": 5782
+    },
     "files": {
       "eligible": 62,
-      "parsed": 25
+      "parsed": 62
+    },
+    "parsers": {
+      "srcML 1.2.0": 37,
+      "tree-sitter": 25
     },
     "practices": {
       "CI configuration": ".github/workflows/build.yml",
@@ -2002,19 +2103,17 @@ const qualityReadings={
     },
     "result": {
       "axes": {
-        "branching": 96.3,
+        "branching": 95.8,
         "duplication": 100.0,
-        "fileSize": 86.8,
-        "length": 96.0,
-        "nesting": 99.8,
-        "parameters": 99.0
+        "fileSize": 51.9,
+        "length": 93.4,
+        "nesting": 99.3,
+        "parameters": 98.3
       },
-      "lines": 4800,
-      "reasons": [
-        "Fewer than 95% of eligible files parsed"
-      ],
-      "routines": 460,
-      "score": null
+      "lines": 23119,
+      "reasons": [],
+      "routines": 2104,
+      "score": 89.8
     },
     "source": {
       "paths": [
@@ -2022,7 +2121,8 @@ const qualityReadings={
       ],
       "repo": "electron/electron",
       "revision": "54b8578b4db6f629df14f2ee884235863ef710c8"
-    }
+    },
+    "version": "structure-0.6"
   },
   "eleventy": {
     "example": {
@@ -2035,6 +2135,9 @@ const qualityReadings={
     "files": {
       "eligible": 173,
       "parsed": 173
+    },
+    "parsers": {
+      "tree-sitter": 173
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -2067,13 +2170,24 @@ const qualityReadings={
       ],
       "repo": "11ty/buildawesome",
       "revision": "bf162512231ba72507d4bc23c77dbe04225af98f"
-    }
+    },
+    "version": "structure-0.6"
   },
   "elysia": {
-    "example": null,
+    "example": {
+      "axis": "fileSize",
+      "lines": 1274,
+      "path": "src/compose.ts",
+      "start": 531,
+      "value": 2216
+    },
     "files": {
       "eligible": 40,
-      "parsed": 33
+      "parsed": 40
+    },
+    "parsers": {
+      "TypeScript 6.0.3": 7,
+      "tree-sitter": 33
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -2089,19 +2203,17 @@ const qualityReadings={
     },
     "result": {
       "axes": {
-        "branching": 57.9,
-        "duplication": 98.8,
-        "fileSize": 48.9,
-        "length": 67.3,
-        "nesting": 77.8,
-        "parameters": 99.6
+        "branching": 62.2,
+        "duplication": 99.1,
+        "fileSize": 38.2,
+        "length": 67.6,
+        "nesting": 82.3,
+        "parameters": 99.3
       },
-      "lines": 10436,
-      "reasons": [
-        "Fewer than 95% of eligible files parsed"
-      ],
-      "routines": 646,
-      "score": null
+      "lines": 14623,
+      "reasons": [],
+      "routines": 832,
+      "score": 74.8
     },
     "source": {
       "paths": [
@@ -2109,7 +2221,8 @@ const qualityReadings={
       ],
       "repo": "elysiajs/elysia",
       "revision": "80f63b9ec0d32f5ba85b2ec15c840347073e2dcd"
-    }
+    },
+    "version": "structure-0.6"
   },
   "express": {
     "example": {
@@ -2122,6 +2235,9 @@ const qualityReadings={
     "files": {
       "eligible": 6,
       "parsed": 6
+    },
+    "parsers": {
+      "tree-sitter": 6
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -2151,7 +2267,8 @@ const qualityReadings={
       ],
       "repo": "expressjs/express",
       "revision": "2b40687138943154feb41dbf378b3c795db54c72"
-    }
+    },
+    "version": "structure-0.6"
   },
   "fastify": {
     "example": {
@@ -2164,6 +2281,9 @@ const qualityReadings={
     "files": {
       "eligible": 31,
       "parsed": 31
+    },
+    "parsers": {
+      "tree-sitter": 31
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -2196,7 +2316,8 @@ const qualityReadings={
       ],
       "repo": "fastify/fastify",
       "revision": "cacaf30e2d2b7e476baa06760ccf9aea4cd1d49a"
-    }
+    },
+    "version": "structure-0.6"
   },
   "flutter": {
     "example": {
@@ -2208,7 +2329,11 @@ const qualityReadings={
     },
     "files": {
       "eligible": 185,
-      "parsed": 184
+      "parsed": 185
+    },
+    "parsers": {
+      "tree-sitter": 184,
+      "tree-sitter with dart syntax adapter": 1
     },
     "practices": {
       "CI configuration": ".github/workflows/lock.yaml",
@@ -2227,15 +2352,15 @@ const qualityReadings={
       "axes": {
         "branching": 98.5,
         "duplication": 99.1,
-        "fileSize": 41.3,
-        "length": 96.2,
+        "fileSize": 40.2,
+        "length": 96.3,
         "nesting": 99.0,
         "parameters": 99.7
       },
-      "lines": 58414,
+      "lines": 59987,
       "reasons": [],
-      "routines": 7242,
-      "score": 89.0
+      "routines": 7468,
+      "score": 88.8
     },
     "source": {
       "paths": [
@@ -2243,7 +2368,8 @@ const qualityReadings={
       ],
       "repo": "flutter/flutter",
       "revision": "ce3a8f02b1a8ab9c7ab2612ca7d5159069638274"
-    }
+    },
+    "version": "structure-0.6"
   },
   "fresh": {
     "example": {
@@ -2256,6 +2382,9 @@ const qualityReadings={
     "files": {
       "eligible": 57,
       "parsed": 57
+    },
+    "parsers": {
+      "tree-sitter": 57
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -2284,7 +2413,8 @@ const qualityReadings={
       ],
       "repo": "freshframework/fresh",
       "revision": "86d6cdeb331a719cf8b1c85bf5e43c8ffa889b3b"
-    }
+    },
+    "version": "structure-0.6"
   },
   "gatsby": {
     "example": {
@@ -2296,7 +2426,12 @@ const qualityReadings={
     },
     "files": {
       "eligible": 374,
-      "parsed": 367
+      "parsed": 374
+    },
+    "parsers": {
+      "Babel Flow 7.28.5": 6,
+      "TypeScript 6.0.3": 1,
+      "tree-sitter": 367
     },
     "practices": {
       "CI configuration": ".circleci/config.yml",
@@ -2313,17 +2448,17 @@ const qualityReadings={
     },
     "result": {
       "axes": {
-        "branching": 89.7,
+        "branching": 89.2,
         "duplication": 99.9,
-        "fileSize": 88.6,
-        "length": 84.8,
-        "nesting": 97.5,
-        "parameters": 99.5
+        "fileSize": 86.8,
+        "length": 84.4,
+        "nesting": 97.1,
+        "parameters": 99.2
       },
-      "lines": 33257,
+      "lines": 36450,
       "reasons": [],
-      "routines": 2404,
-      "score": 93.3
+      "routines": 2612,
+      "score": 92.8
     },
     "source": {
       "paths": [
@@ -2331,7 +2466,8 @@ const qualityReadings={
       ],
       "repo": "gatsbyjs/gatsby",
       "revision": "ba357101b49167365f814ce3914c617dab43c0b0"
-    }
+    },
+    "version": "structure-0.6"
   },
   "gin": {
     "example": {
@@ -2344,6 +2480,9 @@ const qualityReadings={
     "files": {
       "eligible": 58,
       "parsed": 58
+    },
+    "parsers": {
+      "tree-sitter": 58
     },
     "practices": {
       "CI configuration": ".github/workflows/gin.yml",
@@ -2375,13 +2514,24 @@ const qualityReadings={
       ],
       "repo": "gin-gonic/gin",
       "revision": "83c3daf63456e7c05774e27678c345cad2f11a8d"
-    }
+    },
+    "version": "structure-0.6"
   },
   "go-net-http": {
-    "example": null,
+    "example": {
+      "axis": "fileSize",
+      "lines": 237,
+      "path": "src/net/http/transport.go",
+      "start": 1278,
+      "value": 1827
+    },
     "files": {
       "eligible": 95,
-      "parsed": 89
+      "parsed": 95
+    },
+    "parsers": {
+      "tree-sitter": 89,
+      "tree-sitter with go syntax adapter": 6
     },
     "practices": {
       "Contribution guide": "CONTRIBUTING.md",
@@ -2393,19 +2543,17 @@ const qualityReadings={
     },
     "result": {
       "axes": {
-        "branching": 82.7,
-        "duplication": 100.0,
-        "fileSize": 65.9,
-        "length": 87.4,
-        "nesting": 96.2,
+        "branching": 82.6,
+        "duplication": 99.9,
+        "fileSize": 52.2,
+        "length": 87.9,
+        "nesting": 96.5,
         "parameters": 99.8
       },
-      "lines": 17193,
-      "reasons": [
-        "Fewer than 95% of eligible files parsed"
-      ],
-      "routines": 1310,
-      "score": null
+      "lines": 24025,
+      "reasons": [],
+      "routines": 1843,
+      "score": 86.5
     },
     "source": {
       "paths": [
@@ -2413,13 +2561,24 @@ const qualityReadings={
       ],
       "repo": "golang/go",
       "revision": "b51e97ec82b330e7e006e7bb08d73aac56bcda35"
-    }
+    },
+    "version": "structure-0.6"
   },
   "hermes": {
-    "example": null,
+    "example": {
+      "axis": "fileSize",
+      "lines": 2621,
+      "path": "lib/VM/Interpreter.cpp",
+      "start": 503,
+      "value": 3004
+    },
     "files": {
       "eligible": 173,
-      "parsed": 101
+      "parsed": 173
+    },
+    "parsers": {
+      "srcML 1.2.0": 72,
+      "tree-sitter": 101
     },
     "practices": {
       "CI configuration": ".circleci/config.yml",
@@ -2434,19 +2593,17 @@ const qualityReadings={
     },
     "result": {
       "axes": {
-        "branching": 87.8,
-        "duplication": 98.9,
-        "fileSize": 46.5,
-        "length": 82.7,
-        "nesting": 96.6,
-        "parameters": 97.3
+        "branching": 83.3,
+        "duplication": 99.0,
+        "fileSize": 35.6,
+        "length": 79.1,
+        "nesting": 95.6,
+        "parameters": 95.9
       },
-      "lines": 30677,
-      "reasons": [
-        "Fewer than 95% of eligible files parsed"
-      ],
-      "routines": 1434,
-      "score": null
+      "lines": 83899,
+      "reasons": [],
+      "routines": 3818,
+      "score": 81.4
     },
     "source": {
       "paths": [
@@ -2454,13 +2611,24 @@ const qualityReadings={
       ],
       "repo": "meta/hermes",
       "revision": "0eb9b94e72438fa29e298f1756b96e38cfa3e033"
-    }
+    },
+    "version": "structure-0.6"
   },
   "hono": {
-    "example": null,
+    "example": {
+      "axis": "branching",
+      "lines": 192,
+      "path": "src/jsx/dom/render.ts",
+      "start": 622,
+      "value": 81
+    },
     "files": {
       "eligible": 157,
-      "parsed": 147
+      "parsed": 157
+    },
+    "parsers": {
+      "TypeScript 6.0.3": 10,
+      "tree-sitter": 147
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -2473,19 +2641,17 @@ const qualityReadings={
     },
     "result": {
       "axes": {
-        "branching": 83.5,
+        "branching": 84.5,
         "duplication": 99.7,
-        "fileSize": 95.1,
-        "length": 91.3,
-        "nesting": 89.3,
-        "parameters": 99.4
+        "fileSize": 95.3,
+        "length": 91.9,
+        "nesting": 90.1,
+        "parameters": 99.5
       },
-      "lines": 11083,
-      "reasons": [
-        "Fewer than 95% of eligible files parsed"
-      ],
-      "routines": 1033,
-      "score": null
+      "lines": 12121,
+      "reasons": [],
+      "routines": 1182,
+      "score": 93.5
     },
     "source": {
       "paths": [
@@ -2493,7 +2659,8 @@ const qualityReadings={
       ],
       "repo": "honojs/hono",
       "revision": "62afa2ad9d617db720ba97a1bec20aa75116f615"
-    }
+    },
+    "version": "structure-0.6"
   },
   "hugo": {
     "example": {
@@ -2506,6 +2673,9 @@ const qualityReadings={
     "files": {
       "eligible": 54,
       "parsed": 54
+    },
+    "parsers": {
+      "tree-sitter": 54
     },
     "practices": {
       "CI configuration": ".circleci/config.yml",
@@ -2538,13 +2708,24 @@ const qualityReadings={
       ],
       "repo": "gohugoio/hugo",
       "revision": "08b75b5314234636773036d8273404e20b5fc515"
-    }
+    },
+    "version": "structure-0.6"
   },
   "javascriptcore": {
-    "example": null,
+    "example": {
+      "axis": "fileSize",
+      "lines": 172,
+      "path": "Source/JavaScriptCore/interpreter/Interpreter.cpp",
+      "start": 1582,
+      "value": 1569
+    },
     "files": {
       "eligible": 7,
-      "parsed": 2
+      "parsed": 7
+    },
+    "parsers": {
+      "srcML 1.2.0": 5,
+      "tree-sitter": 2
     },
     "practices": {
       "Change log": "Tools/Scripts/webkitpy/style/checkers/changelog.py",
@@ -2560,20 +2741,17 @@ const qualityReadings={
     },
     "result": {
       "axes": {
-        "branching": 100.0,
+        "branching": 84.7,
         "duplication": 100.0,
-        "fileSize": 100.0,
-        "length": 100.0,
-        "nesting": 100.0,
-        "parameters": 100.0
+        "fileSize": 49.5,
+        "length": 89.4,
+        "nesting": 92.5,
+        "parameters": 95.4
       },
-      "lines": 88,
-      "reasons": [
-        "Fewer than 95% of eligible files parsed",
-        "Fewer than 20 routines"
-      ],
-      "routines": 8,
-      "score": null
+      "lines": 2551,
+      "reasons": [],
+      "routines": 146,
+      "score": 85.3
     },
     "source": {
       "paths": [
@@ -2581,13 +2759,24 @@ const qualityReadings={
       ],
       "repo": "WebKit/WebKit",
       "revision": "cf5670cf41eb2b4c135d1fb4d6c62c3907c64fa9"
-    }
+    },
+    "version": "structure-0.6"
   },
   "jerryscript": {
-    "example": null,
+    "example": {
+      "axis": "fileSize",
+      "lines": 721,
+      "path": "jerry-core/ecma/operations/ecma-regexp-object.c",
+      "start": 531,
+      "value": 2258
+    },
     "files": {
       "eligible": 160,
-      "parsed": 115
+      "parsed": 160
+    },
+    "parsers": {
+      "srcML 1.2.0": 45,
+      "tree-sitter": 115
     },
     "practices": {
       "CI configuration": ".github/workflows/gh-actions.yml",
@@ -2599,19 +2788,17 @@ const qualityReadings={
     },
     "result": {
       "axes": {
-        "branching": 77.1,
+        "branching": 73.5,
         "duplication": 100.0,
-        "fileSize": 57.2,
+        "fileSize": 45.4,
         "length": 67.5,
-        "nesting": 92.2,
-        "parameters": 98.9
+        "nesting": 92.9,
+        "parameters": 99.0
       },
-      "lines": 15330,
-      "reasons": [
-        "Fewer than 95% of eligible files parsed"
-      ],
-      "routines": 408,
-      "score": null
+      "lines": 43205,
+      "reasons": [],
+      "routines": 1275,
+      "score": 79.7
     },
     "source": {
       "paths": [
@@ -2619,7 +2806,8 @@ const qualityReadings={
       ],
       "repo": "jerryscript-project/jerryscript",
       "revision": "b7069350c2e52e7dc721dfb75f067147bd79b39b"
-    }
+    },
+    "version": "structure-0.6"
   },
   "krate": {
     "example": {
@@ -2632,6 +2820,9 @@ const qualityReadings={
     "files": {
       "eligible": 102,
       "parsed": 102
+    },
+    "parsers": {
+      "tree-sitter": 102
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -2664,7 +2855,8 @@ const qualityReadings={
       ],
       "repo": "kratejs/krate",
       "revision": "0a95ddee803a9542bea693cb51b26a74e224fd1f"
-    }
+    },
+    "version": "structure-0.6"
   },
   "krate-native-cpu": {
     "example": {
@@ -2677,6 +2869,9 @@ const qualityReadings={
     "files": {
       "eligible": 21,
       "parsed": 21
+    },
+    "parsers": {
+      "tree-sitter": 21
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -2709,7 +2904,8 @@ const qualityReadings={
       ],
       "repo": "kratejs/krate",
       "revision": "63d9ea1117201055b5e7b4374b80e627dddd43f1"
-    }
+    },
+    "version": "structure-0.6"
   },
   "krate-native-gpui": {
     "example": {
@@ -2722,6 +2918,9 @@ const qualityReadings={
     "files": {
       "eligible": 1,
       "parsed": 1
+    },
+    "parsers": {
+      "tree-sitter": 1
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -2753,7 +2952,8 @@ const qualityReadings={
       ],
       "repo": "kratejs/krate",
       "revision": "63d9ea1117201055b5e7b4374b80e627dddd43f1"
-    }
+    },
+    "version": "structure-0.6"
   },
   "krate-webview": {
     "example": {
@@ -2766,6 +2966,9 @@ const qualityReadings={
     "files": {
       "eligible": 2,
       "parsed": 2
+    },
+    "parsers": {
+      "tree-sitter": 2
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -2798,19 +3001,24 @@ const qualityReadings={
       ],
       "repo": "kratejs/krate",
       "revision": "63d9ea1117201055b5e7b4374b80e627dddd43f1"
-    }
+    },
+    "version": "structure-0.6"
   },
   "next-js": {
     "example": {
       "axis": "fileSize",
-      "lines": 1462,
-      "path": "packages/next/src/lib/metadata/metadata-elements.tsx",
-      "start": 83,
-      "value": 1528
+      "lines": 1683,
+      "path": "packages/next/src/build/webpack-config.ts",
+      "start": 332,
+      "value": 2528
     },
     "files": {
       "eligible": 1672,
-      "parsed": 1658
+      "parsed": 1672
+    },
+    "parsers": {
+      "TypeScript 6.0.3": 14,
+      "tree-sitter": 1658
     },
     "practices": {
       "CI configuration": ".github/workflows/triage.yml",
@@ -2825,17 +3033,17 @@ const qualityReadings={
     },
     "result": {
       "axes": {
-        "branching": 75.1,
+        "branching": 73.8,
         "duplication": 99.8,
-        "fileSize": 62.9,
-        "length": 73.6,
-        "nesting": 91.6,
-        "parameters": 95.1
+        "fileSize": 60.8,
+        "length": 72.3,
+        "nesting": 91.3,
+        "parameters": 95.2
       },
-      "lines": 196182,
+      "lines": 206090,
       "reasons": [],
-      "routines": 11649,
-      "score": 83.0
+      "routines": 12061,
+      "score": 82.2
     },
     "source": {
       "paths": [
@@ -2843,7 +3051,8 @@ const qualityReadings={
       ],
       "repo": "vercel/next.js",
       "revision": "441c61fb0d5a8179c67e7ba96c3c0ec077e6f748"
-    }
+    },
+    "version": "structure-0.6"
   },
   "node-js": {
     "example": {
@@ -2856,6 +3065,9 @@ const qualityReadings={
     "files": {
       "eligible": 421,
       "parsed": 421
+    },
+    "parsers": {
+      "tree-sitter": 421
     },
     "practices": {
       "CI configuration": ".github/workflows/doc.yml",
@@ -2890,7 +3102,8 @@ const qualityReadings={
       ],
       "repo": "nodejs/node",
       "revision": "3131ab4239a980cfe0f7993cdda9185f78b2cb51"
-    }
+    },
+    "version": "structure-0.6"
   },
   "nuxt": {
     "example": {
@@ -2902,7 +3115,11 @@ const qualityReadings={
     },
     "files": {
       "eligible": 368,
-      "parsed": 363
+      "parsed": 368
+    },
+    "parsers": {
+      "TypeScript 6.0.3": 5,
+      "tree-sitter": 363
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -2918,17 +3135,17 @@ const qualityReadings={
     },
     "result": {
       "axes": {
-        "branching": 85.9,
+        "branching": 85.7,
         "duplication": 100.0,
-        "fileSize": 90.2,
-        "length": 93.4,
-        "nesting": 96.9,
+        "fileSize": 88.0,
+        "length": 93.0,
+        "nesting": 97.0,
         "parameters": 99.4
       },
-      "lines": 35377,
+      "lines": 37359,
       "reasons": [],
-      "routines": 4457,
-      "score": 94.3
+      "routines": 4667,
+      "score": 93.8
     },
     "source": {
       "paths": [
@@ -2936,7 +3153,8 @@ const qualityReadings={
       ],
       "repo": "nuxt/nuxt",
       "revision": "96cbd2c2939abc276c50c6b531f0db2b853df40a"
-    }
+    },
+    "version": "structure-0.6"
   },
   "opon": {
     "example": {
@@ -2949,6 +3167,9 @@ const qualityReadings={
     "files": {
       "eligible": 124,
       "parsed": 124
+    },
+    "parsers": {
+      "tree-sitter": 124
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -2977,13 +3198,23 @@ const qualityReadings={
       ],
       "repo": "kratejs/opon",
       "revision": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7"
-    }
+    },
+    "version": "structure-0.6"
   },
   "qt": {
-    "example": null,
+    "example": {
+      "axis": "fileSize",
+      "lines": 338,
+      "path": "src/widgets/widgets/qmenu.cpp",
+      "start": 3139,
+      "value": 2783
+    },
     "files": {
       "eligible": 59,
-      "parsed": 0
+      "parsed": 59
+    },
+    "parsers": {
+      "srcML 1.2.0": 59
     },
     "practices": {
       "CI configuration": ".github/workflows/ninja-build.yml",
@@ -2995,15 +3226,18 @@ const qualityReadings={
       "Test files": "util/lexgen/tests/tst_lexgen.cpp"
     },
     "result": {
-      "axes": {},
-      "lines": 0,
-      "reasons": [
-        "Fewer than 95% of eligible files parsed",
-        "Fewer than 20 routines",
-        "Fewer than 95% of routine lines have known arity"
-      ],
-      "routines": 0,
-      "score": null
+      "axes": {
+        "branching": 80.7,
+        "duplication": 100.0,
+        "fileSize": 26.1,
+        "length": 89.4,
+        "nesting": 95.9,
+        "parameters": 99.6
+      },
+      "lines": 49889,
+      "reasons": [],
+      "routines": 3469,
+      "score": 81.9
     },
     "source": {
       "paths": [
@@ -3011,13 +3245,23 @@ const qualityReadings={
       ],
       "repo": "qt/qtbase",
       "revision": "b565ec8dff7fcf5fa565b17e53e77d2dd59e7345"
-    }
+    },
+    "version": "structure-0.6"
   },
   "quickjs": {
-    "example": null,
+    "example": {
+      "axis": "fileSize",
+      "lines": 779,
+      "path": "quickjs.c",
+      "start": 36296,
+      "value": 58593
+    },
     "files": {
       "eligible": 2,
-      "parsed": 0
+      "parsed": 2
+    },
+    "parsers": {
+      "srcML 1.2.0": 2
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -3027,15 +3271,18 @@ const qualityReadings={
       "Test files": "tests/bjson.c"
     },
     "result": {
-      "axes": {},
-      "lines": 0,
-      "reasons": [
-        "Fewer than 95% of eligible files parsed",
-        "Fewer than 20 routines",
-        "Fewer than 95% of routine lines have known arity"
-      ],
-      "routines": 0,
-      "score": null
+      "axes": {
+        "branching": 60.1,
+        "duplication": 100.0,
+        "fileSize": 0.0,
+        "length": 66.6,
+        "nesting": 88.5,
+        "parameters": 92.9
+      },
+      "lines": 55836,
+      "reasons": [],
+      "routines": 1835,
+      "score": 68.0
     },
     "source": {
       "paths": [
@@ -3044,13 +3291,23 @@ const qualityReadings={
       ],
       "repo": "bellard/quickjs",
       "revision": "f0fd61a8dcbd85ab6cacd6fb48bef919c0bb6930"
-    }
+    },
+    "version": "structure-0.6"
   },
   "quickjs-ng": {
-    "example": null,
+    "example": {
+      "axis": "fileSize",
+      "lines": 785,
+      "path": "quickjs.c",
+      "start": 36418,
+      "value": 60499
+    },
     "files": {
       "eligible": 2,
-      "parsed": 0
+      "parsed": 2
+    },
+    "parsers": {
+      "srcML 1.2.0": 2
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -3062,15 +3319,18 @@ const qualityReadings={
       "Test files": "api-test.c"
     },
     "result": {
-      "axes": {},
-      "lines": 0,
-      "reasons": [
-        "Fewer than 95% of eligible files parsed",
-        "Fewer than 20 routines",
-        "Fewer than 95% of routine lines have known arity"
-      ],
-      "routines": 0,
-      "score": null
+      "axes": {
+        "branching": 63.3,
+        "duplication": 100.0,
+        "fileSize": 0.0,
+        "length": 69.6,
+        "nesting": 89.8,
+        "parameters": 92.9
+      },
+      "lines": 58096,
+      "reasons": [],
+      "routines": 2101,
+      "score": 69.3
     },
     "source": {
       "paths": [
@@ -3079,7 +3339,8 @@ const qualityReadings={
       ],
       "repo": "quickjs-ng/quickjs",
       "revision": "2d85f5fc89bd2ac79e73cd04f4e704f009893cb5"
-    }
+    },
+    "version": "structure-0.6"
   },
   "qwik-city": {
     "example": {
@@ -3091,7 +3352,11 @@ const qualityReadings={
     },
     "files": {
       "eligible": 224,
-      "parsed": 221
+      "parsed": 224
+    },
+    "parsers": {
+      "TypeScript 6.0.3": 3,
+      "tree-sitter": 221
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -3108,17 +3373,17 @@ const qualityReadings={
     },
     "result": {
       "axes": {
-        "branching": 93.1,
+        "branching": 93.3,
         "duplication": 99.8,
-        "fileSize": 81.6,
-        "length": 94.2,
-        "nesting": 97.2,
-        "parameters": 98.4
+        "fileSize": 82.1,
+        "length": 94.4,
+        "nesting": 97.3,
+        "parameters": 98.5
       },
-      "lines": 29546,
+      "lines": 30395,
       "reasons": [],
-      "routines": 3086,
-      "score": 94.1
+      "routines": 3240,
+      "score": 94.2
     },
     "source": {
       "paths": [
@@ -3126,13 +3391,24 @@ const qualityReadings={
       ],
       "repo": "QwikDev/qwik",
       "revision": "eb20f20cf13b4261d89f69ba8dbc2dc9f8e3bb1b"
-    }
+    },
+    "version": "structure-0.6"
   },
   "react-native-windows": {
-    "example": null,
+    "example": {
+      "axis": "fileSize",
+      "lines": 166,
+      "path": "vnext/Microsoft.ReactNative/Fabric/Composition/CompositionEventHandler.cpp",
+      "start": 491,
+      "value": 1560
+    },
     "files": {
       "eligible": 151,
-      "parsed": 131
+      "parsed": 151
+    },
+    "parsers": {
+      "srcML 1.2.0": 20,
+      "tree-sitter": 131
     },
     "practices": {
       "CI configuration": ".github/workflows/perf-tests.yml",
@@ -3149,19 +3425,17 @@ const qualityReadings={
     },
     "result": {
       "axes": {
-        "branching": 92.7,
+        "branching": 92.2,
         "duplication": 100.0,
-        "fileSize": 70.7,
-        "length": 91.5,
-        "nesting": 96.2,
-        "parameters": 98.2
+        "fileSize": 64.3,
+        "length": 91.7,
+        "nesting": 97.0,
+        "parameters": 98.3
       },
-      "lines": 21863,
-      "reasons": [
-        "Fewer than 95% of eligible files parsed"
-      ],
-      "routines": 2309,
-      "score": null
+      "lines": 28686,
+      "reasons": [],
+      "routines": 3117,
+      "score": 90.6
     },
     "source": {
       "paths": [
@@ -3169,7 +3443,8 @@ const qualityReadings={
       ],
       "repo": "microsoft/react-native-windows",
       "revision": "2684f8d65b2e0c77102434d5313777f864181207"
-    }
+    },
+    "version": "structure-0.6"
   },
   "react-router": {
     "example": {
@@ -3182,6 +3457,9 @@ const qualityReadings={
     "files": {
       "eligible": 75,
       "parsed": 75
+    },
+    "parsers": {
+      "tree-sitter": 75
     },
     "practices": {
       "CI configuration": ".github/workflows/docs.yml",
@@ -3215,13 +3493,24 @@ const qualityReadings={
       ],
       "repo": "remix-run/react-router",
       "revision": "30e51948fba1cbb78ea9f0744b2b439b046e8707"
-    }
+    },
+    "version": "structure-0.6"
   },
   "remix": {
-    "example": null,
+    "example": {
+      "axis": "fileSize",
+      "lines": 62,
+      "path": "packages/fetch-router/src/lib/router.ts",
+      "start": 731,
+      "value": 692
+    },
     "files": {
-      "eligible": 107,
-      "parsed": 106
+      "eligible": 122,
+      "parsed": 122
+    },
+    "parsers": {
+      "TypeScript 6.0.3": 1,
+      "tree-sitter": 121
     },
     "practices": {
       "CI configuration": ".github/workflows/format.yml",
@@ -3234,22 +3523,28 @@ const qualityReadings={
       "Test files": "scripts/utils/git.test.ts"
     },
     "result": {
-      "axes": {},
-      "lines": 0,
-      "reasons": [
-        "Fewer than 20 routines",
-        "Fewer than 95% of routine lines have known arity"
-      ],
-      "routines": 0,
-      "score": null
+      "axes": {
+        "branching": 89.5,
+        "duplication": 100.0,
+        "fileSize": 79.2,
+        "length": 98.5,
+        "nesting": 97.8,
+        "parameters": 100.0
+      },
+      "lines": 1069,
+      "reasons": [],
+      "routines": 100,
+      "score": 94.2
     },
     "source": {
       "paths": [
-        "packages/remix/src"
+        "packages/remix/src",
+        "packages/fetch-router/src"
       ],
       "repo": "remix-run/remix",
       "revision": "28ad6c994d52a862484341a0626d96fe1bef71fc"
-    }
+    },
+    "version": "structure-0.6"
   },
   "slint": {
     "example": {
@@ -3262,6 +3557,9 @@ const qualityReadings={
     "files": {
       "eligible": 116,
       "parsed": 116
+    },
+    "parsers": {
+      "tree-sitter": 116
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yaml",
@@ -3295,7 +3593,8 @@ const qualityReadings={
       ],
       "repo": "slint-ui/slint",
       "revision": "dde6fea120740b99ae66be75620c47b1ce64fd70"
-    }
+    },
+    "version": "structure-0.6"
   },
   "solidstart": {
     "example": {
@@ -3308,6 +3607,9 @@ const qualityReadings={
     "files": {
       "eligible": 106,
       "parsed": 106
+    },
+    "parsers": {
+      "tree-sitter": 106
     },
     "practices": {
       "CI configuration": ".github/workflows/cr.yml",
@@ -3340,13 +3642,24 @@ const qualityReadings={
       ],
       "repo": "solidjs/solid-start",
       "revision": "9e54d84596a162f477fb20baec17ee63dec6fad7"
-    }
+    },
+    "version": "structure-0.6"
   },
   "spidermonkey": {
-    "example": null,
+    "example": {
+      "axis": "fileSize",
+      "lines": 3012,
+      "path": "js/src/vm/PortableBaselineInterpret.cpp",
+      "start": 5973,
+      "value": 8380
+    },
     "files": {
       "eligible": 108,
-      "parsed": 41
+      "parsed": 108
+    },
+    "parsers": {
+      "srcML 1.2.0": 67,
+      "tree-sitter": 41
     },
     "practices": {
       "CI configuration": ".github/workflows/pr-handler.yml",
@@ -3363,19 +3676,17 @@ const qualityReadings={
     },
     "result": {
       "axes": {
-        "branching": 97.7,
+        "branching": 77.8,
         "duplication": 100.0,
-        "fileSize": 60.9,
-        "length": 97.3,
-        "nesting": 98.6,
-        "parameters": 97.6
+        "fileSize": 20.6,
+        "length": 81.1,
+        "nesting": 95.0,
+        "parameters": 93.3
       },
-      "lines": 7313,
-      "reasons": [
-        "Fewer than 95% of eligible files parsed"
-      ],
-      "routines": 553,
-      "score": null
+      "lines": 76499,
+      "reasons": [],
+      "routines": 4597,
+      "score": 78.0
     },
     "source": {
       "paths": [
@@ -3383,7 +3694,8 @@ const qualityReadings={
       ],
       "repo": "mozilla-firefox/firefox",
       "revision": "17b72f45ebe39e6fa7839f3abeedad01e197e6b8"
-    }
+    },
+    "version": "structure-0.6"
   },
   "sveltekit": {
     "example": {
@@ -3396,6 +3708,9 @@ const qualityReadings={
     "files": {
       "eligible": 203,
       "parsed": 203
+    },
+    "parsers": {
+      "tree-sitter": 203
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -3428,7 +3743,8 @@ const qualityReadings={
       ],
       "repo": "sveltejs/kit",
       "revision": "9112acd89ed299c8f58064b4770cd8fd561ada7d"
-    }
+    },
+    "version": "structure-0.6"
   },
   "tanstack-start": {
     "example": {
@@ -3441,6 +3757,9 @@ const qualityReadings={
     "files": {
       "eligible": 39,
       "parsed": 39
+    },
+    "parsers": {
+      "tree-sitter": 39
     },
     "practices": {
       "CI configuration": ".github/workflows/pr.yml",
@@ -3476,7 +3795,8 @@ const qualityReadings={
       ],
       "repo": "TanStack/router",
       "revision": "32e6d1dec41625a368fd2f477da6b97c7a04b0aa"
-    }
+    },
+    "version": "structure-0.6"
   },
   "tauri": {
     "example": {
@@ -3488,7 +3808,11 @@ const qualityReadings={
     },
     "files": {
       "eligible": 71,
-      "parsed": 70
+      "parsed": 71
+    },
+    "parsers": {
+      "tree-sitter": 70,
+      "tree-sitter with rust syntax adapter": 1
     },
     "practices": {
       "CI configuration": ".github/workflows/fmt.yml",
@@ -3505,17 +3829,17 @@ const qualityReadings={
     },
     "result": {
       "axes": {
-        "branching": 94.0,
+        "branching": 94.1,
         "duplication": 99.2,
-        "fileSize": 64.6,
-        "length": 92.0,
+        "fileSize": 65.1,
+        "length": 92.1,
         "nesting": 98.6,
-        "parameters": 98.1
+        "parameters": 98.0
       },
-      "lines": 15951,
+      "lines": 16152,
       "reasons": [],
-      "routines": 2097,
-      "score": 91.1
+      "routines": 2103,
+      "score": 91.2
     },
     "source": {
       "paths": [
@@ -3523,13 +3847,24 @@ const qualityReadings={
       ],
       "repo": "tauri-apps/tauri",
       "revision": "ec70e832225c8374167a642e6ac6a38f14327a82"
-    }
+    },
+    "version": "structure-0.6"
   },
   "v8": {
-    "example": null,
+    "example": {
+      "axis": "fileSize",
+      "lines": 232,
+      "path": "src/interpreter/bytecode-generator.cc",
+      "start": 3737,
+      "value": 7163
+    },
     "files": {
       "eligible": 24,
-      "parsed": 7
+      "parsed": 24
+    },
+    "parsers": {
+      "srcML 1.2.0": 17,
+      "tree-sitter": 7
     },
     "practices": {
       "Dependency lockfile": "tools/package-lock.json",
@@ -3542,19 +3877,17 @@ const qualityReadings={
     },
     "result": {
       "axes": {
-        "branching": 100.0,
+        "branching": 87.3,
         "duplication": 100.0,
-        "fileSize": 93.9,
-        "length": 100.0,
-        "nesting": 98.5,
-        "parameters": 99.4
+        "fileSize": 25.1,
+        "length": 86.1,
+        "nesting": 98.4,
+        "parameters": 99.0
       },
-      "lines": 732,
-      "reasons": [
-        "Fewer than 95% of eligible files parsed"
-      ],
-      "routines": 104,
-      "score": null
+      "lines": 13114,
+      "reasons": [],
+      "routines": 1102,
+      "score": 82.6
     },
     "source": {
       "paths": [
@@ -3562,7 +3895,8 @@ const qualityReadings={
       ],
       "repo": "v8/v8",
       "revision": "fa0744ece13fbbdd3e5e19e06642224e5d02af4d"
-    }
+    },
+    "version": "structure-0.6"
   },
   "vite-react": {
     "example": {
@@ -3574,7 +3908,11 @@ const qualityReadings={
     },
     "files": {
       "eligible": 138,
-      "parsed": 137
+      "parsed": 138
+    },
+    "parsers": {
+      "TypeScript 6.0.3": 1,
+      "tree-sitter": 137
     },
     "practices": {
       "CI configuration": ".github/workflows/ci.yml",
@@ -3607,7 +3945,8 @@ const qualityReadings={
       ],
       "repo": "vitejs/vite",
       "revision": "744c1c3c6a98234674b51a081467c4c17e16337f"
-    }
+    },
+    "version": "structure-0.6"
   },
   "wails": {
     "example": {
@@ -3620,6 +3959,9 @@ const qualityReadings={
     "files": {
       "eligible": 39,
       "parsed": 39
+    },
+    "parsers": {
+      "tree-sitter": 39
     },
     "practices": {
       "CI configuration": ".github/workflows/semgrep.yml",
@@ -3654,7 +3996,8 @@ const qualityReadings={
       ],
       "repo": "wailsapp/wails",
       "revision": "8a7142368afeea0f8df6b8d9875e6a020d22315c"
-    }
+    },
+    "version": "structure-0.6"
   },
   "zola": {
     "example": {
@@ -3667,6 +4010,9 @@ const qualityReadings={
     "files": {
       "eligible": 25,
       "parsed": 25
+    },
+    "parsers": {
+      "tree-sitter": 25
     },
     "practices": {
       "CI configuration": ".github/workflows/docs.yml",
@@ -3699,7 +4045,8 @@ const qualityReadings={
       ],
       "repo": "getzola/zola",
       "revision": "5c8edb342d2e736b6aad12aaa5492b043beb1c8e"
-    }
+    },
+    "version": "structure-0.6"
   }
 };
 const breadthData={

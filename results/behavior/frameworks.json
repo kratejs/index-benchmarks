@@ -1,0 +1,1422 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "frameworks",
+  "revision": "018933dc2c0fc0555ba78c6bef3dbdb70446c1c6",
+  "run": "52962446781",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:15:46.707335+00:00",
+  "rows": [
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Build CLI",
+      "scenario": "Produce a home page through the Node deployment build.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "JSX transforms",
+      "scenario": "Inspect the HTML produced from an exported TSX function.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Metadata generation",
+      "scenario": "Inspect the title generated from the metadata export.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Route groups",
+      "scenario": "Resolve the grouped info page without a URL prefix.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Static HTML export",
+      "scenario": "Read generated HTML for two products directly from disk.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Static HTML export",
+      "scenario": "Read generated HTML for two products directly from disk.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Nested routes",
+      "scenario": "Check the nested layout marker on the product page.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Page generation",
+      "scenario": "Check that generateStaticParams created a separate file for each key.",
+      "expected": "2",
+      "actual": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Sitemap generation",
+      "scenario": "Read the generated sitemap XML.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Sitemap generation",
+      "scenario": "Read the generated sitemap XML.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Asset compression",
+      "scenario": "Decode Brotli and gzip copies and compare with the original HTML.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "CSS modules",
+      "scenario": "Look up a rewritten component class in the emitted CSS.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "CSS modules",
+      "scenario": "Look up a rewritten component class in the emitted CSS.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Node request adapter",
+      "scenario": "Read the API through the generated Node entry.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Custom status codes",
+      "scenario": "Return a configured 202 status.",
+      "expected": "202",
+      "actual": [
+        "202",
+        "202"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "JSON response helper",
+      "scenario": "Read the media type of a Response.json result.",
+      "expected": "application/json",
+      "actual": [
+        "application/json",
+        "application/json"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Route parameters",
+      "scenario": "Compare two bracketed API route parameters.",
+      "expected": "pear/plum",
+      "actual": [
+        "pear/plum",
+        "pear/plum"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Static file serving",
+      "scenario": "Fetch a text file copied from public.",
+      "expected": "order-007",
+      "actual": [
+        "order-007",
+        "order-007"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "HEAD requests",
+      "scenario": "Request the GET-only route with HEAD.",
+      "expected": "202:0",
+      "actual": [
+        "202:0",
+        "202:0"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "JSON request binding",
+      "scenario": "Decode a JSON POST body.",
+      "expected": "orange",
+      "actual": [
+        "orange",
+        "orange"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "URL-encoded forms",
+      "scenario": "Read a form field with spaces.",
+      "expected": "red pear",
+      "actual": [
+        "red pear",
+        "red pear"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Multipart form parsing",
+      "scenario": "Parse a text field in a multipart request.",
+      "expected": "plum",
+      "actual": [
+        "plum",
+        "plum"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Request middleware",
+      "scenario": "Return a response before the page handler.",
+      "expected": "East Store",
+      "actual": [
+        "East Store",
+        "East Store"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Response headers",
+      "scenario": "Set an application-defined header from middleware.",
+      "expected": "east",
+      "actual": [
+        "east",
+        "east"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Server-side redirects",
+      "scenario": "Request an explicit redirect rule with a custom status.",
+      "expected": "303",
+      "actual": [
+        "303",
+        "303"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Server-side redirects",
+      "scenario": "Request an explicit redirect rule with a custom status.",
+      "expected": "303",
+      "actual": [
+        "303",
+        "303"
+      ]
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "URL rewrites",
+      "scenario": "Resolve a dynamic product ID through an alias to the API.",
+      "expected": "fig",
+      "actual": [
+        "fig",
+        "fig"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Build CLI",
+      "scenario": "Run next build and inspect its fresh build identifier.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Custom output directory",
+      "scenario": "Read the root page from the configured distDir.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Server rendering",
+      "scenario": "Request two products with different visitor names and inspect raw HTML.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "Server rendering",
+      "scenario": "Request two products with different visitor names and inspect raw HTML.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Route groups",
+      "scenario": "Request a grouped page without the parenthesised directory in its URL.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Nested routes",
+      "scenario": "Check for both the root layout and the product page.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Metadata generation",
+      "scenario": "Render the page metadata as a title.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Sitemap generation",
+      "scenario": "Fetch the generated sitemap from the metadata route.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Sitemap generation",
+      "scenario": "Fetch the generated sitemap from the metadata route.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Server-side redirects",
+      "scenario": "Read a configured temporary redirect.",
+      "expected": "307:/fruit/pear",
+      "actual": [
+        "307:/fruit/pear",
+        "307:/fruit/pear"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "Server-side redirects",
+      "scenario": "Read a configured temporary redirect.",
+      "expected": "307:/fruit/pear",
+      "actual": [
+        "307:/fruit/pear",
+        "307:/fruit/pear"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "Route parameters",
+      "scenario": "Read a bracketed route segment from the handler context.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "Query decoding",
+      "scenario": "Read nextUrl.searchParams for escaped plus and space.",
+      "expected": "a+b pie",
+      "actual": [
+        "a+b pie",
+        "a+b pie"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "Request cookies",
+      "scenario": "Read the incoming cart cookie through NextRequest.",
+      "expected": "plum",
+      "actual": [
+        "plum",
+        "plum"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "Custom status codes",
+      "scenario": "Return a 202 status from a GET handler.",
+      "expected": "202",
+      "actual": [
+        "202",
+        "202"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "Response headers",
+      "scenario": "Read an application header from a route handler.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "JSON response helper",
+      "scenario": "Verify the Response.json content type.",
+      "expected": "application/json",
+      "actual": [
+        "application/json",
+        "application/json"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "URL rewrites",
+      "scenario": "Request the alias and inspect the rewritten dynamic parameter.",
+      "expected": "cherry",
+      "actual": [
+        "cherry",
+        "cherry"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "HEAD requests",
+      "scenario": "Use an explicit HEAD export and read its header.",
+      "expected": "204:8",
+      "actual": [
+        "204:8",
+        "204:8"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "CORS preflight",
+      "scenario": "Request an application-defined OPTIONS policy.",
+      "expected": "204:POST",
+      "actual": [
+        "204:POST",
+        "204:POST"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "JSON request binding",
+      "scenario": "Parse JSON through a dynamic POST route.",
+      "expected": "fig",
+      "actual": [
+        "fig",
+        "fig"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "URL-encoded forms",
+      "scenario": "Parse an encoded field through request.formData.",
+      "expected": "red pear",
+      "actual": [
+        "red pear",
+        "red pear"
+      ]
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "Multipart form parsing",
+      "scenario": "Read file content from a multipart POST.",
+      "expected": "note-2",
+      "actual": [
+        "note-2",
+        "note-2"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "Build CLI",
+      "scenario": "Run astro build and inspect the home page.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "Custom output directory",
+      "scenario": "Build to market and read the client document at that destination.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Markdown pages",
+      "scenario": "Compile a Markdown document into a heading and paragraph.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "Markdown pages",
+      "scenario": "Compile a Markdown document into a heading and paragraph.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Static HTML export",
+      "scenario": "Read both prerendered product pages from the client output.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "Static HTML export",
+      "scenario": "Read both prerendered product pages from the client output.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "Page generation",
+      "scenario": "Enumerate two dynamic page paths using getStaticPaths.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "File-based pages",
+      "scenario": "Check that a guide file gets its own route.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Scoped styles",
+      "scenario": "Check the component heading for an Astro scoping attribute.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "Static file generation",
+      "scenario": "Build a JSON endpoint into a file.",
+      "expected": "apple",
+      "actual": [
+        "apple",
+        "apple"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Server rendering",
+      "scenario": "Request the same on-demand page with two different names.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "Server rendering",
+      "scenario": "Request the same on-demand page with two different names.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "Node deployment adapter",
+      "scenario": "Serve an on-demand endpoint with the generated Node entry.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "Request middleware",
+      "scenario": "Modify the response after calling next.",
+      "expected": "orchard",
+      "actual": [
+        "orchard",
+        "orchard"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "Request-scoped data",
+      "scenario": "Read the region passed from middleware through locals.",
+      "expected": "west",
+      "actual": [
+        "west",
+        "west"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "Request cookies",
+      "scenario": "Read a request cookie with the Astro cookie helper.",
+      "expected": "apple",
+      "actual": [
+        "apple",
+        "apple"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "Custom status codes",
+      "scenario": "Return a custom endpoint status.",
+      "expected": "202",
+      "actual": [
+        "202",
+        "202"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "Response headers",
+      "scenario": "Read a custom response header set on the endpoint.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "Route parameters",
+      "scenario": "Read the dynamic product name from two endpoint requests.",
+      "expected": "pear/plum",
+      "actual": [
+        "pear/plum",
+        "pear/plum"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "HEAD requests",
+      "scenario": "Dispatch HEAD to the GET handler and read the body.",
+      "expected": "202/0",
+      "actual": [
+        "202/0",
+        "202/0"
+      ]
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "JSON request binding",
+      "scenario": "Decode a posted JSON name from an endpoint.",
+      "expected": "fig",
+      "actual": [
+        "fig",
+        "fig"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "Build CLI",
+      "scenario": "Run nuxt build with a prerendered home page.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "Page generation",
+      "scenario": "Inspect the explicitly prerendered index document.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "Server-side build",
+      "scenario": "Check that production output contains the server entry and chunks.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Server rendering",
+      "scenario": "Inspect two request-specific server-rendered pages.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "Server rendering",
+      "scenario": "Inspect two request-specific server-rendered pages.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Page data loading",
+      "scenario": "Read the product name fetched by useFetch during page rendering.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "File-based pages",
+      "scenario": "Resolve the dynamic page under app/pages/fruit.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Shared layouts",
+      "scenario": "Check the shared layout on home and product pages.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Metadata generation",
+      "scenario": "Render the dynamic useHead title.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Scoped styles",
+      "scenario": "Inspect the product heading for a scoped style marker.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Auto-imports",
+      "scenario": "Run a page that uses useRoute and useHead without imports.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "Request cookies",
+      "scenario": "Read a cart cookie through getCookie.",
+      "expected": "plum",
+      "actual": [
+        "plum",
+        "plum"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "Query decoding",
+      "scenario": "Decode an escaped plus sign and space with getQuery.",
+      "expected": "a+b jam",
+      "actual": [
+        "a+b jam",
+        "a+b jam"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "Route parameters",
+      "scenario": "Read the dynamic segment through getRouterParam.",
+      "expected": "fig",
+      "actual": [
+        "fig",
+        "fig"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "Request middleware",
+      "scenario": "Propagate a header through server middleware.",
+      "expected": "west",
+      "actual": [
+        "west",
+        "west"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "Request context",
+      "scenario": "Compare context values between separate requests.",
+      "expected": "west/local",
+      "actual": [
+        "west/local",
+        "west/local"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "JSON response helper",
+      "scenario": "Read the JSON media type when a server handler returns an object.",
+      "expected": "application/json",
+      "actual": [
+        "application/json",
+        "application/json"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "Server route handling",
+      "scenario": "Serve a JSON route outside the API prefix.",
+      "expected": "9",
+      "actual": [
+        "9",
+        "9"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Server-side redirects",
+      "scenario": "Read the location supplied by a redirect rule.",
+      "expected": "/fruit/pear",
+      "actual": [
+        "/fruit/pear",
+        "/fruit/pear"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "Server-side redirects",
+      "scenario": "Read the location supplied by a redirect rule.",
+      "expected": "/fruit/pear",
+      "actual": [
+        "/fruit/pear",
+        "/fruit/pear"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "Custom status codes",
+      "scenario": "Set a POST response status with setResponseStatus.",
+      "expected": "201",
+      "actual": [
+        "201",
+        "201"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "JSON request binding",
+      "scenario": "Read a JSON name using readBody.",
+      "expected": "plum",
+      "actual": [
+        "plum",
+        "plum"
+      ]
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "URL-encoded forms",
+      "scenario": "Read an encoded field with readBody.",
+      "expected": "red pear",
+      "actual": [
+        "red pear",
+        "red pear"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "tooling",
+      "name": "Vite integration",
+      "scenario": "Use the SvelteKit Vite plugin to build the server entry.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "tooling",
+      "name": "Page generation",
+      "scenario": "Prerender an explicitly selected home page.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "Request cookies",
+      "scenario": "Read the visitor cookie inside a server loader.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "Response headers",
+      "scenario": "Use setHeaders from a page loader.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Server rendering",
+      "scenario": "Read distinct HTML responses for different products.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "Server rendering",
+      "scenario": "Read distinct HTML responses for different products.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Page data loading",
+      "scenario": "Render a loader result combining a path parameter with a cookie.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "Page data loading",
+      "scenario": "Render a loader result combining a path parameter with a cookie.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Nested routes",
+      "scenario": "Render the parent layout and child page together.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Route groups",
+      "scenario": "Request a grouped page without the parenthesised directory.",
+      "expected": "200",
+      "actual": [
+        "200",
+        "200"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Metadata generation",
+      "scenario": "Read the title supplied through svelte:head.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Server-side form submission",
+      "scenario": "Send a native form POST to the default page action.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "Server-side form submission",
+      "scenario": "Send a native form POST to the default page action.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Form handling",
+      "scenario": "Render an HTML form and show the submitted order without browser JavaScript.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "Node deployment adapter",
+      "scenario": "Run the generated Node entry and dispatch a dynamic endpoint.",
+      "expected": "52",
+      "actual": [
+        "52",
+        "52"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "Request middleware",
+      "scenario": "Pass a request header through handle and locals.",
+      "expected": "east",
+      "actual": [
+        "east",
+        "east"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "JSON response helper",
+      "scenario": "Inspect the SvelteKit json helper content type.",
+      "expected": "application/json",
+      "actual": [
+        "application/json",
+        "application/json"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "Custom status codes",
+      "scenario": "Set an explicit status on a JSON endpoint.",
+      "expected": "202",
+      "actual": [
+        "202",
+        "202"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Route constraints",
+      "scenario": "Accept a numerical path segment and reject letters.",
+      "expected": "202/404",
+      "actual": [
+        "202/404",
+        "202/404"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "Route constraints",
+      "scenario": "Accept a numerical path segment and reject letters.",
+      "expected": "202/404",
+      "actual": [
+        "202/404",
+        "202/404"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "HEAD requests",
+      "scenario": "Dispatch HEAD to an endpoint with a GET export.",
+      "expected": "202:0",
+      "actual": [
+        "202:0",
+        "202:0"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Server-side redirects",
+      "scenario": "Redirect from the page loader with an explicit status.",
+      "expected": "303:/fruit/pear",
+      "actual": [
+        "303:/fruit/pear",
+        "303:/fruit/pear"
+      ]
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "Server-side redirects",
+      "scenario": "Redirect from the page loader with an explicit status.",
+      "expected": "303:/fruit/pear",
+      "actual": [
+        "303:/fruit/pear",
+        "303:/fruit/pear"
+      ]
+    }
+  ],
+  "github": {
+    "artifact": 18327753713,
+    "artifact_digest": "sha256:6b87632e2c04e1d9707032e8f1ec4872c3b81f3b1a46f598cf872c4d6a620d3f",
+    "revision": "018933dc2c0fc0555ba78c6bef3dbdb70446c1c6",
+    "run": 52962446781,
+    "job": 163978353349
+  }
+}

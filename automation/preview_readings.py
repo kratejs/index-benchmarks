@@ -69,11 +69,11 @@ for device in ("linux-x64", "linux-arm64", "mac-x64"):
     browser[device]=entries
 text+="const browserChecks="+json.dumps(browser,sort_keys=True,indent=2)+";\n"
 sys.path.insert(0,str(Path.cwd()))
-from automation.quality.extended import PRACTICES, VERSION
+from automation.quality.audit import PRACTICES, VERSION
 quality={}
 for path in sorted((Path("results/quality")/VERSION).glob("*.json")):
     record=json.loads(path.read_text())
-    quality[path.stem]={k:record[k] for k in ("source","result","example","practices")}
+    quality[path.stem]={k:record[k] for k in ("source","result","example","practices","version","parsers")}
     quality[path.stem]["files"]={"parsed":record["summary"]["files"],"eligible":record["summary"]["eligible"]}
 text+="const reviewPractices="+json.dumps(list(PRACTICES))+";\n"
 text+="const experienceData="+Path("data/developer-experience.json").read_text().strip()+";\n"

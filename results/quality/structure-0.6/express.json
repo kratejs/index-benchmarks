@@ -1,0 +1,296 @@
+{
+  "details_sha256": "087d916b733296382fbedd45d2d1bad1e5f2fcd160c67353501f1d1965beb8d9",
+  "example": {
+    "axis": "fileSize",
+    "lines": 72,
+    "path": "lib/response.js",
+    "start": 125,
+    "value": 479
+  },
+  "github": {
+    "artifact": 18330556786,
+    "artifact_digest": "sha256:c9f37f26491dd1ecd8e633f4cd88b9724fc07e98ac35eab25886089298e44df5",
+    "job": 163989268907,
+    "revision": "ca33a669f4d48e4ab1b140b07e6b3e8694963602",
+    "run": 52965742767
+  },
+  "index_weight": 0,
+  "languages": {
+    "js": 6
+  },
+  "parsers": {
+    "tree-sitter": 6
+  },
+  "practices": {
+    "CI configuration": ".github/workflows/ci.yml",
+    "Formatter configuration": ".editorconfig",
+    "Licence file": "LICENSE",
+    "Linter configuration": "eslint.config.mjs",
+    "Readme": "Readme.md",
+    "Test files": "test/app.js"
+  },
+  "product": "express",
+  "ranked": false,
+  "rejected": {},
+  "result": {
+    "axes": {
+      "branching": 95.3,
+      "duplication": 100.0,
+      "fileSize": 94.2,
+      "length": 98.2,
+      "nesting": 98.6,
+      "parameters": 100.0
+    },
+    "lines": 1063,
+    "reasons": [],
+    "routines": 109,
+    "score": 97.7
+  },
+  "skipped_headers": [],
+  "source": {
+    "paths": [
+      "lib"
+    ],
+    "repo": "expressjs/express",
+    "revision": "2b40687138943154feb41dbf378b3c795db54c72"
+  },
+  "summary": {
+    "bins": {
+      "branching": [
+        [
+          1,
+          159
+        ],
+        [
+          2,
+          157
+        ],
+        [
+          3,
+          117
+        ],
+        [
+          4,
+          117
+        ],
+        [
+          5,
+          77
+        ],
+        [
+          6,
+          137
+        ],
+        [
+          7,
+          99
+        ],
+        [
+          8,
+          54
+        ],
+        [
+          10,
+          38
+        ],
+        [
+          13,
+          36
+        ],
+        [
+          23,
+          72
+        ]
+      ],
+      "fileSize": [
+        [
+          34,
+          17
+        ],
+        [
+          84,
+          78
+        ],
+        [
+          112,
+          106
+        ],
+        [
+          144,
+          132
+        ],
+        [
+          256,
+          255
+        ],
+        [
+          479,
+          475
+        ]
+      ],
+      "length": [
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          72
+        ],
+        [
+          4,
+          24
+        ],
+        [
+          5,
+          50
+        ],
+        [
+          6,
+          30
+        ],
+        [
+          7,
+          56
+        ],
+        [
+          8,
+          72
+        ],
+        [
+          9,
+          27
+        ],
+        [
+          10,
+          50
+        ],
+        [
+          11,
+          55
+        ],
+        [
+          12,
+          36
+        ],
+        [
+          13,
+          26
+        ],
+        [
+          14,
+          56
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          17,
+          34
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          25,
+          75
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          33,
+          33
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          38,
+          38
+        ],
+        [
+          72,
+          72
+        ]
+      ],
+      "nesting": [
+        [
+          0,
+          169
+        ],
+        [
+          1,
+          535
+        ],
+        [
+          2,
+          153
+        ],
+        [
+          3,
+          134
+        ],
+        [
+          4,
+          72
+        ]
+      ],
+      "parameters": [
+        [
+          0,
+          202
+        ],
+        [
+          1,
+          470
+        ],
+        [
+          2,
+          188
+        ],
+        [
+          3,
+          142
+        ],
+        [
+          4,
+          61
+        ]
+      ]
+    },
+    "duplicateLines": 0,
+    "eligible": 6,
+    "files": 6,
+    "routines": 109
+  },
+  "version": "structure-0.6"
+}

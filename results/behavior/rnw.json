@@ -1,0 +1,83 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "rnw",
+  "revision": "118b9283055b631cf6d5d610b367ef30ff438b7d",
+  "run": "52963459664",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:20:26.193244+00:00",
+  "rows": [
+    {
+      "id": "react-native-windows",
+      "track": "native",
+      "name": "Dark theme",
+      "version": "0.85.4",
+      "scenario": "RNW JavaScript only, simulated host inputs. Send simulated appearance events and check listener delivery, cached preference and unsubscription.",
+      "expected": "light,dark,dark",
+      "actual": [
+        "light,dark,dark",
+        "light,dark,dark"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-native-windows",
+      "track": "native",
+      "name": "High DPI",
+      "version": "0.85.4",
+      "scenario": "RNW JavaScript only, simulated host inputs. Convert supplied physical-pixel metrics into a logical width, font scale and pixel count for a 32-unit item. No Windows display query.",
+      "expected": "640,1.25,48",
+      "actual": [
+        "640,1.25,48",
+        "640,1.25,48"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-native-windows",
+      "track": "native",
+      "name": "Deep link handling",
+      "version": "0.85.4",
+      "scenario": "RNW JavaScript only, simulated host inputs. Read a supplied initial URI, then send two URI events around a listener removal. No OS registration or activation.",
+      "expected": "demo://first,demo://second",
+      "actual": [
+        "demo://first,demo://second",
+        "demo://first,demo://second"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-native-windows",
+      "track": "native",
+      "name": "UI timers",
+      "version": "0.85.4",
+      "scenario": "RNW JavaScript only, simulated host inputs. Check the JavaScript one-shot and interval scheduling requests, callbacks on supplied ticks and interval cancellation. No OS time measured.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-native-windows",
+      "track": "native",
+      "name": "Animation",
+      "version": "0.85.4",
+      "scenario": "RNW JavaScript only, simulated host inputs. Drive the JavaScript spring with virtual frames and verify overshoot, completion and settlement. No Windows native animation driver.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18329026747,
+    "artifact_digest": "sha256:05f942200b127dd1981bdeed79eda3fe9b5b44a8446df0be5cc691f9bbf6d57f",
+    "revision": "118b9283055b631cf6d5d610b367ef30ff438b7d",
+    "run": 52963459664,
+    "job": 163981732889
+  }
+}

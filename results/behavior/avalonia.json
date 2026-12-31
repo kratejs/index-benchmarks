@@ -1,0 +1,258 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "avalonia",
+  "revision": "5b551bf443d49322f1b264ddbe6d47ab0d4cddfb",
+  "run": "52962970361",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:17:33.206215+00:00",
+  "rows": [
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Headless testing",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Show a window and measure the text box without a visible desktop.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Screenshot automation",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Capture the displayed frame and inspect its pixel dimensions.",
+      "expected": "320x320",
+      "actual": [
+        "320x320",
+        "320x320"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Images",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Load a PNG into Image, measure it and verify the source dimensions.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Accessible roles",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Query a Save button through its automation peer. No screen reader launched.",
+      "expected": "Button Save",
+      "actual": [
+        "Button Save",
+        "Button Save"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Focus management",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Move keyboard focus from the switch to a text box.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Keyboard events",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Send a physical A press and release to the focused control.",
+      "expected": "down A,up A",
+      "actual": [
+        "down A,up A",
+        "down A,up A"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "UI testing",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Send text with the headless input helpers and inspect the text box. No xUnit runner used.",
+      "expected": "a",
+      "actual": [
+        "a",
+        "a"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Switch controls",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Click the switch and read its checked state.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Drag and drop",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Send simulated drag enter, over and drop events to a button. Read the transferred text.",
+      "expected": "message",
+      "actual": [
+        "message",
+        "message"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Virtualized lists",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Scroll to row 999 and check that earlier rows were recycled and only a subset of the list was created.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Scroll views",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Set the vertical offset in a constrained scroll viewer.",
+      "expected": "60",
+      "actual": [
+        "60",
+        "60"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Clipboard access",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Write and read text on the headless clipboard.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Dark theme",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Change the window theme and read the child button’s inherited theme.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Multiple windows",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Show two windows, then hide the second and verify the first stays open.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Window management",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Resize a shown headless window and inspect its logical client width.",
+      "expected": "355",
+      "actual": [
+        "355",
+        "355"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "High DPI",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Set a simulated 2× scale and verify the physical frame. No monitor transition tested.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "UI timers",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Wait for a dispatcher timer and check its thread.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Background tasks",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Post a button update from a worker thread to the UI dispatcher.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "File system API",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Open a temporary text file through the headless storage provider and read the contents.",
+      "expected": "Avalonia",
+      "actual": [
+        "Avalonia",
+        "Avalonia"
+      ]
+    },
+    {
+      "id": "avalonia",
+      "track": "native",
+      "name": "Animation",
+      "version": "12.2.2",
+      "scenario": "Avalonia.Headless with Skia. Start an opacity transition and observe both an intermediate value and the final opacity.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ]
+    }
+  ],
+  "github": {
+    "artifact": 18329310851,
+    "artifact_digest": "sha256:bd390f82c733fb56b7ec91e8c64e7fe4dba351d9993c1cc0784c795ba253cfb5",
+    "revision": "5b551bf443d49322f1b264ddbe6d47ab0d4cddfb",
+    "run": 52962970361,
+    "job": 163980093497
+  }
+}

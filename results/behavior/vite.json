@@ -1,0 +1,318 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "vite",
+  "revision": "5b551bf443d49322f1b264ddbe6d47ab0d4cddfb",
+  "run": "52962970361",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:17:37.463960+00:00",
+  "rows": [
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Build CLI",
+      "scenario": "Run vite build and locate its generated browser entry.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Custom output directory",
+      "scenario": "Inspect the index in the configured store folder.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Source maps",
+      "scenario": "Find the original TSX entry in the generated source map.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Production bundling",
+      "scenario": "Read a bundled entry containing the imported data.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Public path configuration",
+      "scenario": "Check asset URLs for the configured base path.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Asset fingerprints",
+      "scenario": "Find a hashed image filename in the built assets.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "TypeScript compilation",
+      "scenario": "Verify the typed function was transformed for the browser.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Plugin API",
+      "scenario": "Read the title inserted by a transformIndexHtml hook.",
+      "expected": "Orchard kiosk",
+      "actual": [
+        "Orchard kiosk",
+        "Orchard kiosk"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "web",
+      "name": "Path aliases",
+      "scenario": "Read a JSON file imported via a configured alias.",
+      "expected": "Cherry",
+      "actual": [
+        "Cherry",
+        "Cherry"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Path aliases",
+      "scenario": "Read a JSON file imported via a configured alias.",
+      "expected": "Cherry",
+      "actual": [
+        "Cherry",
+        "Cherry"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Data files",
+      "scenario": "Render a field imported from JSON on the page.",
+      "expected": "Cherry",
+      "actual": [
+        "Cherry",
+        "Cherry"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "web",
+      "name": "Function components",
+      "scenario": "Pass a product label prop to a React function component.",
+      "expected": "Cherry",
+      "actual": [
+        "Cherry",
+        "Cherry"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "JSX transforms",
+      "scenario": "Render the compiled TSX tree in Chromium.",
+      "expected": "2",
+      "actual": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Environment variables",
+      "scenario": "Read the VITE_REGION value from the production env file.",
+      "expected": "west",
+      "actual": [
+        "west",
+        "west"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "web",
+      "name": "CSS modules",
+      "scenario": "Match the scoped heading class to an emitted CSS rule.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "CSS modules",
+      "scenario": "Match the scoped heading class to an emitted CSS rule.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "CSS compilation",
+      "scenario": "Read the computed colour from the CSS bundle.",
+      "expected": "rgb(11, 52, 71)",
+      "actual": [
+        "rgb(11, 52, 71)",
+        "rgb(11, 52, 71)"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Asset pipeline",
+      "scenario": "Verify that the imported SVG loads and decodes.",
+      "expected": "12",
+      "actual": [
+        "12",
+        "12"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "web",
+      "name": "State management",
+      "scenario": "Increment component state twice through click handlers.",
+      "expected": "3",
+      "actual": [
+        "3",
+        "3"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Dynamic imports",
+      "scenario": "Load the order message through an async import on button click.",
+      "expected": "order received",
+      "actual": [
+        "order received",
+        "order received"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "web",
+      "name": "Code splitting",
+      "scenario": "Check for an additional JavaScript response only after clicking Buy.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Code splitting",
+      "scenario": "Check for an additional JavaScript response only after clicking Buy.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Server-side build",
+      "scenario": "Execute the generated Vite SSR entry in Node.",
+      "expected": "<h1>Pear</h1>",
+      "actual": [
+        "<h1>Pear</h1>",
+        "<h1>Pear</h1>"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "web",
+      "name": "Server rendering",
+      "scenario": "Render an escaped argument with React DOM server.",
+      "expected": "<h1>A &amp; B</h1>",
+      "actual": [
+        "<h1>A &amp; B</h1>",
+        "<h1>A &amp; B</h1>"
+      ]
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "web",
+      "name": "Streaming HTML",
+      "scenario": "Read the full stream returned by React DOM server.",
+      "expected": "<h1>Fig</h1>",
+      "actual": [
+        "<h1>Fig</h1>",
+        "<h1>Fig</h1>"
+      ]
+    }
+  ],
+  "github": {
+    "artifact": 18329216040,
+    "artifact_digest": "sha256:acbd359417251fbd403f8d182cc59d1f91a3a652838fe1f2e4087fd956a4e20a",
+    "revision": "5b551bf443d49322f1b264ddbe6d47ab0d4cddfb",
+    "run": 52962970361,
+    "job": 163980093493
+  }
+}

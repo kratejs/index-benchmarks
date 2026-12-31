@@ -1,0 +1,258 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "electron",
+  "revision": "392eb8038e39829380cafb642011dade9058ea06",
+  "run": "52961774815",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:12:34.312815+00:00",
+  "rows": [
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "Host process messaging",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Double 21 through a renderer invocation and main process handler.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "Process isolation",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Compare renderer and main OS process IDs.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "Context isolation",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Read a bridged function, a private preload variable and the Node loader from page code.",
+      "expected": "function,undefined,undefined",
+      "actual": [
+        "function,undefined,undefined",
+        "function,undefined,undefined"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "Window management",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Resize a window, hide it and show it again.",
+      "expected": "480x320:true",
+      "actual": [
+        "480x320:true",
+        "480x320:true"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "Multiple windows",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Open a second window, count it and verify disposal.",
+      "expected": "2,1",
+      "actual": [
+        "2,1",
+        "2,1"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "Clipboard access",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Round-trip Unicode text through a private X display clipboard.",
+      "expected": "café",
+      "actual": [
+        "café",
+        "café"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "Global shortcuts",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Register, query and release a shortcut in the virtual X session.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "Dark theme",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Request dark and then light mode and read both effective appearances.",
+      "expected": "true,false",
+      "actual": [
+        "true,false",
+        "true,false"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "Display information",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Inspect the primary virtual display in the display list.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "High DPI",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Read the scale on a Chromium display forced to twice normal density. This is simulated scaling.",
+      "expected": "2",
+      "actual": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "Screenshot automation",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Capture the loaded page and inspect the centre pixel in BGRA order.",
+      "expected": "112,176,32",
+      "actual": [
+        "112,176,32",
+        "112,176,32"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "PDF export",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Render the local document and inspect the PDF signature.",
+      "expected": "%PDF-",
+      "actual": [
+        "%PDF-",
+        "%PDF-"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "Find in page",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Search for a known term and count final matches.",
+      "expected": "2",
+      "actual": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "Page zoom",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Set and read the zoom factor.",
+      "expected": "1.5",
+      "actual": [
+        "1.5",
+        "1.5"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "Cookie management",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Write, retrieve and remove a session cookie for a loopback URL.",
+      "expected": "one,0",
+      "actual": [
+        "one,0",
+        "one,0"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "HTTP client",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Read a loopback response through Chromium networking.",
+      "expected": "local",
+      "actual": [
+        "local",
+        "local"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "Downloads",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Use webContents.downloadURL and inspect the saved payload.",
+      "expected": "file-42",
+      "actual": [
+        "file-42",
+        "file-42"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "Persistent settings",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Write a value using electron-store 12.0.0 and reopen the store.",
+      "expected": "navy",
+      "actual": [
+        "navy",
+        "navy"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "Background tasks",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Read a computed result and distinct PID from a utility process.",
+      "expected": "42,true",
+      "actual": [
+        "42,true",
+        "42,true"
+      ]
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "name": "Power management",
+      "version": "45.8.3",
+      "scenario": "Electron under Xvfb. Check the power blocker registration state before and after release. No device sleep cycle is tested.",
+      "expected": "true,false",
+      "actual": [
+        "true,false",
+        "true,false"
+      ]
+    }
+  ],
+  "github": {
+    "artifact": 18327824068,
+    "artifact_digest": "sha256:153ac44c9a9d4acc2398844bc4cbd7ee1f04cd3bd296de3c1753a2f33b6edd13",
+    "revision": "392eb8038e39829380cafb642011dade9058ea06",
+    "run": 52961774815,
+    "job": 163976117150
+  }
+}

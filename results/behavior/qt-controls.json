@@ -1,0 +1,70 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "qt-controls",
+  "revision": "ca33a669f4d48e4ab1b140b07e6b3e8694963602",
+  "run": "52965745234",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:38:04.305536+00:00",
+  "rows": [
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Switch controls",
+      "version": "6.12.1",
+      "scenario": "Qt Quick software rendering offscreen. Click a Switch control and read back its checked state.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Text input",
+      "version": "6.12.1",
+      "scenario": "Qt Quick software rendering offscreen. Type three characters into TextField and remove the last character with Backspace.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Right-to-left layout",
+      "version": "6.12.1",
+      "scenario": "Qt Quick software rendering offscreen. Enable inherited LayoutMirroring and check a left-anchored 24-pixel child moves to the right edge of a 200-pixel container.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Virtualized lists",
+      "version": "6.12.1",
+      "scenario": "Qt Quick software rendering offscreen. Jump to row 970 in a 1,000-item ListView and verify only a small subset of delegates was created.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18329924160,
+    "artifact_digest": "sha256:38a8e1ef5304b974440f47bf58078370998a0603e0792f16d6fd2fe6c9abd6da",
+    "revision": "ca33a669f4d48e4ab1b140b07e6b3e8694963602",
+    "run": 52965745234,
+    "job": 163989281064
+  }
+}

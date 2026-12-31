@@ -1,0 +1,1058 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "storefronts",
+  "revision": "841c42f8a7a0c012480015522dacfff41ea02672",
+  "run": "52963709582",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:23:59.538002+00:00",
+  "rows": [
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "File-based pages",
+      "scenario": "Request /pear/ as files with browser JavaScript disabled.",
+      "expected": "Pear box",
+      "actual": [
+        "Pear box",
+        "Pear box"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Markdown pages",
+      "scenario": "Check the title and body compiled from Markdown with YAML frontmatter.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Markdown pages",
+      "scenario": "Check the title and body compiled from Markdown with YAML frontmatter.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "State management",
+      "scenario": "Click a useState cart twice and check the product heading keeps the same DOM node.",
+      "expected": "1,2,3:true",
+      "actual": [
+        "1,2,3:true",
+        "1,2,3:true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Content collections",
+      "scenario": "Filter a draft from getCollection and check generated BlogData types.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Content collections",
+      "scenario": "Filter a draft from getCollection and check generated BlogData types.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Server functions",
+      "scenario": "Invoke a use server export and read the redirect it returns for a posted quantity.",
+      "expected": "/pear/?count=3",
+      "actual": [
+        "/pear/?count=3",
+        "/pear/?count=3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Server functions",
+      "scenario": "Invoke a use server export and read the redirect it returns for a posted quantity.",
+      "expected": "/pear/?count=3",
+      "actual": [
+        "/pear/?count=3",
+        "/pear/?count=3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Server-side form submission",
+      "scenario": "Submit the production form to its generated action URL and inspect the redirect.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Server-side form submission",
+      "scenario": "Submit the production form to its generated action URL and inspect the redirect.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Form handling",
+      "scenario": "Bind an imported action and forward a posted quantity to the destination.",
+      "expected": "3",
+      "actual": [
+        "3",
+        "3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Progressive enhancement",
+      "scenario": "Submit to a server action with JavaScript disabled and read the destination page.",
+      "expected": "303:Pear box",
+      "actual": [
+        "303:Pear box",
+        "303:Pear box"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "API routes",
+      "scenario": "Fetch a TypeScript GET endpoint from the Node deployment.",
+      "expected": "4",
+      "actual": [
+        "4",
+        "4"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "API routes",
+      "scenario": "Fetch a TypeScript GET endpoint from the Node deployment.",
+      "expected": "4",
+      "actual": [
+        "4",
+        "4"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Content collections",
+      "scenario": "Render both the title and body from a Markdown entry loaded via getCollection.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "Content collections",
+      "scenario": "Render both the title and body from a Markdown entry loaded via getCollection.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "Vite integration",
+      "scenario": "Pass a compile-time value into component frontmatter with vite.define.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Static hosting",
+      "scenario": "Use a hydrated button from the static output without an application server.",
+      "expected": "1,2,3",
+      "actual": [
+        "1,2,3",
+        "1,2,3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "React rendering",
+      "scenario": "Read the React counter before scripts and click it twice with @astrojs/react.",
+      "expected": "1,2,3",
+      "actual": [
+        "1,2,3",
+        "1,2,3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Islands",
+      "scenario": "Reveal a client:visible cart below the fold and interact without replacing the article heading.",
+      "expected": "Pear box:true:3",
+      "actual": [
+        "Pear box:true:3",
+        "Pear box:true:3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Partial hydration",
+      "scenario": "Check for external cart code after scrolling into view and no external JS on the plain article.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Server functions",
+      "scenario": "Invoke an Astro defineAction order with a typed quantity.",
+      "expected": "Reserved 3",
+      "actual": [
+        "Reserved 3",
+        "Reserved 3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "Server functions",
+      "scenario": "Invoke an Astro defineAction order with a typed quantity.",
+      "expected": "Reserved 3",
+      "actual": [
+        "Reserved 3",
+        "Reserved 3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Server-side form submission",
+      "scenario": "Send a native browser POST to the on-demand order page.",
+      "expected": "200:Reserved 3",
+      "actual": [
+        "200:Reserved 3",
+        "200:Reserved 3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "Server-side form submission",
+      "scenario": "Send a native browser POST to the on-demand order page.",
+      "expected": "200:Reserved 3",
+      "actual": [
+        "200:Reserved 3",
+        "200:Reserved 3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Form handling",
+      "scenario": "Render the posted result through Astro.getActionResult.",
+      "expected": "Reserved 3",
+      "actual": [
+        "Reserved 3",
+        "Reserved 3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Progressive enhancement",
+      "scenario": "Submit the same form without scripts and through a client action in the current page.",
+      "expected": "Reserved 3/Reserved 2/41",
+      "actual": [
+        "Reserved 3/Reserved 2/41",
+        "Reserved 3/Reserved 2/41"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "API routes",
+      "scenario": "Request stock data through an on-demand TypeScript endpoint.",
+      "expected": "4",
+      "actual": [
+        "4",
+        "4"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "API routes",
+      "scenario": "Request stock data through an on-demand TypeScript endpoint.",
+      "expected": "4",
+      "actual": [
+        "4",
+        "4"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "File-based pages",
+      "scenario": "Request /pear/ from the App Router directory using a static file host.",
+      "expected": "Pear box",
+      "actual": [
+        "Pear box",
+        "Pear box"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Server components",
+      "scenario": "Render a Node file read in an async Server Component beside an interactive client cart.",
+      "expected": "Pear box:3",
+      "actual": [
+        "Pear box:3",
+        "Pear box:3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Page data loading",
+      "scenario": "Read a local JSON catalog during prerendering and resolve two different products.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Route parameters",
+      "scenario": "Await the [item] parameter to select pear and plum from the same catalog.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Page generation",
+      "scenario": "Enumerate two product URLs with generateStaticParams and inspect the output files.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Static HTML export",
+      "scenario": "Open an article and a dynamic product page from output: export.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Static HTML export",
+      "scenario": "Open an article and a dynamic product page from output: export.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Static hosting",
+      "scenario": "Use the exported product cart on a static host.",
+      "expected": "1,2,3",
+      "actual": [
+        "1,2,3",
+        "1,2,3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Client routing",
+      "scenario": "Navigate via next/link and check whether the browser retained the document.",
+      "expected": "41",
+      "actual": [
+        "41",
+        "41"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Server Actions in static export",
+      "scenario": "Add a server-bound order form to the working static site and inspect the specific build error.",
+      "expected": "Server Actions are not supported with static export",
+      "actual": [
+        "Server Actions are not supported with static export",
+        "Server Actions are not supported with static export"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Server Actions in static export",
+      "scenario": "Add a server-bound order form to the working static site and inspect the specific build error.",
+      "expected": "Server Actions are not supported with static export",
+      "actual": [
+        "Server Actions are not supported with static export",
+        "Server Actions are not supported with static export"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Server functions",
+      "scenario": "Run a use server order handler with a submitted quantity and read its redirect.",
+      "expected": "/pear/?count=3",
+      "actual": [
+        "/pear/?count=3",
+        "/pear/?count=3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "Server functions",
+      "scenario": "Run a use server order handler with a submitted quantity and read its redirect.",
+      "expected": "/pear/?count=3",
+      "actual": [
+        "/pear/?count=3",
+        "/pear/?count=3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Server-side form submission",
+      "scenario": "Submit a browser POST directly to a Server Action and inspect the redirect response.",
+      "expected": "303:3",
+      "actual": [
+        "303:3",
+        "303:3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "Server-side form submission",
+      "scenario": "Submit a browser POST directly to a Server Action and inspect the redirect response.",
+      "expected": "303:3",
+      "actual": [
+        "303:3",
+        "303:3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Progressive enhancement",
+      "scenario": "Submit a Server Component form with JavaScript disabled and verify the destination product.",
+      "expected": "Pear box",
+      "actual": [
+        "Pear box",
+        "Pear box"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "API routes",
+      "scenario": "Call an App Router GET handler serving stock as a standard JSON Response.",
+      "expected": "4",
+      "actual": [
+        "4",
+        "4"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "API routes",
+      "scenario": "Call an App Router GET handler serving stock as a standard JSON Response.",
+      "expected": "4",
+      "actual": [
+        "4",
+        "4"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "State management",
+      "scenario": "Update a useSignal twice in Chromium with default preloading.",
+      "expected": "1,2,3:true",
+      "actual": [
+        "1,2,3:true",
+        "1,2,3:true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "File-based pages",
+      "scenario": "Request /pear/ from routes/[sku]/index.tsx with scripts disabled.",
+      "expected": "Pear box",
+      "actual": [
+        "Pear box",
+        "Pear box"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Static HTML export",
+      "scenario": "Generate HTML for the article and product with the static adapter.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "tooling",
+      "name": "Static HTML export",
+      "scenario": "Generate HTML for the article and product with the static adapter.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Static hosting",
+      "scenario": "Serve a generated product page and use its cart on a file-only host.",
+      "expected": "1,2,3",
+      "actual": [
+        "1,2,3",
+        "1,2,3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Page data loading",
+      "scenario": "Read routeLoader$ product data before any browser scripts run.",
+      "expected": "Pear box:1",
+      "actual": [
+        "Pear box:1",
+        "Pear box:1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Resumability",
+      "scenario": "Resume the serialized minimum quantity on the first click without replacing the heading.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Route generation",
+      "scenario": "Build both sets of parameters supplied by onStaticGenerate.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "tooling",
+      "name": "Route generation",
+      "scenario": "Build both sets of parameters supplied by onStaticGenerate.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "tooling",
+      "name": "Vite integration",
+      "scenario": "Build both client and static generation entries with the Qwik Vite plugins.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Scoped styles",
+      "scenario": "Compare a paragraph in the scoped component to an unscoped paragraph in its parent.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Lazy chunks",
+      "scenario": "With the preloader disabled, correlate the button’s handler URL with script requests at load and on each click.",
+      "expected": "click-1",
+      "actual": [
+        "click-1",
+        "click-1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "tooling",
+      "name": "Lazy chunks",
+      "scenario": "With the preloader disabled, correlate the button’s handler URL with script requests at load and on each click.",
+      "expected": "click-1",
+      "actual": [
+        "click-1",
+        "click-1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "tooling",
+      "name": "Sitemap generation",
+      "scenario": "Read the static adapter’s sitemap for the product.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "State management",
+      "scenario": "Share useState across page and button components through SSR and two clicks.",
+      "expected": "1,2,3",
+      "actual": [
+        "1,2,3",
+        "1,2,3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Static HTML export",
+      "scenario": "Open both pages from nuxt generate on a static file server.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "Static HTML export",
+      "scenario": "Open both pages from nuxt generate on a static file server.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Static hosting",
+      "scenario": "Use a prerendered product cart with only .output/public served.",
+      "expected": "1,2,3",
+      "actual": [
+        "1,2,3",
+        "1,2,3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Link prefetch",
+      "scenario": "Hover an interaction-prefetch NuxtLink and read the target payload before navigation.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Client routing",
+      "scenario": "Follow NuxtLink and verify the JavaScript context survives navigation.",
+      "expected": "41",
+      "actual": [
+        "41",
+        "41"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Code splitting",
+      "scenario": "Identify an article script requested on navigation or hover but absent on initial product load.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "Code splitting",
+      "scenario": "Identify an article script requested on navigation or hover but absent on initial product load.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "File-based pages",
+      "scenario": "Request /pear/ from the +page.svelte directory on a file host.",
+      "expected": "Pear box",
+      "actual": [
+        "Pear box",
+        "Pear box"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Static HTML export",
+      "scenario": "Use compiled adapter-static output with a server-loaded article and interactive product.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "tooling",
+      "name": "Static HTML export",
+      "scenario": "Use compiled adapter-static output with a server-loaded article and interactive product.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Link prefetch",
+      "scenario": "Hover a data-sveltekit-preload-data link and inspect the request before navigation.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Route preloading",
+      "scenario": "Check the preloaded server data for the requested article body.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Client routing",
+      "scenario": "Follow the internal article link and check that the browser retained its JavaScript context.",
+      "expected": "41",
+      "actual": [
+        "41",
+        "41"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Code splitting",
+      "scenario": "Confirm a separate article module arrives only after hovering or following its link.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "tooling",
+      "name": "Code splitting",
+      "scenario": "Confirm a separate article module arrives only after hovering or following its link.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Progressive enhancement",
+      "scenario": "Post the same enhanced form without scripts and with scripts while retaining the active page.",
+      "expected": "Reserved 3/Reserved 2/41",
+      "actual": [
+        "Reserved 3/Reserved 2/41",
+        "Reserved 3/Reserved 2/41"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "API routes",
+      "scenario": "Request live stock data from a +server.js route on the Node adapter.",
+      "expected": "4",
+      "actual": [
+        "4",
+        "4"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "API routes",
+      "scenario": "Request live stock data from a +server.js route on the Node adapter.",
+      "expected": "4",
+      "actual": [
+        "4",
+        "4"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18328922670,
+    "artifact_digest": "sha256:84224bdd1f170be3e345bc61e09b9001963008ec367d95464daebc399eb9827d",
+    "revision": "841c42f8a7a0c012480015522dacfff41ea02672",
+    "run": 52963709582,
+    "job": 163982546088
+  }
+}

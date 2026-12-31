@@ -1,0 +1,3385 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "engines",
+  "revision": "118b9283055b631cf6d5d610b367ef30ff438b7d",
+  "run": "52963459664",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:25:23.462544+00:00",
+  "rows": [
+    {
+      "id": "opon",
+      "track": "engine",
+      "name": "Regular expressions",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Capture a word and number, then reorder the groups in a replacement.",
+      "expected": "17/fox",
+      "actual": [
+        "17/fox",
+        "17/fox"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "engine",
+      "name": "JSON parsing",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Parse an array of two records and sum their numeric fields.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "engine",
+      "name": "Exception handling",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Catch a RangeError inside JavaScript and recover its name and message.",
+      "expected": "RangeError: range",
+      "actual": [
+        "RangeError: range",
+        "RangeError: range"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "engine",
+      "name": "Typed arrays",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Write through a shared Uint8Array view and read the wrapped bytes from the original array.",
+      "expected": "1,9,2",
+      "actual": [
+        "1,9,2",
+        "1,9,2"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "engine",
+      "name": "Internationalization",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Format 12,345 in German with grouping and two fractional digits.",
+      "expected": "12.345,00",
+      "actual": [
+        "12.345,00",
+        "12.345,00"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "engine",
+      "name": "Shared memory",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Write through one view over a SharedArrayBuffer and read from another in the same thread.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "engine",
+      "name": "Promises and microtasks",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Chain two promise callbacks and confirm synchronous work completes first.",
+      "expected": "sync,6,42",
+      "actual": [
+        "sync,6,42",
+        "sync,6,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "engine",
+      "name": "Module loading",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Import a sibling ES module and call an exported function that changes a live binding.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "engine",
+      "name": "Module namespaces",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Read a live named export and an unchanged default value from a module namespace.",
+      "expected": "40,42",
+      "actual": [
+        "40,42",
+        "40,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "engine",
+      "name": "Binary serialization",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Round-trip an object through bjson, changing the original before decoding.",
+      "expected": "river-18",
+      "actual": [
+        "river-18",
+        "river-18"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "engine",
+      "name": "Memory reporting",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Run a script with -d and check the shell prints a memory report with numeric values.",
+      "expected": "script and report",
+      "actual": [
+        "script and report",
+        "script and report"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "engine",
+      "name": "TypeScript loading",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Strip an annotated parameter and return type while evaluating a local TypeScript file.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "engine",
+      "name": "Bytecode serialization",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Write Opon bytecode and execute the bytecode file after removing its input script.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "runtime",
+      "name": "Script execution",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Run a file that calculates the sum of the squares of 3 and 4.",
+      "expected": "25",
+      "actual": [
+        "25",
+        "25"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "runtime",
+      "name": "TypeScript loading",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Execute a local .ts file with a type alias and annotated function.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "runtime",
+      "name": "ES module loading",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Import a sibling ES module and verify a named binding changes after a function call.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "runtime",
+      "name": "CommonJS loading",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Require a local .cjs file twice and verify both references share one exported object.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "runtime",
+      "name": "Top-level await",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Suspend an ES module until a promise resolves and double its value.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "runtime",
+      "name": "Timers",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Set a one-shot timer and verify that it runs after the rest of the script.",
+      "expected": "ready",
+      "actual": [
+        "ready",
+        "ready"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "runtime",
+      "name": "Promises and microtasks",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Confirm queueMicrotask runs before a zero-delay timer in the CLI.",
+      "expected": "now,job,timer",
+      "actual": [
+        "now,job,timer",
+        "now,job,timer"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "runtime",
+      "name": "File system API",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Write text to a scratch file and read it again through the standard library.",
+      "expected": "oak-42",
+      "actual": [
+        "oak-42",
+        "oak-42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "runtime",
+      "name": "Binary serialization",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Encode and decode a nested array with the CLI’s bjson module.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "runtime",
+      "name": "Shared memory",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Read a value through a second typed view sharing the same SharedArrayBuffer.",
+      "expected": "17",
+      "actual": [
+        "17",
+        "17"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "runtime",
+      "name": "Node.js compatibility",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Enable the experimental Node layer and join two path segments using node:path.",
+      "expected": "a/b",
+      "actual": [
+        "a/b",
+        "a/b"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "runtime",
+      "name": "Standard input",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Read a small program from standard input and print its computed result.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "runtime",
+      "name": "Standalone binary",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Build an Opon executable, remove the input script and run the executable.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "runtime",
+      "name": "Bytecode serialization",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Write a compiled program to an .opbc file and run its array reduction through the CLI.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "runtime",
+      "name": "Memory reporting",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Check the CLI emits memory statistics at exit after processing an array.",
+      "expected": "script and report",
+      "actual": [
+        "script and report",
+        "script and report"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "track": "runtime",
+      "name": "Worker threads",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "scenario": "Open a worker module, send a number and receive a doubled result.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "track": "engine",
+      "name": "Regular expressions",
+      "version": "0.22.0",
+      "scenario": "Capture a word and number, then reorder the groups in a replacement.",
+      "expected": "17/fox",
+      "actual": [
+        "17/fox",
+        "17/fox"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "track": "engine",
+      "name": "JSON parsing",
+      "version": "0.22.0",
+      "scenario": "Parse an array of two records and sum their numeric fields.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "track": "engine",
+      "name": "Typed arrays",
+      "version": "0.22.0",
+      "scenario": "Write through a shared Uint8Array view and read the wrapped bytes from the original array.",
+      "expected": "1,9,2",
+      "actual": [
+        "1,9,2",
+        "1,9,2"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "track": "engine",
+      "name": "Internationalization",
+      "version": "0.22.0",
+      "scenario": "Format 12,345 in German with grouping and two fractional digits.",
+      "expected": "12.345,00",
+      "actual": [
+        "12.345,00",
+        "12.345,00"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "track": "engine",
+      "name": "Temporal API",
+      "version": "0.22.0",
+      "scenario": "Advance a Temporal.PlainDate by one day across the 2024 leap day.",
+      "expected": "2024-02-29",
+      "actual": [
+        "2024-02-29",
+        "2024-02-29"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "track": "engine",
+      "name": "Promise objects",
+      "version": "0.22.0",
+      "scenario": "Construct a JavaScript promise, chain a handler and inspect both objects.",
+      "expected": "true,true,true",
+      "actual": [
+        "true,true,true",
+        "true,true,true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "track": "engine",
+      "name": "Promises and microtasks",
+      "version": "0.22.0",
+      "scenario": "Chain two promise callbacks and confirm synchronous work completes first.",
+      "expected": "sync,6,42",
+      "actual": [
+        "sync,6,42",
+        "sync,6,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "track": "engine",
+      "name": "Promise resolvers",
+      "version": "0.22.0",
+      "scenario": "Settle a promise with its external resolver and observe the fulfillment value.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "track": "engine",
+      "name": "Module loading",
+      "version": "0.22.0",
+      "scenario": "Import a sibling ES module and call an exported function that changes a live binding.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "track": "engine",
+      "name": "Module namespaces",
+      "version": "0.22.0",
+      "scenario": "Read a live named export and an unchanged default value from a module namespace.",
+      "expected": "40,42",
+      "actual": [
+        "40,42",
+        "40,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "track": "engine",
+      "name": "Exception stacks",
+      "version": "0.22.0",
+      "scenario": "Throw inside a named function and look for that function in the JavaScript error stack.",
+      "expected": "found",
+      "actual": [
+        "found",
+        "found"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "track": "engine",
+      "name": "Syntax tree inspection",
+      "version": "0.22.0",
+      "scenario": "Ask the Boa CLI to print a parsed JSON syntax tree and locate a call expression.",
+      "expected": "call node",
+      "actual": [
+        "call node",
+        "call node"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "track": "engine",
+      "name": "Bytecode tracing",
+      "version": "0.22.0",
+      "scenario": "Enable Boa tracing and verify instruction output accompanies a computed result.",
+      "expected": "instructions and result",
+      "actual": [
+        "instructions and result",
+        "instructions and result"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hermes",
+      "track": "engine",
+      "name": "Regular expressions",
+      "version": "0.13.0 release asset ·   Hermes release version: 0.12.0   HBC bytecode version: 96",
+      "scenario": "Capture a word and number, then reorder the groups in a replacement.",
+      "expected": "17/fox",
+      "actual": [
+        "17/fox",
+        "17/fox"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hermes",
+      "track": "engine",
+      "name": "JSON parsing",
+      "version": "0.13.0 release asset ·   Hermes release version: 0.12.0   HBC bytecode version: 96",
+      "scenario": "Parse an array of two records and sum their numeric fields.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hermes",
+      "track": "engine",
+      "name": "Script execution",
+      "version": "0.13.0 release asset ·   Hermes release version: 0.12.0   HBC bytecode version: 96",
+      "scenario": "Run a script that computes the sum of the first nine positive integers.",
+      "expected": "45",
+      "actual": [
+        "45",
+        "45"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hermes",
+      "track": "engine",
+      "name": "Typed arrays",
+      "version": "0.13.0 release asset ·   Hermes release version: 0.12.0   HBC bytecode version: 96",
+      "scenario": "Write through a shared Uint8Array view and read the wrapped bytes from the original array.",
+      "expected": "1,9,2",
+      "actual": [
+        "1,9,2",
+        "1,9,2"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hermes",
+      "track": "engine",
+      "name": "Internationalization",
+      "version": "0.13.0 release asset ·   Hermes release version: 0.12.0   HBC bytecode version: 96",
+      "scenario": "Format 12,345 in German with grouping and two fractional digits.",
+      "expected": "12.345,00",
+      "actual": [
+        "exit 1 (ReferenceError)",
+        "exit 1 (ReferenceError)"
+      ],
+      "passed": false
+    },
+    {
+      "id": "hermes",
+      "track": "engine",
+      "name": "Promises and microtasks",
+      "version": "0.13.0 release asset ·   Hermes release version: 0.12.0   HBC bytecode version: 96",
+      "scenario": "Chain two promise callbacks and confirm synchronous work completes first.",
+      "expected": "sync,6,42",
+      "actual": [
+        "sync,6,42",
+        "sync,6,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hermes",
+      "track": "engine",
+      "name": "Exception stacks",
+      "version": "0.13.0 release asset ·   Hermes release version: 0.12.0   HBC bytecode version: 96",
+      "scenario": "Throw inside a named function and look for that function in the JavaScript error stack.",
+      "expected": "found",
+      "actual": [
+        "found",
+        "found"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hermes",
+      "track": "engine",
+      "name": "Bytecode serialization",
+      "version": "0.13.0 release asset ·   Hermes release version: 0.12.0   HBC bytecode version: 96",
+      "scenario": "Compile a program to Hermes bytecode and run the saved file without the source.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "track": "engine",
+      "name": "Regular expressions",
+      "version": "115.10.0-1",
+      "scenario": "Capture a word and number, then reorder the groups in a replacement.",
+      "expected": "17/fox",
+      "actual": [
+        "17/fox",
+        "17/fox"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "track": "engine",
+      "name": "JSON parsing",
+      "version": "115.10.0-1",
+      "scenario": "Parse an array of two records and sum their numeric fields.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "track": "engine",
+      "name": "Script execution",
+      "version": "115.10.0-1",
+      "scenario": "Run a script that computes the sum of the first nine positive integers.",
+      "expected": "45",
+      "actual": [
+        "45",
+        "45"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "track": "engine",
+      "name": "Internationalization",
+      "version": "115.10.0-1",
+      "scenario": "Format 12,345 in German with grouping and two fractional digits.",
+      "expected": "12.345,00",
+      "actual": [
+        "12.345,00",
+        "12.345,00"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "track": "engine",
+      "name": "Temporal API",
+      "version": "115.10.0-1",
+      "scenario": "Advance a Temporal.PlainDate by one day across the 2024 leap day.",
+      "expected": "2024-02-29",
+      "actual": [
+        "exit 3 (ReferenceError)",
+        "exit 3 (ReferenceError)"
+      ],
+      "passed": false
+    },
+    {
+      "id": "spidermonkey",
+      "track": "engine",
+      "name": "WebAssembly API",
+      "version": "115.10.0-1",
+      "scenario": "Compile and instantiate a minimal inline WebAssembly module, then call its export.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "track": "engine",
+      "name": "Promise objects",
+      "version": "115.10.0-1",
+      "scenario": "Construct a JavaScript promise, chain a handler and inspect both objects.",
+      "expected": "true,true,true",
+      "actual": [
+        "true,true,true",
+        "true,true,true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "track": "engine",
+      "name": "Promises and microtasks",
+      "version": "115.10.0-1",
+      "scenario": "Chain two promise callbacks and confirm synchronous work completes first.",
+      "expected": "sync,6,42",
+      "actual": [
+        "sync,6,42",
+        "sync,6,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "track": "engine",
+      "name": "Module loading",
+      "version": "115.10.0-1",
+      "scenario": "Import a sibling ES module and call an exported function that changes a live binding.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "track": "engine",
+      "name": "Module namespaces",
+      "version": "115.10.0-1",
+      "scenario": "Read a live named export and an unchanged default value from a module namespace.",
+      "expected": "40,42",
+      "actual": [
+        "40,42",
+        "40,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "track": "engine",
+      "name": "Top-level await",
+      "version": "115.10.0-1",
+      "scenario": "Await a fulfilled promise at the top level of an ES module.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "track": "engine",
+      "name": "Exception stacks",
+      "version": "115.10.0-1",
+      "scenario": "Throw inside a named function and look for that function in the JavaScript error stack.",
+      "expected": "found",
+      "actual": [
+        "found",
+        "found"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "track": "engine",
+      "name": "Execution realms",
+      "version": "115.10.0-1",
+      "scenario": "Set a property in a new shell global and confirm it is absent from the original.",
+      "expected": "42,undefined",
+      "actual": [
+        "42,undefined",
+        "42,undefined"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "track": "engine",
+      "name": "Structured clone",
+      "version": "115.10.0-1",
+      "scenario": "Serialize a nested object with the shell, mutate the original, then deserialize the copy.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "Regular expressions",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Capture a word and number, then reorder the groups in a replacement.",
+      "expected": "17/fox",
+      "actual": [
+        "17/fox",
+        "17/fox"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "JSON parsing",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Parse an array of two records and sum their numeric fields.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "Script execution",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Run a script that computes the sum of the first nine positive integers.",
+      "expected": "45",
+      "actual": [
+        "45",
+        "45"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "Exception handling",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Catch a RangeError inside JavaScript and recover its name and message.",
+      "expected": "RangeError: range",
+      "actual": [
+        "RangeError: range",
+        "RangeError: range"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "Internationalization",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Format 12,345 in German with grouping and two fractional digits.",
+      "expected": "12.345,00",
+      "actual": [
+        "12.345,00",
+        "12.345,00"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "Temporal API",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Advance a Temporal.PlainDate by one day across the 2024 leap day.",
+      "expected": "2024-02-29",
+      "actual": [
+        "ReferenceError",
+        "ReferenceError"
+      ],
+      "passed": false
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "WebAssembly API",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Compile and instantiate a minimal inline WebAssembly module, then call its export.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "Weak references",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Dereference a WeakRef while its JavaScript target is still alive.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "Finalizers",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Register and unregister a target before collection. No finalizer timing is measured.",
+      "expected": "true,false",
+      "actual": [
+        "true,false",
+        "true,false"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "Atomics",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Add to an Int32Array with Atomics and read back the result in one thread.",
+      "expected": "35,42",
+      "actual": [
+        "35,42",
+        "35,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "Promise objects",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Construct a JavaScript promise, chain a handler and inspect both objects.",
+      "expected": "true,true,true",
+      "actual": [
+        "true,true,true",
+        "true,true,true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "Embedding API",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Create a C embedding, evaluate an arithmetic expression and read the numeric result in C.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "Native extensions",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Expose a native C callback to JavaScript and invoke it with 21 to obtain its double.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "Garbage collection",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Request collection manually and verify an array still referenced by the global object remains usable.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "Execution realms",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Create two contexts in one group and verify a global set in the first is absent in the second.",
+      "expected": "1,42",
+      "actual": [
+        "1,42",
+        "1,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "Syntax checking",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Check valid and invalid syntax separately, then confirm the valid assignment was never executed.",
+      "expected": "1,0,0",
+      "actual": [
+        "1,0,0",
+        "1,0,0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "Typed array bridge",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Expose native bytes without copying them and observe an indexed JavaScript write from C.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "Value retention",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Protect a value in the host, request collection and read it in a later script.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "Promise bridge",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Create a deferred promise in C and observe its JavaScript handler after resolving from C.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "javascriptcore",
+      "track": "engine",
+      "name": "Promises and microtasks",
+      "version": "2.52.6-0ubuntu0.24.04.2",
+      "scenario": "Observe synchronous code followed by two promise callbacks before evaluating a second script.",
+      "expected": "1,6,42",
+      "actual": [
+        "1,6,42",
+        "1,6,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "track": "engine",
+      "name": "Regular expressions",
+      "version": "3.0.0",
+      "scenario": "Capture a word and number, then reorder the groups in a replacement.",
+      "expected": "17/fox",
+      "actual": [
+        "17/fox",
+        "17/fox"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "track": "engine",
+      "name": "JSON parsing",
+      "version": "3.0.0",
+      "scenario": "Parse an array of two records and sum their numeric fields.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "track": "engine",
+      "name": "Typed arrays",
+      "version": "3.0.0",
+      "scenario": "Write through a shared Uint8Array view and read the wrapped bytes from the original array.",
+      "expected": "1,9,2",
+      "actual": [
+        "1,9,2",
+        "1,9,2"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "track": "engine",
+      "name": "Big integers",
+      "version": "3.0.0",
+      "scenario": "Multiply a BigInt above the safe Number range by three.",
+      "expected": "27021597764222979",
+      "actual": [
+        "27021597764222979",
+        "27021597764222979"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "track": "engine",
+      "name": "Shared memory",
+      "version": "3.0.0",
+      "scenario": "Write through one view over a SharedArrayBuffer and read from another in the same thread.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "track": "engine",
+      "name": "Promise objects",
+      "version": "3.0.0",
+      "scenario": "Construct a JavaScript promise, chain a handler and inspect both objects.",
+      "expected": "true,true,true",
+      "actual": [
+        "true,true,true",
+        "true,true,true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "track": "engine",
+      "name": "Promises and microtasks",
+      "version": "3.0.0",
+      "scenario": "Chain two promise callbacks and confirm synchronous work completes first.",
+      "expected": "sync,6,42",
+      "actual": [
+        "sync,6,42",
+        "sync,6,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "track": "engine",
+      "name": "Module loading",
+      "version": "3.0.0",
+      "scenario": "Import a sibling ES module and call an exported function that changes a live binding.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "track": "engine",
+      "name": "Module namespaces",
+      "version": "3.0.0",
+      "scenario": "Read a live named export and an unchanged default value from a module namespace.",
+      "expected": "40,42",
+      "actual": [
+        "40,42",
+        "40,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "track": "engine",
+      "name": "Dynamic imports",
+      "version": "3.0.0",
+      "scenario": "Read the default export via import() in the stock shell and again using a C host with an import callback.",
+      "expected": "CLI 40, host 40",
+      "actual": [
+        "CLI RangeError, host 40",
+        "CLI RangeError, host 40"
+      ],
+      "passed": false
+    },
+    {
+      "id": "jerryscript",
+      "track": "engine",
+      "name": "Exception stacks",
+      "version": "3.0.0",
+      "scenario": "Throw inside a named function and look for that function in the JavaScript error stack.",
+      "expected": "found",
+      "actual": [
+        "missing",
+        "missing"
+      ],
+      "passed": false
+    },
+    {
+      "id": "jerryscript",
+      "track": "engine",
+      "name": "Execution realms",
+      "version": "3.0.0",
+      "scenario": "Create two globals through the JerryScript CLI realm helper and check isolated variables.",
+      "expected": "42,undefined",
+      "actual": [
+        "42,undefined",
+        "42,undefined"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "track": "engine",
+      "name": "Embedding API",
+      "version": "3.0.0",
+      "scenario": "Create a C embedding, evaluate an arithmetic expression and read the numeric result in C.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "track": "engine",
+      "name": "Native extensions",
+      "version": "3.0.0",
+      "scenario": "Expose a native C callback to JavaScript and invoke it with 21 to obtain its double.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "track": "engine",
+      "name": "Garbage collection",
+      "version": "3.0.0",
+      "scenario": "Request collection manually and verify an array still referenced by the global object remains usable.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "track": "engine",
+      "name": "Host object bridge",
+      "version": "3.0.0",
+      "scenario": "Attach an integer to a JavaScript object via a native pointer and retrieve it from C.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "track": "engine",
+      "name": "Feature detection",
+      "version": "3.0.0",
+      "scenario": "Query the C feature flags for JSON and typed arrays in this build.",
+      "expected": "1,1",
+      "actual": [
+        "1,1",
+        "1,1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Regular expressions",
+      "version": "2026-06-04",
+      "scenario": "Capture a word and number, then reorder the groups in a replacement.",
+      "expected": "17/fox",
+      "actual": [
+        "17/fox",
+        "17/fox"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "JSON parsing",
+      "version": "2026-06-04",
+      "scenario": "Parse an array of two records and sum their numeric fields.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Script execution",
+      "version": "2026-06-04",
+      "scenario": "Run a script that computes the sum of the first nine positive integers.",
+      "expected": "45",
+      "actual": [
+        "45",
+        "45"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Exception handling",
+      "version": "2026-06-04",
+      "scenario": "Catch a RangeError inside JavaScript and recover its name and message.",
+      "expected": "RangeError: range",
+      "actual": [
+        "RangeError: range",
+        "RangeError: range"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Shared memory",
+      "version": "2026-06-04",
+      "scenario": "Write through one view over a SharedArrayBuffer and read from another in the same thread.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Promise objects",
+      "version": "2026-06-04",
+      "scenario": "Construct a JavaScript promise, chain a handler and inspect both objects.",
+      "expected": "true,true,true",
+      "actual": [
+        "true,true,true",
+        "true,true,true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Promises and microtasks",
+      "version": "2026-06-04",
+      "scenario": "Chain two promise callbacks and confirm synchronous work completes first.",
+      "expected": "sync,6,42",
+      "actual": [
+        "sync,6,42",
+        "sync,6,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Module loading",
+      "version": "2026-06-04",
+      "scenario": "Import a sibling ES module and call an exported function that changes a live binding.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Module namespaces",
+      "version": "2026-06-04",
+      "scenario": "Read a live named export and an unchanged default value from a module namespace.",
+      "expected": "40,42",
+      "actual": [
+        "40,42",
+        "40,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Timers",
+      "version": "2026-06-04",
+      "scenario": "Run a timer from the shell’s os module after synchronous setup.",
+      "expected": "ready",
+      "actual": [
+        "ready",
+        "ready"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "File system API",
+      "version": "2026-06-04",
+      "scenario": "Write and close a temporary file with the std module, then read it back.",
+      "expected": "oak-42",
+      "actual": [
+        "oak-42",
+        "oak-42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Memory reporting",
+      "version": "2026-06-04",
+      "scenario": "Run a script with -d and check the shell prints a memory report with numeric values.",
+      "expected": "script and report",
+      "actual": [
+        "script and report",
+        "script and report"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Worker threads",
+      "version": "2026-06-04",
+      "scenario": "Launch a worker file, double a value it receives and post the result to the parent.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Embedding API",
+      "version": "2026-06-04",
+      "scenario": "Create a C embedding, evaluate an arithmetic expression and read the numeric result in C.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Native extensions",
+      "version": "2026-06-04",
+      "scenario": "Expose a native C callback to JavaScript and invoke it with 21 to obtain its double.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Garbage collection",
+      "version": "2026-06-04",
+      "scenario": "Request collection manually and verify an array still referenced by the global object remains usable.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Memory limits",
+      "version": "2026-06-04",
+      "scenario": "Set a 4 MiB allocation ceiling and request an 8 MiB buffer. After the rejection, evaluate arithmetic.",
+      "expected": "rejected,42",
+      "actual": [
+        "rejected,42",
+        "rejected,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Execution interruption",
+      "version": "2026-06-04",
+      "scenario": "Interrupt a bounded loop, check for an exception and verify the context can run another script.",
+      "expected": "1,1,42",
+      "actual": [
+        "1,1,42",
+        "1,1,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Promise rejection tracking",
+      "version": "2026-06-04",
+      "scenario": "Count the host notifications when a rejected promise first lacks a handler and then gains one.",
+      "expected": "1,1",
+      "actual": [
+        "1,1",
+        "1,1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Typed array bridge",
+      "version": "2026-06-04",
+      "scenario": "Read the exact byte range for a typed array created by JavaScript and multiply its elements in C.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "track": "engine",
+      "name": "Bytecode serialization",
+      "version": "2026-06-04",
+      "scenario": "Compile an expression in memory, serialize it, then reload and run the same trusted bytecode.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "track": "engine",
+      "name": "Regular expressions",
+      "version": "0.19.0",
+      "scenario": "Capture a word and number, then reorder the groups in a replacement.",
+      "expected": "17/fox",
+      "actual": [
+        "17/fox",
+        "17/fox"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "track": "engine",
+      "name": "JSON parsing",
+      "version": "0.19.0",
+      "scenario": "Parse an array of two records and sum their numeric fields.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "track": "engine",
+      "name": "Exception handling",
+      "version": "0.19.0",
+      "scenario": "Catch a RangeError inside JavaScript and recover its name and message.",
+      "expected": "RangeError: range",
+      "actual": [
+        "RangeError: range",
+        "RangeError: range"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "track": "engine",
+      "name": "WebAssembly API",
+      "version": "0.19.0",
+      "scenario": "Compile and instantiate a minimal inline WebAssembly module, then call its export.",
+      "expected": "42",
+      "actual": [
+        "exit 1 (ReferenceError)",
+        "exit 1 (ReferenceError)"
+      ],
+      "passed": false
+    },
+    {
+      "id": "quickjs-ng",
+      "track": "engine",
+      "name": "Promise objects",
+      "version": "0.19.0",
+      "scenario": "Construct a JavaScript promise, chain a handler and inspect both objects.",
+      "expected": "true,true,true",
+      "actual": [
+        "true,true,true",
+        "true,true,true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "track": "engine",
+      "name": "Promises and microtasks",
+      "version": "0.19.0",
+      "scenario": "Chain two promise callbacks and confirm synchronous work completes first.",
+      "expected": "sync,6,42",
+      "actual": [
+        "sync,6,42",
+        "sync,6,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "track": "engine",
+      "name": "Module loading",
+      "version": "0.19.0",
+      "scenario": "Import a sibling ES module and call an exported function that changes a live binding.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "track": "engine",
+      "name": "Module namespaces",
+      "version": "0.19.0",
+      "scenario": "Read a live named export and an unchanged default value from a module namespace.",
+      "expected": "40,42",
+      "actual": [
+        "40,42",
+        "40,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "track": "engine",
+      "name": "Timers",
+      "version": "0.19.0",
+      "scenario": "Run a timer from the shell’s os module after synchronous setup.",
+      "expected": "ready",
+      "actual": [
+        "ready",
+        "ready"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "track": "engine",
+      "name": "File system API",
+      "version": "0.19.0",
+      "scenario": "Write and close a temporary file with the std module, then read it back.",
+      "expected": "oak-42",
+      "actual": [
+        "oak-42",
+        "oak-42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "track": "engine",
+      "name": "Binary serialization",
+      "version": "0.19.0",
+      "scenario": "Round-trip an object through bjson, changing the original before decoding.",
+      "expected": "river-18",
+      "actual": [
+        "river-18",
+        "river-18"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "track": "engine",
+      "name": "Memory reporting",
+      "version": "0.19.0",
+      "scenario": "Run a script with -d and check the shell prints a memory report with numeric values.",
+      "expected": "script and report",
+      "actual": [
+        "script and report",
+        "script and report"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "track": "engine",
+      "name": "Standalone binary",
+      "version": "0.19.0",
+      "scenario": "Compile a local script into an executable and run it with the source removed.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "track": "engine",
+      "name": "Worker threads",
+      "version": "0.19.0",
+      "scenario": "Launch a worker file, double a value it receives and post the result to the parent.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "track": "engine",
+      "name": "Regular expressions",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "scenario": "Capture a word and number, then reorder the groups in a replacement.",
+      "expected": "17/fox",
+      "actual": [
+        "17/fox",
+        "17/fox"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "track": "engine",
+      "name": "JSON parsing",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "scenario": "Parse an array of two records and sum their numeric fields.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "track": "engine",
+      "name": "Script execution",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "scenario": "Run a script that computes the sum of the first nine positive integers.",
+      "expected": "45",
+      "actual": [
+        "45",
+        "45"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "track": "engine",
+      "name": "Exception handling",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "scenario": "Catch a RangeError inside JavaScript and recover its name and message.",
+      "expected": "RangeError: range",
+      "actual": [
+        "RangeError: range",
+        "RangeError: range"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "track": "engine",
+      "name": "Internationalization",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "scenario": "Format 12,345 in German with grouping and two fractional digits.",
+      "expected": "12.345,00",
+      "actual": [
+        "12.345,00",
+        "12.345,00"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "track": "engine",
+      "name": "WebAssembly API",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "scenario": "Compile and instantiate a minimal inline WebAssembly module, then call its export.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "track": "engine",
+      "name": "Weak references",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "scenario": "Dereference a WeakRef while its JavaScript target is still alive.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "track": "engine",
+      "name": "Finalizers",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "scenario": "Register and unregister a target before collection. No finalizer timing is measured.",
+      "expected": "true,false",
+      "actual": [
+        "true,false",
+        "true,false"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "track": "engine",
+      "name": "Promise objects",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "scenario": "Construct a JavaScript promise, chain a handler and inspect both objects.",
+      "expected": "true,true,true",
+      "actual": [
+        "true,true,true",
+        "true,true,true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "track": "engine",
+      "name": "Promises and microtasks",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "scenario": "Chain two promise callbacks and confirm synchronous work completes first.",
+      "expected": "sync,6,42",
+      "actual": [
+        "sync,6,42",
+        "sync,6,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "track": "engine",
+      "name": "Module loading",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "scenario": "Import a sibling ES module and call an exported function that changes a live binding.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "track": "engine",
+      "name": "Module namespaces",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "scenario": "Read a live named export and an unchanged default value from a module namespace.",
+      "expected": "40,42",
+      "actual": [
+        "40,42",
+        "40,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "track": "engine",
+      "name": "Top-level await",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "scenario": "Await a fulfilled promise at the top level of an ES module.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "track": "engine",
+      "name": "Dynamic imports",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "scenario": "Dynamically import a local module and read its default export.",
+      "expected": "40",
+      "actual": [
+        "40",
+        "40"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "track": "engine",
+      "name": "Binary serialization",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "scenario": "Round-trip nested data through the V8 serializer exposed by Node and mutate the original.",
+      "expected": "oak,42",
+      "actual": [
+        "oak,42",
+        "oak,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "track": "engine",
+      "name": "Code caching",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "scenario": "Create V8 cache data for a script in Node and use it to run the same source again.",
+      "expected": "accepted,42",
+      "actual": [
+        "accepted,42",
+        "accepted,42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "track": "engine",
+      "name": "Memory reporting",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "scenario": "Read V8 heap statistics through Node and compare used, total and maximum heap sizes.",
+      "expected": "true,true,true",
+      "actual": [
+        "true,true,true",
+        "true,true,true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "v8",
+      "track": "engine",
+      "name": "Exception stacks",
+      "version": "13.6.233.17-node.66 via Node v24.24.0",
+      "scenario": "Throw inside a named function and look for that function in the JavaScript error stack.",
+      "expected": "found",
+      "actual": [
+        "found",
+        "found"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Script execution",
+      "version": "v24.24.0",
+      "scenario": "Run a file that calculates the sum of the squares of 3 and 4.",
+      "expected": "25",
+      "actual": [
+        "25",
+        "25"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "TypeScript loading",
+      "version": "v24.24.0",
+      "scenario": "Execute a local .ts file with a type alias and annotated function.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "ES module loading",
+      "version": "v24.24.0",
+      "scenario": "Import a sibling ES module and verify a named binding changes after a function call.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "CommonJS loading",
+      "version": "v24.24.0",
+      "scenario": "Require a local .cjs file twice and verify both references share one exported object.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Dynamic imports",
+      "version": "v24.24.0",
+      "scenario": "Use import() to load a local ES module and read its default export.",
+      "expected": "40",
+      "actual": [
+        "40",
+        "40"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Top-level await",
+      "version": "v24.24.0",
+      "scenario": "Suspend an ES module until a promise resolves and double its value.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Timers",
+      "version": "v24.24.0",
+      "scenario": "Set a one-shot timer and verify that it runs after the rest of the script.",
+      "expected": "ready",
+      "actual": [
+        "ready",
+        "ready"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Blob API",
+      "version": "v24.24.0",
+      "scenario": "Slice a multipart UTF-8 Blob at a byte boundary and decode its final bytes.",
+      "expected": "é",
+      "actual": [
+        "é",
+        "é"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "FormData",
+      "version": "v24.24.0",
+      "scenario": "Append two values under the same key and check their order with getAll().",
+      "expected": "oak,elm",
+      "actual": [
+        "oak,elm",
+        "oak,elm"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Web streams",
+      "version": "v24.24.0",
+      "scenario": "Pipe two values through a TransformStream and collect them asynchronously.",
+      "expected": "6,15",
+      "actual": [
+        "6,15",
+        "6,15"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Broadcast channels",
+      "version": "v24.24.0",
+      "scenario": "Pass a structured message between two named channels in the same process.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Compression",
+      "version": "v24.24.0",
+      "scenario": "Compress a text payload with gzip, decompress it and compare the full text.",
+      "expected": "hello-42",
+      "actual": [
+        "hello-42",
+        "hello-42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Environment access",
+      "version": "v24.24.0",
+      "scenario": "Read a single synthetic variable supplied to the child process.",
+      "expected": "green-42",
+      "actual": [
+        "green-42",
+        "green-42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "File system API",
+      "version": "v24.24.0",
+      "scenario": "Write and read a UTF-8 file in a fresh temporary directory.",
+      "expected": "café",
+      "actual": [
+        "café",
+        "café"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "File streaming",
+      "version": "v24.24.0",
+      "scenario": "Iterate a local file stream and count the bytes including a UTF-8 accented character.",
+      "expected": "5",
+      "actual": [
+        "5",
+        "5"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Standard input",
+      "version": "v24.24.0",
+      "scenario": "Pipe a line into the program and uppercase it after reading standard input.",
+      "expected": "OAK",
+      "actual": [
+        "OAK",
+        "OAK"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "HTTP server API",
+      "version": "v24.24.0",
+      "scenario": "Bind an ephemeral loopback port, serve one request and check its status and transformed path.",
+      "expected": "201 /OAK",
+      "actual": [
+        "201 /OAK",
+        "201 /OAK"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "HTTP client",
+      "version": "v24.24.0",
+      "scenario": "Fetch a loopback URL and combine the HTTP status with the decoded, lowercased response.",
+      "expected": "201:/elm",
+      "actual": [
+        "201:/elm",
+        "201:/elm"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "SQLite client",
+      "version": "v24.24.0",
+      "scenario": "Create an in-memory table, insert two records and aggregate them using SQL.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Execution realms",
+      "version": "v24.24.0",
+      "scenario": "Evaluate a script in a fresh VM context and verify the caller’s variable is unchanged.",
+      "expected": "42,7",
+      "actual": [
+        "42,7",
+        "42,7"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Diagnostics channel",
+      "version": "v24.24.0",
+      "scenario": "Subscribe to a named channel, publish a message and unsubscribe before a second message.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Worker threads",
+      "version": "v24.24.0",
+      "scenario": "Post a numeric value to a separate worker and return the computed result.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Web storage",
+      "version": "v24.24.0",
+      "scenario": "Enable web storage, write distinct localStorage and sessionStorage values, read both and remove them.",
+      "expected": "oak,elm",
+      "actual": [
+        "oak,elm",
+        "oak,elm"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Permission model",
+      "version": "v24.24.0",
+      "scenario": "Start with --permission and try to read an unapproved file created for the test.",
+      "expected": "ERR_ACCESS_DENIED",
+      "actual": [
+        "ERR_ACCESS_DENIED",
+        "ERR_ACCESS_DENIED"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Subprocesses",
+      "version": "v24.24.0",
+      "scenario": "Use the runtime to launch a second local script and collect its standard output.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "TCP sockets",
+      "version": "v24.24.0",
+      "scenario": "Transfer a text payload from a temporary TCP listener to a client on loopback.",
+      "expected": "oak-42",
+      "actual": [
+        "oak-42",
+        "oak-42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "UDP sockets",
+      "version": "v24.24.0",
+      "scenario": "Send a UDP datagram to the sending socket’s own loopback port and inspect the received payload.",
+      "expected": "oak-42",
+      "actual": [
+        "oak-42",
+        "oak-42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "HTTP/2",
+      "version": "v24.24.0",
+      "scenario": "Serve one unencrypted HTTP/2 request on loopback and echo its path.",
+      "expected": "/oak",
+      "actual": [
+        "/oak",
+        "/oak"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "WebSocket API",
+      "version": "v24.24.0",
+      "scenario": "Connect the built-in WebSocket client to a local peer and receive one text frame.",
+      "expected": "oak",
+      "actual": [
+        "oak",
+        "oak"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Web workers",
+      "version": "v24.24.0",
+      "scenario": "Enable experimental browser-style workers and double a value in a local worker script. Requires Node 26.9 or later.",
+      "expected": "42",
+      "actual": [
+        "worker flag unavailable",
+        "worker flag unavailable"
+      ],
+      "passed": false
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Test runner",
+      "version": "v24.24.0",
+      "scenario": "Run one local unit test and require its assertion and completion marker.",
+      "expected": "test completed",
+      "actual": [
+        "test completed",
+        "test completed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Coverage reports",
+      "version": "v24.24.0",
+      "scenario": "Run an instrumented unit test and check the report includes the imported math module.",
+      "expected": "math.mjs covered",
+      "actual": [
+        "math.mjs covered",
+        "math.mjs covered"
+      ],
+      "passed": true
+    },
+    {
+      "id": "node-js",
+      "track": "runtime",
+      "name": "Task runner",
+      "version": "v24.24.0",
+      "scenario": "Run the local project task called sample and verify its computed value.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Script execution",
+      "version": "1.5.0",
+      "scenario": "Run a file that calculates the sum of the squares of 3 and 4.",
+      "expected": "25",
+      "actual": [
+        "25",
+        "25"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "TypeScript loading",
+      "version": "1.5.0",
+      "scenario": "Execute a local .ts file with a type alias and annotated function.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "ES module loading",
+      "version": "1.5.0",
+      "scenario": "Import a sibling ES module and verify a named binding changes after a function call.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "CommonJS loading",
+      "version": "1.5.0",
+      "scenario": "Require a local .cjs file twice and verify both references share one exported object.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Dynamic imports",
+      "version": "1.5.0",
+      "scenario": "Use import() to load a local ES module and read its default export.",
+      "expected": "40",
+      "actual": [
+        "40",
+        "40"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Timers",
+      "version": "1.5.0",
+      "scenario": "Set a one-shot timer and verify that it runs after the rest of the script.",
+      "expected": "ready",
+      "actual": [
+        "ready",
+        "ready"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Blob API",
+      "version": "1.5.0",
+      "scenario": "Slice a multipart UTF-8 Blob at a byte boundary and decode its final bytes.",
+      "expected": "é",
+      "actual": [
+        "é",
+        "é"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "FormData",
+      "version": "1.5.0",
+      "scenario": "Append two values under the same key and check their order with getAll().",
+      "expected": "oak,elm",
+      "actual": [
+        "oak,elm",
+        "oak,elm"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Web streams",
+      "version": "1.5.0",
+      "scenario": "Pipe two values through a TransformStream and collect them asynchronously.",
+      "expected": "6,15",
+      "actual": [
+        "6,15",
+        "6,15"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Broadcast channels",
+      "version": "1.5.0",
+      "scenario": "Pass a structured message between two named channels in the same process.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Compression",
+      "version": "1.5.0",
+      "scenario": "Compress a text payload with gzip, decompress it and compare the full text.",
+      "expected": "hello-42",
+      "actual": [
+        "hello-42",
+        "hello-42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Environment access",
+      "version": "1.5.0",
+      "scenario": "Read a single synthetic variable supplied to the child process.",
+      "expected": "green-42",
+      "actual": [
+        "green-42",
+        "green-42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "File system API",
+      "version": "1.5.0",
+      "scenario": "Write and read a UTF-8 file in a fresh temporary directory.",
+      "expected": "café",
+      "actual": [
+        "café",
+        "café"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "File streaming",
+      "version": "1.5.0",
+      "scenario": "Iterate a local file stream and count the bytes including a UTF-8 accented character.",
+      "expected": "5",
+      "actual": [
+        "5",
+        "5"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Standard input",
+      "version": "1.5.0",
+      "scenario": "Pipe a line into the program and uppercase it after reading standard input.",
+      "expected": "OAK",
+      "actual": [
+        "OAK",
+        "OAK"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "HTTP server API",
+      "version": "1.5.0",
+      "scenario": "Bind an ephemeral loopback port, serve one request and check its status and transformed path.",
+      "expected": "201 /OAK",
+      "actual": [
+        "201 /OAK",
+        "201 /OAK"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "HTTP client",
+      "version": "1.5.0",
+      "scenario": "Fetch a loopback URL and combine the HTTP status with the decoded, lowercased response.",
+      "expected": "201:/elm",
+      "actual": [
+        "201:/elm",
+        "201:/elm"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "SQLite client",
+      "version": "1.5.0",
+      "scenario": "Create an in-memory table, insert two records and aggregate them using SQL.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Node.js compatibility",
+      "version": "1.5.0",
+      "scenario": "Join and normalize a relative POSIX path using the node:path compatibility API.",
+      "expected": "root/b",
+      "actual": [
+        "root/b",
+        "root/b"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Abortable fetch",
+      "version": "1.5.0",
+      "scenario": "Use an already aborted signal for both a loopback HTTP URL and an inline data URL.",
+      "expected": "HTTP AbortError, data AbortError",
+      "actual": [
+        "HTTP AbortError, data fetched",
+        "HTTP AbortError, data fetched"
+      ],
+      "passed": false
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Cookie management",
+      "version": "1.5.0",
+      "scenario": "Parse a cookie string, update one value, then read both named cookies.",
+      "expected": "oak:blue",
+      "actual": [
+        "oak:blue",
+        "oak:blue"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Worker threads",
+      "version": "1.5.0",
+      "scenario": "Exchange a message with a local module worker and verify the doubled response.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Shell scripting",
+      "version": "1.5.0",
+      "scenario": "Use the built-in shell to interpolate a value with spaces into an echo command.",
+      "expected": "green oak",
+      "actual": [
+        "green oak",
+        "green oak"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "SQL client",
+      "version": "1.5.0",
+      "scenario": "Use the SQL client with an in-memory SQLite connection and a bound parameter.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Bundling",
+      "version": "1.5.0",
+      "scenario": "Bundle an ES module with a local dependency and run the output after deleting both inputs.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Source maps",
+      "version": "1.5.0",
+      "scenario": "Generate an external bundle map and check for original filenames and nonempty mappings.",
+      "expected": "mapped source",
+      "actual": [
+        "mapped source",
+        "mapped source"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "JSX execution",
+      "version": "1.5.0",
+      "scenario": "Transform one JSX tag with a local factory and check the element name and numeric prop.",
+      "expected": "leaf:42",
+      "actual": [
+        "leaf:42",
+        "leaf:42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Subprocesses",
+      "version": "1.5.0",
+      "scenario": "Use the runtime to launch a second local script and collect its standard output.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "TCP sockets",
+      "version": "1.5.0",
+      "scenario": "Transfer a text payload from a temporary TCP listener to a client on loopback.",
+      "expected": "oak-42",
+      "actual": [
+        "oak-42",
+        "oak-42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "UDP sockets",
+      "version": "1.5.0",
+      "scenario": "Send a UDP datagram to the sending socket’s own loopback port and inspect the received payload.",
+      "expected": "oak-42",
+      "actual": [
+        "oak-42",
+        "oak-42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "HTTP/2",
+      "version": "1.5.0",
+      "scenario": "Serve one unencrypted HTTP/2 request on loopback and echo its path.",
+      "expected": "/oak",
+      "actual": [
+        "/oak",
+        "/oak"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "WebSocket API",
+      "version": "1.5.0",
+      "scenario": "Upgrade a loopback connection, then echo an uppercased text message to the client.",
+      "expected": "OAK",
+      "actual": [
+        "OAK",
+        "OAK"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Test runner",
+      "version": "1.5.0",
+      "scenario": "Run one local unit test and require its assertion and completion marker.",
+      "expected": "test completed",
+      "actual": [
+        "test completed",
+        "test completed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Coverage reports",
+      "version": "1.5.0",
+      "scenario": "Run an instrumented unit test and check the report includes the imported math module.",
+      "expected": "math.mjs covered",
+      "actual": [
+        "math.mjs covered",
+        "math.mjs covered"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Type checking",
+      "version": "1.5.0",
+      "scenario": "Check a typed assignment and verify the checker rejects the same code with a string in place of a number.",
+      "expected": "accepted number, rejected string",
+      "actual": [
+        "accepted number, rejected string",
+        "accepted number, rejected string"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Linting and formatting",
+      "version": "1.5.0",
+      "scenario": "Format a local JavaScript file and lint the result. Require both commands to succeed and the text to change.",
+      "expected": "formatted, lint passed",
+      "actual": [
+        "formatted, lint passed",
+        "formatted, lint passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "bun",
+      "track": "runtime",
+      "name": "Task runner",
+      "version": "1.5.0",
+      "scenario": "Run the local project task called sample and verify its computed value.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Script execution",
+      "version": "2.9.10",
+      "scenario": "Run a file that calculates the sum of the squares of 3 and 4.",
+      "expected": "25",
+      "actual": [
+        "25",
+        "25"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "TypeScript loading",
+      "version": "2.9.10",
+      "scenario": "Execute a local .ts file with a type alias and annotated function.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "ES module loading",
+      "version": "2.9.10",
+      "scenario": "Import a sibling ES module and verify a named binding changes after a function call.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "CommonJS loading",
+      "version": "2.9.10",
+      "scenario": "Require a local .cjs file twice and verify both references share one exported object.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Blob API",
+      "version": "2.9.10",
+      "scenario": "Slice a multipart UTF-8 Blob at a byte boundary and decode its final bytes.",
+      "expected": "é",
+      "actual": [
+        "é",
+        "é"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "FormData",
+      "version": "2.9.10",
+      "scenario": "Append two values under the same key and check their order with getAll().",
+      "expected": "oak,elm",
+      "actual": [
+        "oak,elm",
+        "oak,elm"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Web streams",
+      "version": "2.9.10",
+      "scenario": "Pipe two values through a TransformStream and collect them asynchronously.",
+      "expected": "6,15",
+      "actual": [
+        "6,15",
+        "6,15"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Broadcast channels",
+      "version": "2.9.10",
+      "scenario": "Pass a structured message between two named channels in the same process.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Compression",
+      "version": "2.9.10",
+      "scenario": "Compress a text payload with gzip, decompress it and compare the full text.",
+      "expected": "hello-42",
+      "actual": [
+        "hello-42",
+        "hello-42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Environment access",
+      "version": "2.9.10",
+      "scenario": "Read a single synthetic variable supplied to the child process.",
+      "expected": "green-42",
+      "actual": [
+        "green-42",
+        "green-42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "File system API",
+      "version": "2.9.10",
+      "scenario": "Write and read a UTF-8 file in a fresh temporary directory.",
+      "expected": "café",
+      "actual": [
+        "café",
+        "café"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "File streaming",
+      "version": "2.9.10",
+      "scenario": "Iterate a local file stream and count the bytes including a UTF-8 accented character.",
+      "expected": "5",
+      "actual": [
+        "5",
+        "5"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Standard input",
+      "version": "2.9.10",
+      "scenario": "Pipe a line into the program and uppercase it after reading standard input.",
+      "expected": "OAK",
+      "actual": [
+        "OAK",
+        "OAK"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "HTTP server API",
+      "version": "2.9.10",
+      "scenario": "Bind an ephemeral loopback port, serve one request and check its status and transformed path.",
+      "expected": "201 /OAK",
+      "actual": [
+        "201 /OAK",
+        "201 /OAK"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "HTTP client",
+      "version": "2.9.10",
+      "scenario": "Fetch a loopback URL and combine the HTTP status with the decoded, lowercased response.",
+      "expected": "201:/elm",
+      "actual": [
+        "201:/elm",
+        "201:/elm"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Node.js compatibility",
+      "version": "2.9.10",
+      "scenario": "Join and normalize a relative POSIX path using the node:path compatibility API.",
+      "expected": "root/b",
+      "actual": [
+        "root/b",
+        "root/b"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Temporal API",
+      "version": "2.9.10",
+      "scenario": "Advance a Temporal.PlainDate by one day across the 2024 leap day.",
+      "expected": "2024-02-29",
+      "actual": [
+        "2024-02-29",
+        "2024-02-29"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Permission model",
+      "version": "2.9.10",
+      "scenario": "Attempt to read a local fixture file without granting read permission.",
+      "expected": "NotCapable",
+      "actual": [
+        "NotCapable",
+        "NotCapable"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Web workers",
+      "version": "2.9.10",
+      "scenario": "Exchange a message with a local module worker and verify the doubled response.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Web storage",
+      "version": "2.9.10",
+      "scenario": "Enable web storage, write distinct localStorage and sessionStorage values, read both and remove them.",
+      "expected": "oak,elm",
+      "actual": [
+        "oak,elm",
+        "oak,elm"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Import maps",
+      "version": "2.9.10",
+      "scenario": "Resolve a short import alias to a local ES module using a JSON import map.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Key-value storage",
+      "version": "2.9.10",
+      "scenario": "Open a temporary Deno KV database, read a written value and confirm deletion.",
+      "expected": "42,null",
+      "actual": [
+        "42,null",
+        "42,null"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "JSX execution",
+      "version": "2.9.10",
+      "scenario": "Transform one JSX tag with a local factory and check the element name and numeric prop.",
+      "expected": "leaf:42",
+      "actual": [
+        "leaf:42",
+        "leaf:42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Subprocesses",
+      "version": "2.9.10",
+      "scenario": "Use the runtime to launch a second local script and collect its standard output.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "TCP sockets",
+      "version": "2.9.10",
+      "scenario": "Transfer a text payload from a temporary TCP listener to a client on loopback.",
+      "expected": "oak-42",
+      "actual": [
+        "oak-42",
+        "oak-42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "UDP sockets",
+      "version": "2.9.10",
+      "scenario": "Send a UDP datagram to the sending socket’s own loopback port and inspect the received payload.",
+      "expected": "oak-42",
+      "actual": [
+        "oak-42",
+        "oak-42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "WebSocket API",
+      "version": "2.9.10",
+      "scenario": "Use Deno.upgradeWebSocket on loopback and echo an uppercased text message.",
+      "expected": "OAK",
+      "actual": [
+        "OAK",
+        "OAK"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Test runner",
+      "version": "2.9.10",
+      "scenario": "Run one local unit test and require its assertion and completion marker.",
+      "expected": "test completed",
+      "actual": [
+        "test completed",
+        "test completed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Coverage reports",
+      "version": "2.9.10",
+      "scenario": "Run an instrumented unit test and check the report includes the imported math module.",
+      "expected": "math.mjs covered",
+      "actual": [
+        "math.mjs covered",
+        "math.mjs covered"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Type checking",
+      "version": "2.9.10",
+      "scenario": "Check a typed assignment and verify the checker rejects the same code with a string in place of a number.",
+      "expected": "accepted number, rejected string",
+      "actual": [
+        "accepted number, rejected string",
+        "accepted number, rejected string"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Linting and formatting",
+      "version": "2.9.10",
+      "scenario": "Format a local JavaScript file and lint the result. Require both commands to succeed and the text to change.",
+      "expected": "formatted, lint passed",
+      "actual": [
+        "formatted, lint passed",
+        "formatted, lint passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "TypeScript compilation",
+      "version": "2.9.10",
+      "scenario": "Transpile a local TypeScript function and run the emitted JavaScript without the TypeScript source.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Bundling",
+      "version": "2.9.10",
+      "scenario": "Bundle an ES module with a local dependency and run the output after deleting both inputs.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Documentation generation",
+      "version": "2.9.10",
+      "scenario": "Generate JSON documentation and locate the exported function in the output.",
+      "expected": "documented function",
+      "actual": [
+        "documented function",
+        "documented function"
+      ],
+      "passed": true
+    },
+    {
+      "id": "deno",
+      "track": "runtime",
+      "name": "Task runner",
+      "version": "2.9.10",
+      "scenario": "Run the local project task called sample and verify its computed value.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18329266894,
+    "artifact_digest": "sha256:a94443843dadebbaacfb3a20ffc42ea54e74dc978f013c1d87ea07feb36f7552",
+    "revision": "118b9283055b631cf6d5d610b367ef30ff438b7d",
+    "run": 52963459664,
+    "job": 163981732517
+  }
+}

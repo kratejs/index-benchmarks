@@ -1,0 +1,42 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "tauri",
+  "revision": "5b551bf443d49322f1b264ddbe6d47ab0d4cddfb",
+  "run": "52962970361",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:16:53.688180+00:00",
+  "rows": [
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Headless testing",
+      "version": "@tauri-apps/api 2.13.0",
+      "scenario": "Run Tauri’s frontend IPC mock and verify command dispatch, event delivery and listener removal with no native webview.",
+      "expected": "echo 5,first",
+      "actual": [
+        "echo 5,first",
+        "echo 5,first"
+      ]
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "High DPI",
+      "version": "@tauri-apps/api 2.13.0",
+      "scenario": "Convert logical size and physical position through the JavaScript DPI API with a 1.5× scale. No OS scale query.",
+      "expected": "480x360,120x60",
+      "actual": [
+        "480x360,120x60",
+        "480x360,120x60"
+      ]
+    }
+  ],
+  "github": {
+    "artifact": 18329136181,
+    "artifact_digest": "sha256:97834000d16092ee6b02edb04c71cd743dba2550f2e363f92e56a2f4e4de5f5c",
+    "revision": "5b551bf443d49322f1b264ddbe6d47ab0d4cddfb",
+    "run": 52962970361,
+    "job": 163980093153
+  }
+}

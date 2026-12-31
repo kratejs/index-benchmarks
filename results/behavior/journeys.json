@@ -1,0 +1,1695 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "journeys",
+  "revision": "03325cc786fd729b1949bf8603ea4ebabcee087f",
+  "run": "52965313221",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:35:48.013680+00:00",
+  "rows": [
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Client routing",
+      "scenario": "Navigate via RouterLink and preserve the current JavaScript document.",
+      "expected": "42:/shop/pear",
+      "actual": [
+        "42:/shop/pear",
+        "42:/shop/pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Route parameters",
+      "scenario": "Read the product ID via ActivatedRoute.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Nested routes",
+      "scenario": "Render a product inside its parent outlet.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Metadata generation",
+      "scenario": "Check the product route title.",
+      "expected": "Product stock",
+      "actual": [
+        "Product stock",
+        "Product stock"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Page data loading",
+      "scenario": "Read stock supplied by an Angular route resolver.",
+      "expected": "In stock 4",
+      "actual": [
+        "In stock 4",
+        "In stock 4"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "HTTP client",
+      "scenario": "Fetch the stock file with HttpClient and render its value.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "HTTP interceptors",
+      "scenario": "Add a store header in an Angular HTTP interceptor.",
+      "expected": "orchard",
+      "actual": [
+        "orchard",
+        "orchard"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Scoped styles",
+      "scenario": "Compare the item paragraph with an outer paragraph.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Lazy chunks",
+      "scenario": "Match the product chunk to a request made only after visiting its route.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Lazy chunks",
+      "scenario": "Match the product chunk to a request made only after visiting its route.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Loading states",
+      "scenario": "Expose a placeholder before activating a deferred template block.",
+      "expected": "Show offer/Buy two pears",
+      "actual": [
+        "Show offer/Buy two pears",
+        "Show offer/Buy two pears"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Code splitting",
+      "scenario": "Request the deferred offer component only after its placeholder is clicked.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Code splitting",
+      "scenario": "Request the deferred offer component only after its placeholder is clicked.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Route guards",
+      "scenario": "Attempt to enter a route blocked by canActivate.",
+      "expected": "/shop/pear",
+      "actual": [
+        "/shop/pear",
+        "/shop/pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Static hosting",
+      "scenario": "Open a nested client route from a static host configured with an index fallback.",
+      "expected": "In stock 4",
+      "actual": [
+        "In stock 4",
+        "In stock 4"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Custom error pages",
+      "scenario": "Open an unknown URL and render the wildcard route.",
+      "expected": "Missing product",
+      "actual": [
+        "Missing product",
+        "Missing product"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "Server rendering",
+      "scenario": "Render different Preact headings in the in-process Fresh handler.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "Server rendering",
+      "scenario": "Render different Preact headings in the in-process Fresh handler.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "Page data loading",
+      "scenario": "Pass a dynamic product name and quantity through the page helper to a route component.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "Page data loading",
+      "scenario": "Pass a dynamic product name and quantity through the page helper to a route component.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "Metadata generation",
+      "scenario": "Read route-specific titles set by appWrapper from per-request state.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "Server-side form submission",
+      "scenario": "Submit an encoded quantity to the form route, follow its 303 and read the updated amount.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "Server-side form submission",
+      "scenario": "Submit an encoded quantity to the form route, follow its 303 and read the updated amount.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "Error handling",
+      "scenario": "Handle an HttpError through a custom onError handler and preserve its status.",
+      "expected": "410:No longer sold",
+      "actual": [
+        "410:No longer sold",
+        "410:No longer sold"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "Error handling",
+      "scenario": "Handle an HttpError through a custom onError handler and preserve its status.",
+      "expected": "410:No longer sold",
+      "actual": [
+        "410:No longer sold",
+        "410:No longer sold"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "web",
+      "name": "API routes",
+      "scenario": "Request structured product data from a GET handler.",
+      "expected": "pear:4",
+      "actual": [
+        "pear:4",
+        "pear:4"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "server",
+      "name": "API routes",
+      "scenario": "Request structured product data from a GET handler.",
+      "expected": "pear:4",
+      "actual": [
+        "pear:4",
+        "pear:4"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Local content sourcing",
+      "scenario": "Read links from two local Markdown files sourced through gatsby-source-filesystem.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Component data queries",
+      "scenario": "Read both Markdown titles with a useStaticQuery in the index component.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Markdown pages",
+      "scenario": "Build two Markdown files and inspect the formatted article bodies.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Markdown pages",
+      "scenario": "Build two Markdown files and inspect the formatted article bodies.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Route generation",
+      "scenario": "Generate two URLs through a filename referencing Markdown slug fields.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Route generation",
+      "scenario": "Generate two URLs through a filename referencing Markdown slug fields.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Sitemap generation",
+      "scenario": "Verify both article URLs in plugin-generated XML.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Sitemap generation",
+      "scenario": "Verify both article URLs in plugin-generated XML.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Permalinks",
+      "scenario": "Inspect a generated link under trailingSlash always.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Link prefetch",
+      "scenario": "Verify article data arrived before clicking an internal Gatsby Link.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Client routing",
+      "scenario": "Follow the article link and retain the same browser document.",
+      "expected": "33",
+      "actual": [
+        "33",
+        "33"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Static hosting",
+      "scenario": "Read article markup on a static host without a Gatsby server.",
+      "expected": "before",
+      "actual": [
+        "before",
+        "before"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Static hosting",
+      "scenario": "Read article markup on a static host without a Gatsby server.",
+      "expected": "before",
+      "actual": [
+        "before",
+        "before"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Layouts",
+      "scenario": "Read a shared wrapPageElement header in generated HTML and after client navigation.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Layouts",
+      "scenario": "Read a shared wrapPageElement header in generated HTML and after client navigation.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Code splitting",
+      "scenario": "Inspect distinct page template JavaScript resources for the list and the note.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Code splitting",
+      "scenario": "Inspect distinct page template JavaScript resources for the list and the note.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Page data loading",
+      "scenario": "Supply a stock count from a server-only Solid Router query to createAsync.",
+      "expected": "4 in stock",
+      "actual": [
+        "4 in stock",
+        "4 in stock"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "Page data loading",
+      "scenario": "Supply a stock count from a server-only Solid Router query to createAsync.",
+      "expected": "4 in stock",
+      "actual": [
+        "4 in stock",
+        "4 in stock"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Client routing",
+      "scenario": "Follow an A link to a file route without replacing the browser context.",
+      "expected": "41:/order",
+      "actual": [
+        "41:/order",
+        "41:/order"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Lazy chunks",
+      "scenario": "Load the order route JavaScript only after navigating from the market.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "tooling",
+      "name": "Lazy chunks",
+      "scenario": "Load the order route JavaScript only after navigating from the market.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Form handling",
+      "scenario": "Read useSubmission after a named Solid Router action runs.",
+      "expected": "Reserved 2",
+      "actual": [
+        "Reserved 2",
+        "Reserved 2"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Server functions",
+      "scenario": "Post an order to a use server function and read the cookie from a separate API request.",
+      "expected": "2",
+      "actual": [
+        "2",
+        "2"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "Server functions",
+      "scenario": "Post an order to a use server function and read the cookie from a separate API request.",
+      "expected": "2",
+      "actual": [
+        "2",
+        "2"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "tooling",
+      "name": "Server function transforms",
+      "scenario": "Execute the generated browser proxy and read the returned value from a production action.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Server-side form submission",
+      "scenario": "Bind a use server action and submit a quantity with scripts disabled.",
+      "expected": "3",
+      "actual": [
+        "3",
+        "3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "Server-side form submission",
+      "scenario": "Bind a use server action and submit a quantity with scripts disabled.",
+      "expected": "3",
+      "actual": [
+        "3",
+        "3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Progressive enhancement",
+      "scenario": "Compare a native POST with the hydrated action on a separate browser page.",
+      "expected": "3/2/41",
+      "actual": [
+        "3/2/41",
+        "3/2/41"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "API routes",
+      "scenario": "Read stock from a named GET export in src/routes/api.",
+      "expected": "empty/2",
+      "actual": [
+        "empty/2",
+        "empty/2"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "API routes",
+      "scenario": "Read stock from a named GET export in src/routes/api.",
+      "expected": "empty/2",
+      "actual": [
+        "empty/2",
+        "empty/2"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Server route handling",
+      "scenario": "Read JSON for a cart and HTML for the ordering page in the same file route tree.",
+      "expected": "2/Pear box",
+      "actual": [
+        "2/Pear box",
+        "2/Pear box"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "Server route handling",
+      "scenario": "Read JSON for a cart and HTML for the ordering page in the same file route tree.",
+      "expected": "2/Pear box",
+      "actual": [
+        "2/Pear box",
+        "2/Pear box"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Cookie management",
+      "scenario": "Set two cookie values from separate sessions and read both independently with getCookie.",
+      "expected": "3/2/3",
+      "actual": [
+        "3/2/3",
+        "3/2/3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "Cookie management",
+      "scenario": "Set two cookie values from separate sessions and read both independently with getCookie.",
+      "expected": "3/2/3",
+      "actual": [
+        "3/2/3",
+        "3/2/3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Route guards",
+      "scenario": "Redirect a closed route through beforeLoad.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Route preloading",
+      "scenario": "Observe the order module on link intent before changing pages.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Client routing",
+      "scenario": "Follow an internal Link and preserve the current browser context.",
+      "expected": "31:/order",
+      "actual": [
+        "31:/order",
+        "31:/order"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Code splitting",
+      "scenario": "Match a successful lazy browser response to a generated order route module.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "tooling",
+      "name": "Code splitting",
+      "scenario": "Match a successful lazy browser response to a generated order route module.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Schema validation",
+      "scenario": "Use a Zod schema to reject zero items and accept three through the same form.",
+      "expected": "empty/3",
+      "actual": [
+        "empty/3",
+        "empty/3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "server",
+      "name": "Schema validation",
+      "scenario": "Use a Zod schema to reject zero items and accept three through the same form.",
+      "expected": "empty/3",
+      "actual": [
+        "empty/3",
+        "empty/3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Server functions",
+      "scenario": "Run the order handler through a browser call to createServerFn and read its response.",
+      "expected": "Reserved 3 at kitchen from shop",
+      "actual": [
+        "Reserved 3 at kitchen from shop",
+        "Reserved 3 at kitchen from shop"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "server",
+      "name": "Server functions",
+      "scenario": "Run the order handler through a browser call to createServerFn and read its response.",
+      "expected": "Reserved 3 at kitchen from shop",
+      "actual": [
+        "Reserved 3 at kitchen from shop",
+        "Reserved 3 at kitchen from shop"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Server-side form submission",
+      "scenario": "POST FormData to a server function and read its stored quantity.",
+      "expected": "3",
+      "actual": [
+        "3",
+        "3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "server",
+      "name": "Server-side form submission",
+      "scenario": "POST FormData to a server function and read its stored quantity.",
+      "expected": "3",
+      "actual": [
+        "3",
+        "3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Environment functions",
+      "scenario": "Compare createIsomorphicFn in a server loader and a browser submission.",
+      "expected": "kitchen/shop",
+      "actual": [
+        "kitchen/shop",
+        "kitchen/shop"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "tooling",
+      "name": "Environment functions",
+      "scenario": "Compare createIsomorphicFn in a server loader and a browser submission.",
+      "expected": "kitchen/shop",
+      "actual": [
+        "kitchen/shop",
+        "kitchen/shop"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "API routes",
+      "scenario": "Invoke method-specific GET and DELETE route handlers.",
+      "expected": "3/204/empty",
+      "actual": [
+        "3/204/empty",
+        "3/204/empty"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "server",
+      "name": "API routes",
+      "scenario": "Invoke method-specific GET and DELETE route handlers.",
+      "expected": "3/204/empty",
+      "actual": [
+        "3/204/empty",
+        "3/204/empty"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Cookie management",
+      "scenario": "Read a cookie set by a server function, delete it and check an independent request.",
+      "expected": "empty/3/empty",
+      "actual": [
+        "empty/3/empty",
+        "empty/3/empty"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "server",
+      "name": "Cookie management",
+      "scenario": "Read a cookie set by a server function, delete it and check an independent request.",
+      "expected": "empty/3/empty",
+      "actual": [
+        "empty/3/empty",
+        "empty/3/empty"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "tooling",
+      "name": "Build CLI",
+      "scenario": "Generate both the client HTML and a server entry using react-router build.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Static HTML export",
+      "scenario": "Inspect prerendered HTML and navigation data for the selected guide.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "tooling",
+      "name": "Static HTML export",
+      "scenario": "Inspect prerendered HTML and navigation data for the selected guide.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "tooling",
+      "name": "Page generation",
+      "scenario": "Prerender an explicit list containing both the home page and article.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "tooling",
+      "name": "Vite integration",
+      "scenario": "Produce Vite browser bundles for file-system routes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Error boundaries",
+      "scenario": "Render a custom boundary for a loader that throws a 404 response.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "File-based pages",
+      "scenario": "Route /order to the order.jsx file via flatRoutes without a browser script.",
+      "expected": "Order pears",
+      "actual": [
+        "Order pears",
+        "Order pears"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "tooling",
+      "name": "File-based pages",
+      "scenario": "Route /order to the order.jsx file via flatRoutes without a browser script.",
+      "expected": "Order pears",
+      "actual": [
+        "Order pears",
+        "Order pears"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Metadata generation",
+      "scenario": "Read a title from route meta and the root Meta component.",
+      "expected": "Order pears",
+      "actual": [
+        "Order pears",
+        "Order pears"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Link prefetch",
+      "scenario": "Hover Link prefetch intent and look for the target module link before clicking.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Code splitting",
+      "scenario": "Inspect the separate browser module for the order route during hover or navigation.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "tooling",
+      "name": "Code splitting",
+      "scenario": "Inspect the separate browser module for the order route during hover or navigation.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Loading states",
+      "scenario": "Hold a form POST and read useNavigation while it is pending.",
+      "expected": "submitting",
+      "actual": [
+        "submitting",
+        "submitting"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Optimistic updates",
+      "scenario": "Read the proposed quantity from pending form data before the action receives it.",
+      "expected": "Pending 3",
+      "actual": [
+        "Pending 3",
+        "Pending 3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Form handling",
+      "scenario": "Submit Form to the order action and display the posted quantity.",
+      "expected": "Reserved 3",
+      "actual": [
+        "Reserved 3",
+        "Reserved 3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Progressive enhancement",
+      "scenario": "Compare native and hydrated form submissions and check that the hydrated document persists.",
+      "expected": "Reserved 2/Reserved 3/9",
+      "actual": [
+        "Reserved 2/Reserved 3/9",
+        "Reserved 2/Reserved 3/9"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Background data loading",
+      "scenario": "Load a second route through useFetcher and stay on the order page.",
+      "expected": "4:/order",
+      "actual": [
+        "4:/order",
+        "4:/order"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "web",
+      "name": "Navigation cancellation",
+      "scenario": "Block navigation away from an edited order with useBlocker.",
+      "expected": "/order",
+      "actual": [
+        "/order",
+        "/order"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "tooling",
+      "name": "Public path configuration",
+      "scenario": "Map an allowed client entry into the configured asset namespace.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "tooling",
+      "name": "Asset fingerprints",
+      "scenario": "Inspect the URL and immutable response header with watching disabled.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "tooling",
+      "name": "Source maps",
+      "scenario": "Look for an embedded source map in the separate debug asset response.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "tooling",
+      "name": "Minification",
+      "scenario": "Compare production script size with the same transformed script excluding the inline debug map.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "web",
+      "name": "Server rendering",
+      "scenario": "Render a Remix component in a GET handler and inspect the button without browser JavaScript.",
+      "expected": "Pears 1",
+      "actual": [
+        "Pears 1",
+        "Pears 1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Server rendering",
+      "scenario": "Render a Remix component in a GET handler and inspect the button without browser JavaScript.",
+      "expected": "Pears 1",
+      "actual": [
+        "Pears 1",
+        "Pears 1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "web",
+      "name": "Form handling",
+      "scenario": "Submit to the route map’s form action URL and parse its quantity.",
+      "expected": "3",
+      "actual": [
+        "3",
+        "3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "web",
+      "name": "Server-side form submission",
+      "scenario": "Request a GET order form and submit its native POST to the paired handler.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Server-side form submission",
+      "scenario": "Request a GET order form and submit its native POST to the paired handler.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "web",
+      "name": "File uploads",
+      "scenario": "Read a multipart upload through a custom handler that prefixes its text.",
+      "expected": "blue",
+      "actual": [
+        "blue",
+        "blue"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "File uploads",
+      "scenario": "Read a multipart upload through a custom handler that prefixes its text.",
+      "expected": "blue",
+      "actual": [
+        "blue",
+        "blue"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "web",
+      "name": "Session management",
+      "scenario": "Compare two isolated browser contexts after storing a quantity through session middleware.",
+      "expected": "3/0",
+      "actual": [
+        "3/0",
+        "3/0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "Session management",
+      "scenario": "Compare two isolated browser contexts after storing a quantity through session middleware.",
+      "expected": "3/0",
+      "actual": [
+        "3/0",
+        "3/0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "web",
+      "name": "API routes",
+      "scenario": "Read JSON stock for a dynamic product route.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "server",
+      "name": "API routes",
+      "scenario": "Read JSON stock for a dynamic product route.",
+      "expected": "pear",
+      "actual": [
+        "pear",
+        "pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "tooling",
+      "name": "TypeScript compilation",
+      "scenario": "Execute a typed browser entry compiled on request.",
+      "expected": "Orchard",
+      "actual": [
+        "Orchard",
+        "Orchard"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "tooling",
+      "name": "Asset pipeline",
+      "scenario": "Check both compiled scripts and imported styles in the browser.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "tooling",
+      "name": "CSS compilation",
+      "scenario": "Read the heading colour after resolving a relative CSS import.",
+      "expected": "rgb(10, 30, 50)",
+      "actual": [
+        "rgb(10, 30, 50)",
+        "rgb(10, 30, 50)"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "tooling",
+      "name": "ES modules",
+      "scenario": "Use an asset-generated import map to load the interactive Remix module.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "web",
+      "name": "Partial hydration",
+      "scenario": "Click the hydrated clientEntry cart and keep the separate server heading node.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "web",
+      "name": "State management",
+      "scenario": "Update a setup variable through two handle.update calls.",
+      "expected": "Pears 3",
+      "actual": [
+        "Pears 3",
+        "Pears 3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "web",
+      "name": "Typed components",
+      "scenario": "Use tsc with @types/react to accept a string prop and diagnose a number for that prop.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Development server",
+      "scenario": "Serve and execute a TSX module on the local Vite development server.",
+      "expected": "1 pears",
+      "actual": [
+        "1 pears",
+        "1 pears"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "web",
+      "name": "Hot update protocol",
+      "scenario": "Edit the cart unit and confirm the browser received it without navigation.",
+      "expected": "22",
+      "actual": [
+        "22",
+        "22"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Hot module updates",
+      "scenario": "Replace a running TSX component and observe the new label.",
+      "expected": "2 peaches",
+      "actual": [
+        "2 peaches",
+        "2 peaches"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "web",
+      "name": "React transform",
+      "scenario": "Observe the official React plugin retaining component state through Fast Refresh.",
+      "expected": "2 peaches",
+      "actual": [
+        "2 peaches",
+        "2 peaches"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "React transform",
+      "scenario": "Observe the official React plugin retaining component state through Fast Refresh.",
+      "expected": "2 peaches",
+      "actual": [
+        "2 peaches",
+        "2 peaches"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "web",
+      "name": "Static hosting",
+      "scenario": "Serve the built dist directory without a Vite process.",
+      "expected": "1 peaches",
+      "actual": [
+        "1 peaches",
+        "1 peaches"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "tooling",
+      "name": "Static hosting",
+      "scenario": "Serve the built dist directory without a Vite process.",
+      "expected": "1 peaches",
+      "actual": [
+        "1 peaches",
+        "1 peaches"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "web",
+      "name": "Suspense",
+      "scenario": "Hold the lazy recipe module, observe the fallback, then release the module.",
+      "expected": "Pear crumble",
+      "actual": [
+        "Pear crumble",
+        "Pear crumble"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "web",
+      "name": "Client routing",
+      "scenario": "Navigate via the separately installed React Router without replacing the document.",
+      "expected": "8:/recipe",
+      "actual": [
+        "8:/recipe",
+        "8:/recipe"
+      ],
+      "passed": true
+    },
+    {
+      "id": "vite-react",
+      "version": "8.4.6",
+      "track": "web",
+      "name": "Error boundaries",
+      "scenario": "Render an unavailable item that throws and verify the boundary fallback.",
+      "expected": "No stock",
+      "actual": [
+        "No stock",
+        "No stock"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18329682440,
+    "artifact_digest": "sha256:a13936958051ff6da0f4fbf71b6bc2da63da4588ec849d65545cd1d746909eb1",
+    "revision": "03325cc786fd729b1949bf8603ea4ebabcee087f",
+    "run": 52965313221,
+    "job": 163987857533
+  }
+}
