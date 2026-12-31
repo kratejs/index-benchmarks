@@ -20,7 +20,7 @@ case "$SUITE" in
     sudo locale-gen en_US.UTF-8
     python3 -B "$here/desktop/krate-window.py"
     ;;
-  services-js|services-compiled) bash "$here/services/run.sh" "$SUITE" ;;
+  services-js|services-compiled|services-static) bash "$here/services/run.sh" "$SUITE" ;;
   routes) python3 -B "$here/web/run.py" remix react-router fresh ;;
   frameworks) python3 -B "$here/web/run.py" krate next-js astro nuxt sveltekit ;;
   clients) python3 -B "$here/web/run.py" angular gatsby solidstart tanstack-start qwik-city ;;

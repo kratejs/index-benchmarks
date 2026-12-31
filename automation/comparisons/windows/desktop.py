@@ -42,6 +42,8 @@ def arrange(pid,close=False):
     from ctypes import wintypes as win
     user=ctypes.windll.user32
     handles=[]
+    user.SetWindowPos.argtypes=[win.HWND,win.HWND,ctypes.c_int,ctypes.c_int,ctypes.c_int,ctypes.c_int,win.UINT]
+    user.GetWindowThreadProcessId.argtypes=[win.HWND,ctypes.POINTER(win.DWORD)]
     @ctypes.WINFUNCTYPE(win.BOOL,win.HWND,win.LPARAM)
     def visit(hwnd,_):
         owner=win.DWORD()
@@ -57,16 +59,42 @@ def arrange(pid,close=False):
                     user.PostMessageW(hwnd,0x10,0,0)
                 else:
                     # HWND_TOPMOST, SWP_NOSIZE | SWP_NOACTIVATE
-                    user.SetWindowPos(hwnd,-1,50,50,0,0,0x11)
+                    if not user.SetWindowPos(hwnd,win.HWND(-1),50,50,0,0,0x11):
+                        print('SetWindowPos failed',ctypes.windll.kernel32.GetLastError(),flush=True)
         return True
     user.EnumWindows(visit,0)
     return handles
+
+
+def diagnostics():
+    # Record process classes and window bounds only, never titles, text, or pixels.
+    from ctypes import wintypes as win
+    user=ctypes.windll.user32
+    names=[]
+    @ctypes.WINFUNCTYPE(win.BOOL,win.HWND,win.LPARAM)
+    def inspect(hwnd,_):
+        pid=win.DWORD()
+        user.GetWindowThreadProcessId(hwnd,ctypes.byref(pid))
+        if user.IsWindowVisible(hwnd):
+            area=win.RECT()
+            user.GetWindowRect(hwnd,ctypes.byref(area))
+            if area.right-area.left>=280 and area.bottom-area.top>=120:
+                cls=ctypes.create_unicode_buffer(128)
+                user.GetClassNameW(hwnd,cls,len(cls))
+                try:
+                    names.append((psutil.Process(pid.value).name(),cls.value,area.left,area.top,area.right,area.bottom))
+                except psutil.Error:
+                    pass
+        return True
+    user.EnumWindows(inspect,0)
+    print('Visible classes',names[:8],flush=True)
 
 
 def launch(tool,cmd,color,trace=None):
     if visible(color):
         raise ValueError('Unexpected existing marker')
     env=dict(os.environ)
+    env['WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS']='--disable-background-networking --no-first-run'
     if trace:
         env['KRATE_RENDERER_TRACE']='1'
     err=BASE/(tool+'.stderr')
@@ -79,6 +107,7 @@ def launch(tool,cmd,color,trace=None):
                 if windows and (visible(color) or visible(color,windows[0][0])):
                     break
                 if proc.poll() is not None or time.monotonic()-start>35:
+                    diagnostics()
                     image=ImageGrab.grab(window=windows[0][0] if windows else None).convert('RGB')
                     print('Window sizes',windows,'Largest solid areas',sorted(image.getcolors(image.width*image.height),reverse=True)[:8],flush=True)
                     print(err.read_text(encoding='utf-8',errors='replace')[-1200:],flush=True)

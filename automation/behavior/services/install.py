@@ -14,7 +14,10 @@ def install(dir, group):
     tools = json.loads(Path(__file__).with_name("tools.json").read_text())[os]
     dir.mkdir(exist_ok=True, parents=True)
     for k, (url, hash) in tools.items():
-        if group != {"bun": "js", "go": "compiled", "hu": "static", "zo": "static"}[k]:
+        if (
+            group
+            != {"bun": "js", "go": "compiled", "hu": "static", "zo": "static", "sass": "static"}[k]
+        ):
             continue
         p = dir / url.split("/")[-1]
         if not p.exists():
@@ -38,7 +41,14 @@ def install(dir, group):
             shutil.copy(next(f for f in out.rglob("hugo") if f.is_file()), dir / "hugo")
         else:
             subprocess.run(
-                ["tar", "xzf", p, "-C", dir, *([{"zo": "zola", "hu": "hugo"}[k]] if k != "go" else [])],
+                [
+                    "tar",
+                    "xzf",
+                    p,
+                    "-C",
+                    dir,
+                    *([{"zo": "zola", "hu": "hugo"}[k]] if k not in ("go", "sass") else []),
+                ],
                 check=True,
             )
 

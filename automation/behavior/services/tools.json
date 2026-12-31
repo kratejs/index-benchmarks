@@ -15,6 +15,10 @@
     "bun": [
       "https://registry.npmjs.org/@oven/bun-darwin-aarch64/-/bun-darwin-aarch64-1.5.0.tgz",
       "e13c4061909f55871b8d62d20894079d21f2e8c3be5dc55eca7b60b8a6225197ee62c40055bdccd2eacb6f87ba1a4528b0beabde17db654c2f8ca4e21b7b8d35"
+    ],
+    "sass": [
+      "https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-macos-arm64.tar.gz",
+      "5dc4ae203f8d7718ea2e8514d3e9a9d5432348c6a9f9d7d77675778cbd9183cc"
     ]
   },
   "linux": {
@@ -33,6 +37,10 @@
     "bun": [
       "https://registry.npmjs.org/@oven/bun-linux-x64/-/bun-linux-x64-1.5.0.tgz",
       "0f8d9d2902aa10918627b102487905f0157633f9d33fa6493ebd69d698772c7a3bf51e163e270b4437b077d3bbc8b467131131366af4df761e6d613c20d1c03e"
+    ],
+    "sass": [
+      "https://github.com/sass/dart-sass/releases/download/2.3.0/dart-sass-2.3.0-linux-x64.tar.gz",
+      "984ea3cd59de90485452afba0676abcce7e7bc218c37257c81271fa7e34cd268"
     ]
   }
 }
