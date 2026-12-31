@@ -1,0 +1,109 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "qt-web",
+  "revision": "7fba7964829b035800fdaaee0cdcf7b78ddf79aa",
+  "run": "52966530632",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:42:48.404263+00:00",
+  "rows": [
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Remote web content",
+      "version": "6.12.1",
+      "scenario": "Qt WebEngine on Xvfb. Navigate to a loopback HTTP origin and inspect its DOM. External requests are blocked.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Process isolation",
+      "version": "6.12.1",
+      "scenario": "Qt WebEngine on Xvfb. Check that the rendered page has a positive process ID distinct from the Qt GUI process.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Host process messaging",
+      "version": "6.12.1",
+      "scenario": "Qt WebEngine on Xvfb. Call a Qt WebChannel slot from JavaScript after loading the page and inspect the argument received.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Page zoom",
+      "version": "6.12.1",
+      "scenario": "Qt WebEngine on Xvfb. Set a 2× page zoom and check that the CSS viewport width halves.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Find in page",
+      "version": "6.12.1",
+      "scenario": "Qt WebEngine on Xvfb. Search for a word and inspect the number of matches Qt reports.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Cookie management",
+      "version": "6.12.1",
+      "scenario": "Qt WebEngine on Xvfb. Receive a cookie from the loopback server, delete it through the WebEngine cookie store and check the document no longer sees it.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qt",
+      "track": "native",
+      "name": "Downloads",
+      "version": "6.12.1",
+      "scenario": "Qt WebEngine on Xvfb. Accept a WebEngine download from loopback, set its destination and inspect the written bytes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18329399479,
+    "artifact_digest": "sha256:fda588ecbf81c2dec199ae1a228577a2c5dfb25ca417ad3ff602d2473e5c0894",
+    "revision": "7fba7964829b035800fdaaee0cdcf7b78ddf79aa",
+    "run": 52966530632,
+    "job": 163991874227
+  }
+}

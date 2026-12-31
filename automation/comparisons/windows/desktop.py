@@ -28,8 +28,8 @@ def write(path,text):
     path.write_text(text,encoding='utf-8')
 
 
-def visible(color):
-    screen=ImageGrab.grab().convert('RGB')
+def visible(color, hwnd=None):
+    screen=ImageGrab.grab(window=hwnd).convert('RGB')
     red,green,blue=bytes.fromhex(color)
     # Sample one in sixteen pixels away from window chrome.
     image=screen.resize((screen.width//4,screen.height//4),0)
@@ -52,12 +52,12 @@ def arrange(pid,close=False):
             width=area.right-area.left
             height=area.bottom-area.top
             if width>=300 and height>=200:
-                handles.append((width,height))
+                handles.append((hwnd,area.left,area.top,width,height))
                 if close:
                     user.PostMessageW(hwnd,0x10,0,0)
                 else:
-                    # HWND_TOPMOST, SWP_NOSIZE | SWP_NOMOVE | SWP_NOACTIVATE
-                    user.SetWindowPos(hwnd,-1,0,0,0,0,0x13)
+                    # HWND_TOPMOST, SWP_NOSIZE | SWP_NOACTIVATE
+                    user.SetWindowPos(hwnd,-1,50,50,0,0,0x11)
         return True
     user.EnumWindows(visit,0)
     return handles
@@ -76,17 +76,20 @@ def launch(tool,cmd,color,trace=None):
         try:
             while True:
                 windows=arrange(proc.pid)
-                if windows and visible(color):
+                if windows and (visible(color) or visible(color,windows[0][0])):
                     break
                 if proc.poll() is not None or time.monotonic()-start>35:
-                    image=ImageGrab.grab().convert('RGB')
+                    image=ImageGrab.grab(window=windows[0][0] if windows else None).convert('RGB')
                     print('Window sizes',windows,'Largest solid areas',sorted(image.getcolors(image.width*image.height),reverse=True)[:8],flush=True)
                     print(err.read_text(encoding='utf-8',errors='replace')[-1200:],flush=True)
                     raise RuntimeError((tool,'no marker',proc.poll()))
                 time.sleep(.01)
             duration=(time.monotonic()-start)*1000
             time.sleep(2)
-            if proc.poll() is not None or not visible(color):
+            in_frame=visible(color,windows[0][0])
+            on_screen=visible(color)
+            print(tool,'frame',in_frame,'screen',on_screen,flush=True)
+            if proc.poll() is not None or not (in_frame or on_screen):
                 raise RuntimeError((tool,'unstable window'))
             if trace and trace not in err.read_text(encoding='utf-8',errors='replace'):
                 raise RuntimeError((tool,'wrong renderer',trace))

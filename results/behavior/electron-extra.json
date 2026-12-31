@@ -1,0 +1,148 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "electron-extra",
+  "revision": "7fba7964829b035800fdaaee0cdcf7b78ddf79aa",
+  "run": "52966530632",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:42:42.897973+00:00",
+  "rows": [
+    {
+      "id": "electron",
+      "track": "native",
+      "version": "45.8.3",
+      "name": "Remote web content",
+      "scenario": "Electron and Playwright on Xvfb. Load a page from a loopback HTTP origin and inspect its title and URL. External requests blocked.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "version": "45.8.3",
+      "name": "Screen reader support",
+      "scenario": "Electron and Playwright on Xvfb. Enable accessibility support and inspect an accessible button through the browser accessibility snapshot. No screen reader launched.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "version": "45.8.3",
+      "name": "UI testing",
+      "scenario": "Electron and Playwright on Xvfb. Launch the application through Playwright 1.66.1, click the button and check the resulting label.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "version": "45.8.3",
+      "name": "Native menus",
+      "scenario": "Electron and Playwright on Xvfb. Build and attach a File menu. Retrieve the checkbox item, update its checked state and read it back.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "version": "45.8.3",
+      "name": "Single instance",
+      "scenario": "Electron and Playwright on Xvfb. Launch a second process against the same temporary profile and check the first receives the handoff message.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "version": "45.8.3",
+      "name": "Screen capture",
+      "scenario": "Electron and Playwright on Xvfb. Enumerate screen sources on the isolated virtual X display. No user screen captured.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "version": "45.8.3",
+      "name": "Camera and microphone",
+      "scenario": "Electron and Playwright on Xvfb. Request synthetic Chromium camera and microphone tracks through a session permission callback. No physical devices accessed.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "version": "45.8.3",
+      "name": "Split panes",
+      "scenario": "Electron and Playwright on Xvfb. Attach two child WebContentsViews to one window and inspect their adjacent bounds.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "version": "45.8.3",
+      "name": "Native dialogs",
+      "scenario": "Electron and Playwright on Xvfb. Open a parented message box, cancel it with an abort signal and inspect the cancel button response.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "electron",
+      "track": "native",
+      "version": "45.8.3",
+      "name": "Application lifecycle",
+      "scenario": "Electron and Playwright on Xvfb. Start and stop the app and check readiness, before-quit and will-quit event order.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18331275119,
+    "artifact_digest": "sha256:20e5a5244c86e95019a9e34467a740fc0c4a438d4c3bcf037e9b48144a7f477b",
+    "revision": "7fba7964829b035800fdaaee0cdcf7b78ddf79aa",
+    "run": 52966530632,
+    "job": 163991874390
+  }
+}
