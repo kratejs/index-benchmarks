@@ -5,7 +5,7 @@ mkdir -p "$OUT"
 export CHECKS_OUT="$PWD/checks.json"
 if [[ "$RUNNER_OS" == macOS ]]; then
   export GOTOOLCHAIN=go1.27.5
-  if [[ "$SUITE" == krate-extra || "$SUITE" == tauri-macos ]]; then
+  if [[ "$SUITE" == krate-extra || "$SUITE" == tauri-macos || "$SUITE" == tauri-file-types ]]; then
     command -v cargo >/dev/null || HOMEBREW_NO_AUTO_UPDATE=1 brew install rust
     cargo --version
   fi
@@ -50,6 +50,11 @@ case "$SUITE" in
     sudo apt-get update -qq
     sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libxdo-dev libasound2-dev
     python3 -B "$here/desktop/krate.py"
+    ;;
+  tauri-file-types) python3 -B "$here/desktop/tauri-network.py" ;;
+  tauri-network)
+    source "$GITHUB_WORKSPACE/automation/coverage/display.sh" libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev openbox xdg-utils desktop-file-utils
+    python3 -B "$here/desktop/tauri-network.py"
     ;;
   tauri-macos) python3 -B "$here/desktop/tauri-gtk.py" ;;
   tauri-gtk|tauri-rust)

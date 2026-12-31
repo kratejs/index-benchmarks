@@ -1,0 +1,21 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Local HTTP check</title>
+<body>
+<script>
+document.addEventListener('DOMContentLoaded',async()=>{
+ const {invoke}=window.__TAURI__.core
+ try {
+   const config={method:'GET',url:'http://127.0.0.1:19741/api',headers:[['X-Local-Probe','answer']]}
+   const request=await invoke('plugin:http|fetch',new Uint8Array(),{headers:{'client-config':encodeURIComponent(JSON.stringify(config))}})
+   const response=await invoke('plugin:http|fetch_send',{rid:request})
+   const bytes=[]
+   for(let i=0;i<10;i++) {
+      const part=new Uint8Array(await invoke('plugin:http|fetch_read_body',{rid:response.rid}))
+      if(part.at(-1)===1)break
+      bytes.push(...part.slice(0,-1))
+   }
+   await invoke('observed',{value:response.status+' '+new TextDecoder().decode(new Uint8Array(bytes))})
+ }catch(e){await invoke('observed',{value:String(e).slice(0,120)})}
+})
+</script>

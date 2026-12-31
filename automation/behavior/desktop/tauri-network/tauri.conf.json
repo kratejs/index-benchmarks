@@ -1,0 +1,12 @@
+{
+ "productName":"Local Desktop Fixture",
+ "version":"0.1.0",
+ "identifier":"org.example.local-network-fixture",
+ "build":{"frontendDist":"web"},
+ "app":{"withGlobalTauri":true,
+        "windows":[{"label":"main","title":"Desktop Fixture","width":460,"height":320}],
+        "security":{"capabilities":[{"identifier":"local-probe","windows":["main"],
+                     "permissions":[{"identifier":"http:default","allow":[{"url":"http://127.0.0.1:19741/api"}]}]}]}},
+ "plugins":{"deep-link":{"desktop":{"schemes":["localprobe"]}}},
+ "bundle":{"icon":["icons/32x32.png","icons/128x128.png"],"fileAssociations":[{"ext":["localprobe"],"name":"Local item","mimeType":"application/x-localprobe"}]}
+}
