@@ -13,6 +13,7 @@ cat > bundle.js <<'JS'
 const metro=require("metro");
 const config=require("@react-native/metro-config").getDefaultConfig(__dirname);
 config.maxWorkers=2;
+config.projectRoot=__dirname;config.watchFolders=[__dirname];config.useWatchman=false;
 config.resolver.platforms=['windows','native'];
 config.resolver.resolveRequest=(ctx,name,platform)=>ctx.resolveRequest(ctx,name==='react-native'?'react-native-windows':name,platform);
 metro.runBuild(config,{entry:"app.js",platform:"windows",dev:false,minify:true,sourceMap:true,out:"index.bundle.js"}).then(({code,map})=>{

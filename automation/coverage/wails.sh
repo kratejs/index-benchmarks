@@ -12,5 +12,5 @@ var assets embed.FS
 func main(){err:=wails.Run(&options.App{Title:"Index",Width:600,Height:400,AssetServer:&assetserver.Options{Assets:assets}}); if err!=nil{panic(err)}}
 GO
 go mod tidy
-go build -tags "desktop production webkit2_41" -o app .
+go build -tags "desktop production webkit2_41" -o app main.go
 probe wails 2.17.8 ./app
