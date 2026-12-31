@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8">
+<title>Desktop fixture</title>
+<body><output id="sample">21</output>
+<script>
+window.addEventListener('DOMContentLoaded',()=>{
+  if (window.__TAURI__) window.__TAURI__.core.invoke('start',{value:Number(document.querySelector('#sample').value)*2});
+});
+</script>

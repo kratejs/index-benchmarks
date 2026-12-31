@@ -7,6 +7,10 @@ case "$SUITE" in
   routes) python3 -B "$here/web/run.py" remix react-router fresh ;;
   frameworks) python3 -B "$here/web/run.py" krate next-js astro nuxt sveltekit ;;
   clients) python3 -B "$here/web/run.py" angular gatsby solidstart tanstack-start qwik-city ;;
+  journeys)
+    npx --yes playwright@1.66.1 install --with-deps chromium --only-shell
+    python3 -B "$here/web/journeys.py"
+    ;;
   storefronts)
     npx --yes playwright@1.66.1 install --with-deps chromium --only-shell
     python3 -B "$here/web/store.py"
@@ -25,6 +29,20 @@ case "$SUITE" in
     sudo apt-get update -qq
     sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libxdo-dev libasound2-dev
     python3 -B "$here/desktop/krate.py"
+    ;;
+  tauri-gtk|tauri-rust)
+    source "$GITHUB_WORKSPACE/automation/coverage/display.sh" libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev openbox
+    python3 -B "$here/desktop/$SUITE.py"
+    ;;
+  krate-services)
+    sudo apt-get update -qq
+    sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libxdo-dev libasound2-dev dbus-x11 gnome-keyring
+    python3 -B "$here/desktop/krate-services.py"
+    ;;
+  krate-extra) python3 -B "$here/desktop/krate-extra.py" ;;
+  wails-build)
+    HOMEBREW_NO_AUTO_UPDATE=1 brew install nsis
+    python3 -B "$here/desktop/wails-build.py"
     ;;
   tauri) bash "$here/desktop/tauri.sh" ;;
   engines) bash "$here/engines.sh" ;;
