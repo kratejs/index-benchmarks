@@ -7,3 +7,6 @@ The **Product behavior checks** workflow runs selected examples twice on a clean
 - `electron` uses an isolated Xvfb session and a loopback HTTP service. Display scaling is simulated. Clipboard and shortcut checks stay in the virtual session.
 
 A receipt requires two exact results. A failed or incomplete run does not prove lack of support. Retain a CI record only after checking the artifact and the exact link to the documented feature. The runner uses disposable directories. Setup can download dependencies. Some transitive versions may change over time.
+- `frameworks` and `clients` check individual web fixtures using production builds, route handlers or in-memory framework instances. Every assertion identifies its actual scope.
+- `wails` exercises an embedded HTML document and Go host in two Xvfb sessions.
+- `flutter` runs desktop widget tests in the Flutter test engine.

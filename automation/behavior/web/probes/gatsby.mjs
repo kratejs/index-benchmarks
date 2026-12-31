@@ -1,0 +1,35 @@
+import {check,write,read,files,build} from './fixture.mjs';
+import {rmSync} from 'node:fs';
+process.env.GATSBY_CPU_COUNT='2';
+process.env.GATSBY_DISABLE_CACHE_PERSISTENCE='1';
+process.env.GATSBY_MARKET_REGION='east-bay';
+write('gatsby-config.js',`module.exports={siteMetadata:{title:'Orchard Weekly'},flags:{DEV_SSR:false}};`);
+write('gatsby-node.js',`exports.createPages=async ({actions})=>{
+  actions.createPage({path:'/special/',component:require.resolve('./src/templates/offer.jsx'),context:{item:'pear'}})
+};`);
+write('src/templates/offer.jsx',`import React from 'react';export default function Offer({pageContext}){return <h2>{pageContext.item}</h2>}`);
+write('src/pages/index.jsx',`import React from 'react';import {graphql} from 'gatsby';import {fruit} from '../style.module.css';
+export const query=graphql\`query MarketName {site {siteMetadata {title}}}\`;
+export const Head=()=> <title>Market listings</title>;
+export default function Index({data}){return <main className={fruit}><h1>{data.site.siteMetadata.title}</h1><b>{process.env.GATSBY_MARKET_REGION}</b></main>}`);
+write('src/style.module.css','.fruit{color:navy}');
+write('src/pages/fruit.tsx',`import React from 'react';const label:string='Ripe plum';export default function Fruit(){return <h1>{label}</h1>}`);
+write('src/pages/404.jsx',`import React from 'react';export default function Missing(){return <h1>Empty orchard</h1>}`);
+rmSync('.cache',{force:true,recursive:true});
+build('public','gatsby','build');
+const home=read('public/index.html');
+const fruit=read('public/fruit/index.html');
+const special=read('public/special/index.html');
+check('t','Build CLI','Build the site and inspect the index document.',true,home.includes('Orchard Weekly'));
+check('w','File-based pages','Resolve a TSX file from src/pages as an independent HTML page.',true,fruit.includes('Ripe plum'));
+check('wt','Static HTML export','Inspect the home and product documents without a server.',true,home.includes('<h1>Orchard Weekly</h1>')&&fruit.includes('Ripe plum'));
+check('w','Programmatic pages','Create a special page in gatsby-node and render its page context.',true,special.includes('pear'));
+check('t','Plugin API','Use the createPages lifecycle hook to generate a named page.',true,files('public').includes('special/index.html'));
+check('w','Page data loading','Render the title from a page GraphQL query.',true,home.includes('<h1>Orchard Weekly</h1>'));
+check('w','Metadata generation','Inspect the Head component output.',true,/<title[^>]*>Market listings<\/title>/.test(home));
+check('w','Custom error pages','Build a customised 404 document.',true,read('public/404.html').includes('Empty orchard'));
+check('t','Environment variables','Read a prefixed environment variable from page code.',true,home.includes('east-bay'));
+check('wt','TypeScript support','Compile a typed string and use it in a TSX page.',true,fruit.includes('<h1>Ripe plum</h1>'));
+const name=home.match(/<main class="([^"]+)"/)?.[1];
+const css=files('public').filter(x=>x.endsWith('.css')).map(x=>read('public/'+x)).join('');
+check('wt','CSS modules','Verify a generated component class appears in the compiled stylesheet.',true,Boolean(name&&name!=='fruit'&&css.includes('.'+name)));
