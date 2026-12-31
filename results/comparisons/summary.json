@@ -1,0 +1,506 @@
+{
+  "protocol": "matched-1",
+  "groups": [
+    {
+      "group": "articles",
+      "track": "tooling",
+      "title": "100 Markdown articles",
+      "scope": "Intel iMac, one machine. Build 100 Markdown articles with a fresh output directory and retained caches. Verify every heading marker and all 4,000 bold spans after each build. Report the peak RSS of the build process. HTML size covers the 100 checked articles.",
+      "system": {
+        "os": "Darwin",
+        "release": "25.6.0",
+        "arch": "x86_64",
+        "cpu": "Intel(R) Core(TM) i7-10700K CPU @ 3.80GHz",
+        "threads": 16,
+        "image": null
+      },
+      "date": "2026-12-31",
+      "rounds": 9,
+      "weights": {
+        "build_ms": [
+          1000,
+          75
+        ],
+        "peak_rss_mib": [
+          256,
+          25
+        ],
+        "html_kib": [
+          250,
+          0
+        ]
+      },
+      "entries": {
+        "hugo": {
+          "version": "0.173.2",
+          "samples": 9,
+          "index": 188.14915,
+          "averageIndex": 188.72457,
+          "metrics": {
+            "build_ms": 68.273498,
+            "peak_rss_mib": 45.5390625,
+            "html_kib": 132.9785156
+          },
+          "averages": {
+            "build_ms": 67.1503609,
+            "peak_rss_mib": 45.5351562,
+            "html_kib": 132.9785156
+          },
+          "minimum": 185.97726,
+          "maximum": 193.07301
+        },
+        "eleventy": {
+          "version": "3.2.0",
+          "samples": 9,
+          "index": 130.81337,
+          "averageIndex": 130.30226,
+          "metrics": {
+            "build_ms": 439.25232,
+            "peak_rss_mib": 97.984375,
+            "html_kib": 129.5703125
+          },
+          "averages": {
+            "build_ms": 448.9906291,
+            "peak_rss_mib": 98.6992188,
+            "html_kib": 129.5703125
+          },
+          "minimum": 127.90552,
+          "maximum": 132.53739
+        },
+        "zola": {
+          "version": "0.23.6",
+          "samples": 9,
+          "index": 205.42026,
+          "averageIndex": 204.8508,
+          "metrics": {
+            "build_ms": 44.863317,
+            "peak_rss_mib": 23.5429688,
+            "html_kib": 132.9785156
+          },
+          "averages": {
+            "build_ms": 46.2959277,
+            "peak_rss_mib": 23.5121528,
+            "html_kib": 132.9785156
+          },
+          "minimum": 197.5388,
+          "maximum": 208.96717
+        }
+      },
+      "path": "results/comparisons/articles.json",
+      "revision": "9ab0ca7af805afe55d68578b55d23fd48c42b03a"
+    },
+    {
+      "group": "engine",
+      "track": "engine",
+      "title": "JavaScript shells",
+      "scope": "Linux x64, one machine. Each fresh shell prints an exact result for launch, 1,000 JSON round trips and a 4,096-integer sort. All times include the host. V8 runs in Node and JavaScriptCore in a small C launcher. Memory is the highest process RSS across the three tasks.",
+      "system": {
+        "os": "Linux",
+        "release": "7.0.0-1020-azure",
+        "arch": "x86_64",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 4,
+        "image": "20261129.29.1"
+      },
+      "date": "2026-12-31",
+      "rounds": 9,
+      "weights": {
+        "launch_ms": [
+          20,
+          20
+        ],
+        "json_ms": [
+          30,
+          30
+        ],
+        "sort_ms": [
+          30,
+          30
+        ],
+        "peak_rss_mib": [
+          64,
+          20
+        ]
+      },
+      "entries": {
+        "opon": {
+          "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+          "samples": 9,
+          "index": 192.28722,
+          "averageIndex": 191.7409,
+          "metrics": {
+            "launch_ms": 1.467764,
+            "json_ms": 2.758316,
+            "sort_ms": 1.869073,
+            "peak_rss_mib": 5.5078125
+          },
+          "averages": {
+            "launch_ms": 1.577906,
+            "json_ms": 2.7895022,
+            "sort_ms": 1.881736,
+            "peak_rss_mib": 5.5334201
+          },
+          "minimum": 187.09376,
+          "maximum": 192.79183
+        },
+        "v8": {
+          "version": "13.6.233.17-node.66 via Node v24.24.0",
+          "samples": 9,
+          "index": 101.4309,
+          "averageIndex": 101.47906,
+          "metrics": {
+            "launch_ms": 25.894329,
+            "json_ms": 26.690647,
+            "sort_ms": 27.901591,
+            "peak_rss_mib": 52.4101562
+          },
+          "averages": {
+            "launch_ms": 26.5277466,
+            "json_ms": 26.862589,
+            "sort_ms": 27.7097643,
+            "peak_rss_mib": 52.4279514
+          },
+          "minimum": 100.42204,
+          "maximum": 102.41276
+        },
+        "javascriptcore": {
+          "version": "2.52.6-0ubuntu0.24.04.2",
+          "samples": 9,
+          "index": 133.03631,
+          "averageIndex": 132.85866,
+          "metrics": {
+            "launch_ms": 8.645365,
+            "json_ms": 11.501639,
+            "sort_ms": 10.934189,
+            "peak_rss_mib": 30.75
+          },
+          "averages": {
+            "launch_ms": 8.7668762,
+            "json_ms": 11.2325611,
+            "sort_ms": 11.05269,
+            "peak_rss_mib": 30.5798611
+          },
+          "minimum": 129.04517,
+          "maximum": 135.48785
+        },
+        "spidermonkey": {
+          "version": "115.10.0-1",
+          "samples": 9,
+          "index": 121.64253,
+          "averageIndex": 121.63036,
+          "metrics": {
+            "launch_ms": 15.711978,
+            "json_ms": 17.730194,
+            "sort_ms": 18.035279,
+            "peak_rss_mib": 19.4765625
+          },
+          "averages": {
+            "launch_ms": 15.5492843,
+            "json_ms": 18.1520302,
+            "sort_ms": 17.744425,
+            "peak_rss_mib": 19.4327257
+          },
+          "minimum": 118.50434,
+          "maximum": 123.12848
+        },
+        "quickjs": {
+          "version": "2026-06-04",
+          "samples": 9,
+          "index": 188.55847,
+          "averageIndex": 188.38353,
+          "metrics": {
+            "launch_ms": 1.178142,
+            "json_ms": 3.648529,
+            "sort_ms": 3.378875,
+            "peak_rss_mib": 3.0976562
+          },
+          "averages": {
+            "launch_ms": 1.2074868,
+            "json_ms": 3.6799223,
+            "sort_ms": 3.3920073,
+            "peak_rss_mib": 3.1028646
+          },
+          "minimum": 187.02538,
+          "maximum": 188.86742
+        },
+        "quickjs-ng": {
+          "version": "0.19.0",
+          "samples": 9,
+          "index": 159.93892,
+          "averageIndex": 160.22859,
+          "metrics": {
+            "launch_ms": 1.755101,
+            "json_ms": 6.164773,
+            "sort_ms": 5.969788,
+            "peak_rss_mib": 18.875
+          },
+          "averages": {
+            "launch_ms": 1.9714214,
+            "json_ms": 6.2242418,
+            "sort_ms": 5.964045,
+            "peak_rss_mib": 19.0746528
+          },
+          "minimum": 157.42125,
+          "maximum": 163.30933
+        },
+        "boa": {
+          "version": "0.22",
+          "samples": 9,
+          "index": 112.16604,
+          "averageIndex": 112.12527,
+          "metrics": {
+            "launch_ms": 9.224952,
+            "json_ms": 37.396643,
+            "sort_ms": 26.741691,
+            "peak_rss_mib": 21.7109375
+          },
+          "averages": {
+            "launch_ms": 9.3196162,
+            "json_ms": 37.3464112,
+            "sort_ms": 26.8034164,
+            "peak_rss_mib": 21.8151042
+          },
+          "minimum": 111.43957,
+          "maximum": 112.57629
+        },
+        "hermes": {
+          "version": "0.13.0",
+          "samples": 9,
+          "index": 159.42507,
+          "averageIndex": 158.9755,
+          "metrics": {
+            "launch_ms": 3.543163,
+            "json_ms": 4.889058,
+            "sort_ms": 8.723004,
+            "peak_rss_mib": 7.109375
+          },
+          "averages": {
+            "launch_ms": 3.6242267,
+            "json_ms": 5.5496506,
+            "sort_ms": 9.2144932,
+            "peak_rss_mib": 7.7100694
+          },
+          "minimum": 152.56142,
+          "maximum": 162.40843
+        },
+        "jerryscript": {
+          "version": "3.0.0",
+          "samples": 9,
+          "index": 186.74196,
+          "averageIndex": 186.37905,
+          "metrics": {
+            "launch_ms": 0.900674,
+            "json_ms": 4.256886,
+            "sort_ms": 5.094222,
+            "peak_rss_mib": 2.2460938
+          },
+          "averages": {
+            "launch_ms": 0.9337729,
+            "json_ms": 4.3753486,
+            "sort_ms": 5.1121164,
+            "peak_rss_mib": 2.2309028
+          },
+          "minimum": 181.91788,
+          "maximum": 187.2331
+        }
+      },
+      "path": "results/comparisons/engine.json",
+      "revision": "ab074b7c1d8ff5c7acabf9be675de28775d6de3b",
+      "job": 163989752398
+    },
+    {
+      "group": "runtime",
+      "track": "runtime",
+      "title": "Command-line tasks",
+      "scope": "Linux x64, one machine. Each fresh runtime prints an exact result for launch, JSON, text search and numeric sort. Times include startup. Memory is the highest process RSS across the four tasks.",
+      "system": {
+        "os": "Linux",
+        "release": "7.0.0-1020-azure",
+        "arch": "x86_64",
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "threads": 4,
+        "image": "20261129.29.1"
+      },
+      "date": "2026-12-31",
+      "rounds": 8,
+      "weights": {
+        "launch_ms": [
+          20,
+          20
+        ],
+        "json_ms": [
+          60,
+          20
+        ],
+        "search_ms": [
+          40,
+          20
+        ],
+        "sort_ms": [
+          40,
+          20
+        ],
+        "peak_rss_mib": [
+          64,
+          20
+        ]
+      },
+      "entries": {
+        "node-js": {
+          "version": "v24.24.0",
+          "samples": 8,
+          "index": 105.84528,
+          "averageIndex": 105.67106,
+          "metrics": {
+            "launch_ms": 27.1833155,
+            "json_ms": 39.447842,
+            "search_ms": 31.679102,
+            "sort_ms": 29.163398,
+            "peak_rss_mib": 54.9667969
+          },
+          "averages": {
+            "launch_ms": 27.5988058,
+            "json_ms": 39.6575944,
+            "search_ms": 31.7246336,
+            "sort_ms": 29.4685369,
+            "peak_rss_mib": 54.9511719
+          },
+          "minimum": 104.50136,
+          "maximum": 106.49151
+        },
+        "opon": {
+          "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+          "samples": 8,
+          "index": 181.56737,
+          "averageIndex": 180.76718,
+          "metrics": {
+            "launch_ms": 1.545768,
+            "json_ms": 16.805914,
+            "search_ms": 3.691533,
+            "sort_ms": 2.328758,
+            "peak_rss_mib": 6.6640625
+          },
+          "averages": {
+            "launch_ms": 1.7127538,
+            "json_ms": 17.2196534,
+            "search_ms": 3.7236681,
+            "sort_ms": 2.3325973,
+            "peak_rss_mib": 6.6665039
+          },
+          "minimum": 177.9793,
+          "maximum": 182.23306
+        },
+        "deno": {
+          "version": "2.9.10",
+          "samples": 8,
+          "index": 116.03812,
+          "averageIndex": 115.66832,
+          "metrics": {
+            "launch_ms": 19.48517,
+            "json_ms": 31.8556645,
+            "search_ms": 25.8095975,
+            "sort_ms": 22.228625,
+            "peak_rss_mib": 37.4882812
+          },
+          "averages": {
+            "launch_ms": 19.202138,
+            "json_ms": 33.1848458,
+            "search_ms": 25.5536555,
+            "sort_ms": 23.3688109,
+            "peak_rss_mib": 37.5180664
+          },
+          "minimum": 112.31749,
+          "maximum": 118.81774
+        },
+        "bun": {
+          "version": "1.5.0",
+          "samples": 8,
+          "index": 150.48719,
+          "averageIndex": 150.20053,
+          "metrics": {
+            "launch_ms": 4.4048975,
+            "json_ms": 11.544511,
+            "search_ms": 8.1598895,
+            "sort_ms": 6.382818,
+            "peak_rss_mib": 38.5039062
+          },
+          "averages": {
+            "launch_ms": 4.5092369,
+            "json_ms": 11.7805745,
+            "search_ms": 8.581534,
+            "sort_ms": 6.5723828,
+            "peak_rss_mib": 39.7456055
+          },
+          "minimum": 147.48072,
+          "maximum": 153.17704
+        }
+      },
+      "path": "results/comparisons/runtime.json",
+      "revision": "ab074b7c1d8ff5c7acabf9be675de28775d6de3b",
+      "job": 163989752398
+    },
+    {
+      "group": "win32",
+      "track": "native",
+      "title": "Windows app launch",
+      "scope": "One Windows x64 runner. Time until more than 30,000 green pixels appear, including screenshot polling. Combined working set of the application process tree two seconds later. Shared pages can count more than once. Blank-window test with text, no interaction.",
+      "system": {
+        "os": "Windows",
+        "release": "2025Server",
+        "arch": "AMD64",
+        "cpu": "AMD64 Family 25 Model 1 Stepping 1, AuthenticAMD",
+        "threads": 4,
+        "image": "20261213.340.1"
+      },
+      "date": "2026-12-31",
+      "rounds": 6,
+      "weights": {
+        "marker_ms": [
+          500,
+          60
+        ],
+        "working_set_mib": [
+          150,
+          40
+        ]
+      },
+      "entries": {
+        "react-native-windows": {
+          "version": "0.85.4",
+          "samples": 6,
+          "index": 128.46703,
+          "averageIndex": 128.72976,
+          "metrics": {
+            "marker_ms": 250.0,
+            "working_set_mib": 59.0449219
+          },
+          "averages": {
+            "marker_ms": 247.3333333,
+            "working_set_mib": 59.0579427
+          },
+          "minimum": 127.11069,
+          "maximum": 131.31621
+        },
+        "electron": {
+          "version": "45.8.3",
+          "samples": 6,
+          "index": 98.98005,
+          "averageIndex": 98.87271,
+          "metrics": {
+            "marker_ms": 367.5,
+            "working_set_mib": 254.9355469
+          },
+          "averages": {
+            "marker_ms": 370.0,
+            "working_set_mib": 254.9765625
+          },
+          "minimum": 97.75361,
+          "maximum": 99.5765
+        }
+      },
+      "path": "results/comparisons/win32.json",
+      "revision": "1a6fc4fdf0c717f22481af5f485245199f53b096",
+      "job": 163984177922
+    }
+  ]
+}

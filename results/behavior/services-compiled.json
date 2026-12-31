@@ -1,0 +1,1734 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "services-compiled",
+  "revision": "9dd611030a208d99ede9c97478ed8b18126e9217",
+  "run": "52966691609",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:49:02.257654+00:00",
+  "rows": [
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "HTTP request testing",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Dispatch an in-memory GET through the router and capture its response.",
+      "expected": "200 Pine",
+      "actual": [
+        "200 Pine",
+        "200 Pine"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Logging",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Capture the path written by Gin’s request logger for an in-memory request.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "TLS server",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Start an HTTPS listener with a temporary certificate and verify a local request using that certificate.",
+      "expected": "200 Cedar",
+      "actual": [
+        "200 Cedar",
+        "200 Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Route parameters",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Read Pine from a named path segment.",
+      "expected": "Pine",
+      "actual": [
+        "Pine",
+        "Pine"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Query decoding",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Decode a plus sign and a space from the URL query.",
+      "expected": "Pine+ Cone",
+      "actual": [
+        "Pine+ Cone",
+        "Pine+ Cone"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Custom status codes",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Return a 202 Accepted status from a route.",
+      "expected": "202",
+      "actual": [
+        "202",
+        "202"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "JSON request binding",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Read the name property of an incoming JSON object.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "JSON response helper",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Check the JSON media type and serialized name property.",
+      "expected": "application/json True",
+      "actual": [
+        "application/json True",
+        "application/json True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Route groups",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Dispatch a route mounted under a shared group prefix.",
+      "expected": "green",
+      "actual": [
+        "green",
+        "green"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Method routing",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Send a POST to its registered handler.",
+      "expected": "posted",
+      "actual": [
+        "posted",
+        "posted"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "URL-encoded forms",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Decode a percent-encoded plus sign inside a form field.",
+      "expected": "Pine+Cone",
+      "actual": [
+        "Pine+Cone",
+        "Pine+Cone"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Multipart form parsing",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Read the contents of a single uploaded text file from a multipart body.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Redirects",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Inspect the redirect status and relative Location without following it.",
+      "expected": "302 /dest",
+      "actual": [
+        "302 /dest",
+        "302 /dest"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Request headers",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Read the incoming X-Plant header.",
+      "expected": "Pine",
+      "actual": [
+        "Pine",
+        "Pine"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Response headers",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Return an application-defined X-Tree header.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Request cookies",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Read the plant cookie from a request.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Cookie writing",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Set a plant cookie and inspect the Set-Cookie field.",
+      "expected": "plant=Cedar",
+      "actual": [
+        "plant=Cedar",
+        "plant=Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Raw request body",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Read a non-JSON request body without interpreting the bytes.",
+      "expected": "pine=42",
+      "actual": [
+        "pine=42",
+        "pine=42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "HEAD requests",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Check the status, identifying header and body length of a HEAD response.",
+      "expected": "200 yes 0",
+      "actual": [
+        "200 yes 0",
+        "200 yes 0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Static file serving",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Serve a known file from a temporary static directory.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "HTML responses",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Verify the HTML media type and the rendered element.",
+      "expected": "text/html True",
+      "actual": [
+        "text/html True",
+        "text/html True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Request middleware",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Run middleware before the handler and observe its marker.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Streaming responses",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Read two body writes in order from a streaming handler.",
+      "expected": "pinetree",
+      "actual": [
+        "pinetree",
+        "pinetree"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Server-sent events",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Read a finite event stream and check its data field.",
+      "expected": "text/event-stream True",
+      "actual": [
+        "text/event-stream True",
+        "text/event-stream True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Response compression",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Request gzip, decompress the response and compare all 2,048 bytes.",
+      "expected": "gzip True",
+      "actual": [
+        "gzip True",
+        "gzip True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Cross-origin requests",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Send an allowed browser origin to the configured local endpoint.",
+      "expected": "https://site.example",
+      "actual": [
+        "https://site.example",
+        "https://site.example"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Custom 404 handler",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Resolve an unknown address with the configured fallback message.",
+      "expected": "404 lost",
+      "actual": [
+        "404 lost",
+        "404 lost"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Basic authentication",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Compare a request without a credential with a known synthetic Basic credential.",
+      "expected": "401 leaf",
+      "actual": [
+        "401 leaf",
+        "401 leaf"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Proxy headers",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Configure a trusted loopback proxy and read the forwarded client address.",
+      "expected": "192.0.2.19",
+      "actual": [
+        "192.0.2.19",
+        "192.0.2.19"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "File downloads",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Check the attachment filename and downloaded bytes.",
+      "expected": "attachment Cedar",
+      "actual": [
+        "attachment Cedar",
+        "attachment Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Session management",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Store a session value and fetch it with the issued session cookie.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Method fallback",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Try GET on a POST-only route and inspect the custom method fallback.",
+      "expected": "405 method",
+      "actual": [
+        "405 method",
+        "405 method"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "XML request binding",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Bind a name field from XML into a Go struct.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "YAML request binding",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Bind a name field from YAML into a Go struct.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gin",
+      "track": "server",
+      "name": "Panic recovery",
+      "version": "1.13.0 · Go 1.26.12",
+      "scenario": "Raise a test panic, then use a different route on the same server.",
+      "expected": "500 Pine",
+      "actual": [
+        "500 Pine",
+        "500 Pine"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "HTTP request testing",
+      "version": "Go 1.26.12",
+      "scenario": "Dispatch an in-memory GET through the router and capture its response.",
+      "expected": "200 Pine",
+      "actual": [
+        "200 Pine",
+        "200 Pine"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "TLS server",
+      "version": "Go 1.26.12",
+      "scenario": "Start an httptest TLS server and verify a request reaches the registered handler over TLS.",
+      "expected": "true Maple",
+      "actual": [
+        "true Maple",
+        "true Maple"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "HTTP client",
+      "version": "Go 1.26.12",
+      "scenario": "Use the server’s configured HTTP client to read its local resource.",
+      "expected": "200 Maple",
+      "actual": [
+        "200 Maple",
+        "200 Maple"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "HTTP/2",
+      "version": "Go 1.26.12",
+      "scenario": "Negotiate a local HTTP/2 connection through a TLS-enabled httptest server.",
+      "expected": "HTTP/2.0",
+      "actual": [
+        "HTTP/2.0",
+        "HTTP/2.0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Graceful shutdown",
+      "version": "Go 1.26.12",
+      "scenario": "Shut down an idle server and verify new connections are refused.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Route parameters",
+      "version": "Go 1.26.12",
+      "scenario": "Read Pine from a named path segment.",
+      "expected": "Pine",
+      "actual": [
+        "Pine",
+        "Pine"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Query decoding",
+      "version": "Go 1.26.12",
+      "scenario": "Decode a plus sign and a space from the URL query.",
+      "expected": "Pine+ Cone",
+      "actual": [
+        "Pine+ Cone",
+        "Pine+ Cone"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Custom status codes",
+      "version": "Go 1.26.12",
+      "scenario": "Return a 202 Accepted status from a route.",
+      "expected": "202",
+      "actual": [
+        "202",
+        "202"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Method routing",
+      "version": "Go 1.26.12",
+      "scenario": "Send a POST to its registered handler.",
+      "expected": "posted",
+      "actual": [
+        "posted",
+        "posted"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "URL-encoded forms",
+      "version": "Go 1.26.12",
+      "scenario": "Decode a percent-encoded plus sign inside a form field.",
+      "expected": "Pine+Cone",
+      "actual": [
+        "Pine+Cone",
+        "Pine+Cone"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Multipart form parsing",
+      "version": "Go 1.26.12",
+      "scenario": "Read the contents of a single uploaded text file from a multipart body.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Redirects",
+      "version": "Go 1.26.12",
+      "scenario": "Inspect the redirect status and relative Location without following it.",
+      "expected": "302 /dest",
+      "actual": [
+        "302 /dest",
+        "302 /dest"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Request headers",
+      "version": "Go 1.26.12",
+      "scenario": "Read the incoming X-Plant header.",
+      "expected": "Pine",
+      "actual": [
+        "Pine",
+        "Pine"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Response headers",
+      "version": "Go 1.26.12",
+      "scenario": "Return an application-defined X-Tree header.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Request cookies",
+      "version": "Go 1.26.12",
+      "scenario": "Read the plant cookie from a request.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Cookie writing",
+      "version": "Go 1.26.12",
+      "scenario": "Set a plant cookie and inspect the Set-Cookie field.",
+      "expected": "plant=Cedar",
+      "actual": [
+        "plant=Cedar",
+        "plant=Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Raw request body",
+      "version": "Go 1.26.12",
+      "scenario": "Read a non-JSON request body without interpreting the bytes.",
+      "expected": "pine=42",
+      "actual": [
+        "pine=42",
+        "pine=42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "HEAD requests",
+      "version": "Go 1.26.12",
+      "scenario": "Check the status, identifying header and body length of a HEAD response.",
+      "expected": "200 yes 0",
+      "actual": [
+        "200 yes 0",
+        "200 yes 0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Static file serving",
+      "version": "Go 1.26.12",
+      "scenario": "Serve a known file from a temporary static directory.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Body size limits",
+      "version": "Go 1.26.12",
+      "scenario": "Compare a small JSON string with one over the four-byte limit.",
+      "expected": "200 413",
+      "actual": [
+        "200 413",
+        "200 413"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Streaming responses",
+      "version": "Go 1.26.12",
+      "scenario": "Read two body writes in order from a streaming handler.",
+      "expected": "pinetree",
+      "actual": [
+        "pinetree",
+        "pinetree"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Request timeouts",
+      "version": "Go 1.26.12",
+      "scenario": "Limit a stalled local handler with the request timeout helper.",
+      "expected": "503",
+      "actual": [
+        "503",
+        "503"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Basic authentication",
+      "version": "Go 1.26.12",
+      "scenario": "Compare a request without a credential with a known synthetic Basic credential.",
+      "expected": "401 leaf",
+      "actual": [
+        "401 leaf",
+        "401 leaf"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "CSRF protection",
+      "version": "Go 1.26.12",
+      "scenario": "Compare form submissions marked same-origin and cross-site.",
+      "expected": "200 403",
+      "actual": [
+        "200 403",
+        "200 403"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Range requests",
+      "version": "Go 1.26.12",
+      "scenario": "Read the requested byte range from a ten-byte resource.",
+      "expected": "206 234",
+      "actual": [
+        "206 234",
+        "206 234"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Conditional GET",
+      "version": "Go 1.26.12",
+      "scenario": "Replay the returned ETag in If-None-Match.",
+      "expected": "304",
+      "actual": [
+        "304",
+        "304"
+      ],
+      "passed": true
+    },
+    {
+      "id": "go-net-http",
+      "track": "server",
+      "name": "Content type detection",
+      "version": "Go 1.26.12",
+      "scenario": "Detect the media type of an HTML byte prefix.",
+      "expected": "text/html",
+      "actual": [
+        "text/html",
+        "text/html"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Graceful shutdown",
+      "version": "0.8.9",
+      "scenario": "Complete the shutdown future on an idle test listener and check it closes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Handler diagnostics",
+      "version": "0.8.9",
+      "scenario": "Compile an async handler with debug_handler, then remove async and inspect the compiler diagnostic.",
+      "expected": "accepted, async diagnostic",
+      "actual": [
+        "accepted, async diagnostic",
+        "accepted, async diagnostic"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Route parameters",
+      "version": "0.8.9",
+      "scenario": "Read Pine from a named path segment.",
+      "expected": "Pine",
+      "actual": [
+        "Pine",
+        "Pine"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Query decoding",
+      "version": "0.8.9",
+      "scenario": "Decode a plus sign and a space from the URL query.",
+      "expected": "Pine+ Cone",
+      "actual": [
+        "Pine+ Cone",
+        "Pine+ Cone"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Custom status codes",
+      "version": "0.8.9",
+      "scenario": "Return a 202 Accepted status from a route.",
+      "expected": "202",
+      "actual": [
+        "202",
+        "202"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "JSON request binding",
+      "version": "0.8.9",
+      "scenario": "Read the name property of an incoming JSON object.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "JSON response helper",
+      "version": "0.8.9",
+      "scenario": "Check the JSON media type and serialized name property.",
+      "expected": "application/json True",
+      "actual": [
+        "application/json True",
+        "application/json True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Route groups",
+      "version": "0.8.9",
+      "scenario": "Dispatch a route mounted under a shared group prefix.",
+      "expected": "green",
+      "actual": [
+        "green",
+        "green"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Method routing",
+      "version": "0.8.9",
+      "scenario": "Send a POST to its registered handler.",
+      "expected": "posted",
+      "actual": [
+        "posted",
+        "posted"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "URL-encoded forms",
+      "version": "0.8.9",
+      "scenario": "Decode a percent-encoded plus sign inside a form field.",
+      "expected": "Pine+Cone",
+      "actual": [
+        "Pine+Cone",
+        "Pine+Cone"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Multipart form parsing",
+      "version": "0.8.9",
+      "scenario": "Read the contents of a single uploaded text file from a multipart body.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Redirects",
+      "version": "0.8.9",
+      "scenario": "Inspect the redirect status and relative Location without following it.",
+      "expected": "307 /dest",
+      "actual": [
+        "307 /dest",
+        "307 /dest"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Request headers",
+      "version": "0.8.9",
+      "scenario": "Read the incoming X-Plant header.",
+      "expected": "Pine",
+      "actual": [
+        "Pine",
+        "Pine"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Response headers",
+      "version": "0.8.9",
+      "scenario": "Return an application-defined X-Tree header.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Request cookies",
+      "version": "0.8.9",
+      "scenario": "Read the plant cookie from a request.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Cookie writing",
+      "version": "0.8.9",
+      "scenario": "Set a plant cookie and inspect the Set-Cookie field.",
+      "expected": "plant=Cedar",
+      "actual": [
+        "plant=Cedar",
+        "plant=Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Raw request body",
+      "version": "0.8.9",
+      "scenario": "Read a non-JSON request body without interpreting the bytes.",
+      "expected": "pine=42",
+      "actual": [
+        "pine=42",
+        "pine=42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "HEAD requests",
+      "version": "0.8.9",
+      "scenario": "Check the status, identifying header and body length of a HEAD response.",
+      "expected": "200 yes 0",
+      "actual": [
+        "200 yes 0",
+        "200 yes 0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Static file serving",
+      "version": "0.8.9",
+      "scenario": "Serve a known file from a temporary static directory.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "HTML responses",
+      "version": "0.8.9",
+      "scenario": "Verify the HTML media type and the rendered element.",
+      "expected": "text/html True",
+      "actual": [
+        "text/html True",
+        "text/html True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Request middleware",
+      "version": "0.8.9",
+      "scenario": "Run middleware before the handler and observe its marker.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Body size limits",
+      "version": "0.8.9",
+      "scenario": "Compare a small JSON string with one over the four-byte limit.",
+      "expected": "200 413",
+      "actual": [
+        "200 413",
+        "200 413"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Streaming responses",
+      "version": "0.8.9",
+      "scenario": "Read two body writes in order from a streaming handler.",
+      "expected": "pinetree",
+      "actual": [
+        "pinetree",
+        "pinetree"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Server-sent events",
+      "version": "0.8.9",
+      "scenario": "Read a finite event stream and check its data field.",
+      "expected": "text/event-stream True",
+      "actual": [
+        "text/event-stream True",
+        "text/event-stream True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Response compression",
+      "version": "0.8.9",
+      "scenario": "Request gzip, decompress the response and compare all 2,048 bytes.",
+      "expected": "gzip True",
+      "actual": [
+        "gzip True",
+        "gzip True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Cross-origin requests",
+      "version": "0.8.9",
+      "scenario": "Send an allowed browser origin to the configured local endpoint.",
+      "expected": "https://site.example",
+      "actual": [
+        "https://site.example",
+        "https://site.example"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Custom 404 handler",
+      "version": "0.8.9",
+      "scenario": "Resolve an unknown address with the configured fallback message.",
+      "expected": "404 lost",
+      "actual": [
+        "404 lost",
+        "404 lost"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Request timeouts",
+      "version": "0.8.9",
+      "scenario": "Limit a stalled local handler with the request timeout helper.",
+      "expected": "408",
+      "actual": [
+        "408",
+        "408"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "WebSocket upgrade",
+      "version": "0.8.9",
+      "scenario": "Exchange one text message through a loopback WebSocket and read the uppercase reply.",
+      "expected": "CEDAR",
+      "actual": [
+        "CEDAR",
+        "CEDAR"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Wildcard routes",
+      "version": "0.8.9",
+      "scenario": "Match a path with two trailing segments using a wildcard.",
+      "expected": "matched",
+      "actual": [
+        "matched",
+        "matched"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Signed cookies",
+      "version": "0.8.9",
+      "scenario": "Write a signed cookie and verify its value on a second request.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Method fallback",
+      "version": "0.8.9",
+      "scenario": "Try GET on a POST-only route and inspect the custom method fallback.",
+      "expected": "405 method",
+      "actual": [
+        "405 method",
+        "405 method"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Shared state",
+      "version": "0.8.9",
+      "scenario": "Read the same application value from two handlers.",
+      "expected": "Cedar Cedar",
+      "actual": [
+        "Cedar Cedar",
+        "Cedar Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "axum",
+      "track": "server",
+      "name": "Error handling",
+      "version": "0.8.9",
+      "scenario": "Map a failed Tower service to an explicit response.",
+      "expected": "502 mapped",
+      "actual": [
+        "502 mapped",
+        "502 mapped"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Graceful shutdown",
+      "version": "4.25.2",
+      "scenario": "Stop an idle server with a one-second grace period and confirm its listener closes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "HTTP request testing",
+      "version": "4.25.2",
+      "scenario": "Dispatch a synthetic GET through an initialized Actix application.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Logging",
+      "version": "4.25.2",
+      "scenario": "Capture the path emitted by Actix request logging middleware.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "TLS server",
+      "version": "4.25.2",
+      "scenario": "Start an HTTPS listener with a temporary certificate and verify a local request using that certificate.",
+      "expected": "200 Cedar",
+      "actual": [
+        "200 Cedar",
+        "200 Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Route parameters",
+      "version": "4.25.2",
+      "scenario": "Read Pine from a named path segment.",
+      "expected": "Pine",
+      "actual": [
+        "Pine",
+        "Pine"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Query decoding",
+      "version": "4.25.2",
+      "scenario": "Decode a plus sign and a space from the URL query.",
+      "expected": "Pine+ Cone",
+      "actual": [
+        "Pine+ Cone",
+        "Pine+ Cone"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Custom status codes",
+      "version": "4.25.2",
+      "scenario": "Return a 202 Accepted status from a route.",
+      "expected": "202",
+      "actual": [
+        "202",
+        "202"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "JSON request binding",
+      "version": "4.25.2",
+      "scenario": "Read the name property of an incoming JSON object.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "JSON response helper",
+      "version": "4.25.2",
+      "scenario": "Check the JSON media type and serialized name property.",
+      "expected": "application/json True",
+      "actual": [
+        "application/json True",
+        "application/json True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Route groups",
+      "version": "4.25.2",
+      "scenario": "Dispatch a route mounted under a shared group prefix.",
+      "expected": "green",
+      "actual": [
+        "green",
+        "green"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Method routing",
+      "version": "4.25.2",
+      "scenario": "Send a POST to its registered handler.",
+      "expected": "posted",
+      "actual": [
+        "posted",
+        "posted"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "URL-encoded forms",
+      "version": "4.25.2",
+      "scenario": "Decode a percent-encoded plus sign inside a form field.",
+      "expected": "Pine+Cone",
+      "actual": [
+        "Pine+Cone",
+        "Pine+Cone"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Multipart form parsing",
+      "version": "4.25.2",
+      "scenario": "Read the contents of a single uploaded text file from a multipart body.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Redirects",
+      "version": "4.25.2",
+      "scenario": "Inspect the redirect status and relative Location without following it.",
+      "expected": "307 /dest",
+      "actual": [
+        "307 /dest",
+        "307 /dest"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Request headers",
+      "version": "4.25.2",
+      "scenario": "Read the incoming X-Plant header.",
+      "expected": "Pine",
+      "actual": [
+        "Pine",
+        "Pine"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Response headers",
+      "version": "4.25.2",
+      "scenario": "Return an application-defined X-Tree header.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Request cookies",
+      "version": "4.25.2",
+      "scenario": "Read the plant cookie from a request.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Cookie writing",
+      "version": "4.25.2",
+      "scenario": "Set a plant cookie and inspect the Set-Cookie field.",
+      "expected": "plant=Cedar",
+      "actual": [
+        "plant=Cedar",
+        "plant=Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Raw request body",
+      "version": "4.25.2",
+      "scenario": "Read a non-JSON request body without interpreting the bytes.",
+      "expected": "pine=42",
+      "actual": [
+        "pine=42",
+        "pine=42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "HEAD requests",
+      "version": "4.25.2",
+      "scenario": "Check the status, identifying header and body length of a HEAD response.",
+      "expected": "200 yes 0",
+      "actual": [
+        "200 yes 0",
+        "200 yes 0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Static file serving",
+      "version": "4.25.2",
+      "scenario": "Serve a known file from a temporary static directory.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Request middleware",
+      "version": "4.25.2",
+      "scenario": "Run middleware before the handler and observe its marker.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Body size limits",
+      "version": "4.25.2",
+      "scenario": "Compare a small JSON string with one over the four-byte limit.",
+      "expected": "200 413",
+      "actual": [
+        "200 413",
+        "200 413"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Streaming responses",
+      "version": "4.25.2",
+      "scenario": "Read two body writes in order from a streaming handler.",
+      "expected": "pinetree",
+      "actual": [
+        "pinetree",
+        "pinetree"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Response compression",
+      "version": "4.25.2",
+      "scenario": "Request gzip, decompress the response and compare all 2,048 bytes.",
+      "expected": "gzip True",
+      "actual": [
+        "gzip True",
+        "gzip True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Cross-origin requests",
+      "version": "4.25.2",
+      "scenario": "Send an allowed browser origin to the configured local endpoint.",
+      "expected": "https://site.example",
+      "actual": [
+        "https://site.example",
+        "https://site.example"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "CORS preflight",
+      "version": "4.25.2",
+      "scenario": "Request a POST preflight and inspect the allowed methods.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Custom 404 handler",
+      "version": "4.25.2",
+      "scenario": "Resolve an unknown address with the configured fallback message.",
+      "expected": "404 lost",
+      "actual": [
+        "404 lost",
+        "404 lost"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Custom error handler",
+      "version": "4.25.2",
+      "scenario": "Trigger the application error handler and read its replacement response.",
+      "expected": "418 handled",
+      "actual": [
+        "418 handled",
+        "418 handled"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Basic authentication",
+      "version": "4.25.2",
+      "scenario": "Compare a request without a credential with a known synthetic Basic credential.",
+      "expected": "401 leaf",
+      "actual": [
+        "401 leaf",
+        "401 leaf"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Bearer token extraction",
+      "version": "4.25.2",
+      "scenario": "Read a synthetic bearer value from the Authorization header.",
+      "expected": "sample",
+      "actual": [
+        "sample",
+        "sample"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "WebSocket upgrade",
+      "version": "4.25.2",
+      "scenario": "Exchange one text message through a loopback WebSocket and read the uppercase reply.",
+      "expected": "CEDAR",
+      "actual": [
+        "CEDAR",
+        "CEDAR"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Session management",
+      "version": "4.25.2",
+      "scenario": "Store a session value and fetch it with the issued session cookie.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Cookie sessions",
+      "version": "4.25.2",
+      "scenario": "Send back the client-side session cookie to recover a stored value.",
+      "expected": "Cedar",
+      "actual": [
+        "Cedar",
+        "Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Shared state",
+      "version": "4.25.2",
+      "scenario": "Read the same application value from two handlers.",
+      "expected": "Cedar Cedar",
+      "actual": [
+        "Cedar Cedar",
+        "Cedar Cedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "actix-web",
+      "track": "server",
+      "name": "Path normalization",
+      "version": "4.25.2",
+      "scenario": "Match a registered route after trimming its trailing slash.",
+      "expected": "green",
+      "actual": [
+        "green",
+        "green"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18331165958,
+    "artifact_digest": "sha256:2f51a099517032e4e3907c9131a291978cb24f94befdf154bd1c00ce52893f40",
+    "revision": "9dd611030a208d99ede9c97478ed8b18126e9217",
+    "run": 52966691609,
+    "job": 163992418329
+  }
+}

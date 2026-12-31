@@ -1,0 +1,474 @@
+{
+  "protocol": "matched-1",
+  "group": "articles",
+  "contract": {
+    "title": "100 Markdown articles",
+    "contract": "Intel iMac, one machine. Build 100 Markdown articles with a fresh output directory and retained caches. Verify every heading marker and all 4,000 bold spans after each build. Report the peak RSS of the build process. HTML size covers the 100 checked articles.",
+    "rounds": 9,
+    "metrics": {
+      "build_ms": [
+        1000,
+        75
+      ],
+      "peak_rss_mib": [
+        256,
+        25
+      ],
+      "html_kib": [
+        250,
+        0
+      ]
+    }
+  },
+  "system": {
+    "os": "Darwin",
+    "release": "25.6.0",
+    "arch": "x86_64",
+    "cpu": "Intel(R) Core(TM) i7-10700K CPU @ 3.80GHz",
+    "threads": 16,
+    "image": null
+  },
+  "run": null,
+  "attempt": null,
+  "revision": "9ab0ca7af805afe55d68578b55d23fd48c42b03a",
+  "started": "2026-12-31T12:09:30.163540+00:00",
+  "versions": {
+    "hugo": "0.173.2",
+    "eleventy": "3.2.0",
+    "zola": "0.23.6"
+  },
+  "details": {
+    "node": "v24.24.0",
+    "documents": 100
+  },
+  "order": [
+    "hugo",
+    "eleventy",
+    "zola"
+  ],
+  "warmup": [
+    {
+      "tool": "hugo",
+      "block": 0,
+      "position": 1,
+      "metrics": {
+        "build_ms": 104.42922799984444,
+        "peak_rss_mib": 45.08984375,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "eleventy",
+      "block": 0,
+      "position": 2,
+      "metrics": {
+        "build_ms": 499.91806900015945,
+        "peak_rss_mib": 98.48828125,
+        "html_kib": 129.5703125
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "5d69befe5c70778709f7a81c2230097eb89c2cab7437f0846a1b65e7472c83c0"
+      }
+    },
+    {
+      "tool": "zola",
+      "block": 0,
+      "position": 3,
+      "metrics": {
+        "build_ms": 48.61784400009128,
+        "peak_rss_mib": 23.203125,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    }
+  ],
+  "trials": [
+    {
+      "tool": "hugo",
+      "block": 1,
+      "position": 1,
+      "metrics": {
+        "build_ms": 57.00259699960952,
+        "peak_rss_mib": 45.46875,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "eleventy",
+      "block": 1,
+      "position": 2,
+      "metrics": {
+        "build_ms": 428.60027400001854,
+        "peak_rss_mib": 101.44140625,
+        "html_kib": 129.5703125
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "5d69befe5c70778709f7a81c2230097eb89c2cab7437f0846a1b65e7472c83c0"
+      }
+    },
+    {
+      "tool": "zola",
+      "block": 1,
+      "position": 3,
+      "metrics": {
+        "build_ms": 47.964554999907705,
+        "peak_rss_mib": 23.28515625,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "eleventy",
+      "block": 2,
+      "position": 1,
+      "metrics": {
+        "build_ms": 428.36427100019137,
+        "peak_rss_mib": 97.7265625,
+        "html_kib": 129.5703125
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "5d69befe5c70778709f7a81c2230097eb89c2cab7437f0846a1b65e7472c83c0"
+      }
+    },
+    {
+      "tool": "zola",
+      "block": 2,
+      "position": 2,
+      "metrics": {
+        "build_ms": 41.79197199982809,
+        "peak_rss_mib": 23.54296875,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "hugo",
+      "block": 2,
+      "position": 3,
+      "metrics": {
+        "build_ms": 73.77765899991573,
+        "peak_rss_mib": 45.109375,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "zola",
+      "block": 3,
+      "position": 1,
+      "metrics": {
+        "build_ms": 41.2897050000538,
+        "peak_rss_mib": 23.546875,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "hugo",
+      "block": 3,
+      "position": 2,
+      "metrics": {
+        "build_ms": 68.27349799959848,
+        "peak_rss_mib": 45.6875,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "eleventy",
+      "block": 3,
+      "position": 3,
+      "metrics": {
+        "build_ms": 473.57560799991916,
+        "peak_rss_mib": 97.7265625,
+        "html_kib": 129.5703125
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "5d69befe5c70778709f7a81c2230097eb89c2cab7437f0846a1b65e7472c83c0"
+      }
+    },
+    {
+      "tool": "hugo",
+      "block": 4,
+      "position": 1,
+      "metrics": {
+        "build_ms": 63.85527700012972,
+        "peak_rss_mib": 45.54296875,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "eleventy",
+      "block": 4,
+      "position": 2,
+      "metrics": {
+        "build_ms": 460.5710259997977,
+        "peak_rss_mib": 97.26171875,
+        "html_kib": 129.5703125
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "5d69befe5c70778709f7a81c2230097eb89c2cab7437f0846a1b65e7472c83c0"
+      }
+    },
+    {
+      "tool": "zola",
+      "block": 4,
+      "position": 3,
+      "metrics": {
+        "build_ms": 48.49036999985401,
+        "peak_rss_mib": 23.41015625,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "eleventy",
+      "block": 5,
+      "position": 1,
+      "metrics": {
+        "build_ms": 413.6585820001528,
+        "peak_rss_mib": 97.984375,
+        "html_kib": 129.5703125
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "5d69befe5c70778709f7a81c2230097eb89c2cab7437f0846a1b65e7472c83c0"
+      }
+    },
+    {
+      "tool": "zola",
+      "block": 5,
+      "position": 2,
+      "metrics": {
+        "build_ms": 44.86331700036317,
+        "peak_rss_mib": 23.71484375,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "hugo",
+      "block": 5,
+      "position": 3,
+      "metrics": {
+        "build_ms": 68.9861099999689,
+        "peak_rss_mib": 45.5390625,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "zola",
+      "block": 6,
+      "position": 1,
+      "metrics": {
+        "build_ms": 49.399095000353554,
+        "peak_rss_mib": 23.61328125,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "hugo",
+      "block": 6,
+      "position": 2,
+      "metrics": {
+        "build_ms": 74.1018199996688,
+        "peak_rss_mib": 45.46484375,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "eleventy",
+      "block": 6,
+      "position": 3,
+      "metrics": {
+        "build_ms": 424.7512900001311,
+        "peak_rss_mib": 101.05859375,
+        "html_kib": 129.5703125
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "5d69befe5c70778709f7a81c2230097eb89c2cab7437f0846a1b65e7472c83c0"
+      }
+    },
+    {
+      "tool": "hugo",
+      "block": 7,
+      "position": 1,
+      "metrics": {
+        "build_ms": 63.708992000101716,
+        "peak_rss_mib": 45.44921875,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "eleventy",
+      "block": 7,
+      "position": 2,
+      "metrics": {
+        "build_ms": 482.81507499996223,
+        "peak_rss_mib": 97.07421875,
+        "html_kib": 129.5703125
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "5d69befe5c70778709f7a81c2230097eb89c2cab7437f0846a1b65e7472c83c0"
+      }
+    },
+    {
+      "tool": "zola",
+      "block": 7,
+      "position": 3,
+      "metrics": {
+        "build_ms": 39.4805969999652,
+        "peak_rss_mib": 23.48046875,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "eleventy",
+      "block": 8,
+      "position": 1,
+      "metrics": {
+        "build_ms": 439.2523199999232,
+        "peak_rss_mib": 99.078125,
+        "html_kib": 129.5703125
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "5d69befe5c70778709f7a81c2230097eb89c2cab7437f0846a1b65e7472c83c0"
+      }
+    },
+    {
+      "tool": "zola",
+      "block": 8,
+      "position": 2,
+      "metrics": {
+        "build_ms": 60.17062899991288,
+        "peak_rss_mib": 23.55859375,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "hugo",
+      "block": 8,
+      "position": 3,
+      "metrics": {
+        "build_ms": 72.82108300023538,
+        "peak_rss_mib": 45.65234375,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "zola",
+      "block": 9,
+      "position": 1,
+      "metrics": {
+        "build_ms": 43.213109000134864,
+        "peak_rss_mib": 23.45703125,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "hugo",
+      "block": 9,
+      "position": 2,
+      "metrics": {
+        "build_ms": 61.82621200014182,
+        "peak_rss_mib": 45.90234375,
+        "html_kib": 132.978515625
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0"
+      }
+    },
+    {
+      "tool": "eleventy",
+      "block": 9,
+      "position": 3,
+      "metrics": {
+        "build_ms": 489.32721599976503,
+        "peak_rss_mib": 98.94140625,
+        "html_kib": 129.5703125
+      },
+      "checks": {
+        "pages": 100,
+        "sha256": "5d69befe5c70778709f7a81c2230097eb89c2cab7437f0846a1b65e7472c83c0"
+      }
+    }
+  ],
+  "ended": "2026-12-31T12:09:36.501090+00:00"
+}

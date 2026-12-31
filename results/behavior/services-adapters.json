@@ -1,0 +1,57 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "services-adapters",
+  "revision": "5230889851451397aeb4acef3db8485307556953",
+  "run": "52967892694",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:52:00.050887+00:00",
+  "rows": [
+    {
+      "id": "hono",
+      "name": "Response caching",
+      "version": "5.0.7 · Deno 2.9.10",
+      "scenario": "Use Deno’s local Cache API. Read a route twice, then change the key and inspect the handler count.",
+      "expected": "red1, red1, blue2",
+      "track": "server",
+      "actual": [
+        "red1, red1, blue2",
+        "red1, red1, blue2"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fastify",
+      "name": "Next.js integration",
+      "version": "5.12.10 · @fastify/nextjs 11.0.1 · Next.js 13.5.11",
+      "scenario": "Build a Pages Router application and render a query value from getServerSideProps through Fastify’s Next.js adapter.",
+      "expected": "200 GreenCedar",
+      "track": "server",
+      "actual": [
+        "200 GreenCedar",
+        "200 GreenCedar"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fastify",
+      "name": "DynamoDB caching",
+      "version": "5.12.10 · @blastorg/fastify-aws-dynamodb-cache 3.0.1 · Dynalite 4.0.0",
+      "scenario": "Use the Dynalite loopback emulator. Repeat a cached path, request another path and inspect the first stored item.",
+      "expected": "Pine1, Pine1, Oak2, stored",
+      "track": "server",
+      "actual": [
+        "Pine1, Pine1, Oak2, stored",
+        "Pine1, Pine1, Oak2, stored"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18331640209,
+    "artifact_digest": "sha256:92b881cfe4762e98f457d5e84772fcc0fcce2803cefed22be567a51262158e3c",
+    "revision": "5230889851451397aeb4acef3db8485307556953",
+    "run": 52967892694,
+    "job": 163996408536
+  }
+}

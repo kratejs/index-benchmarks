@@ -1,0 +1,135 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "tauri-network",
+  "revision": "ecfebfa06985ca09fd199c6abdd65062d5b46b66",
+  "run": "52967607608",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:52:33.075261+00:00",
+  "rows": [
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "HTTP client",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. From an embedded page use the HTTP plugin’s fetch, send and body commands with a loopback-only permission. Check the custom request header, HTTP status and response bytes.",
+      "expected": "200 verified",
+      "actual": [
+        "200 verified",
+        "200 verified"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Open external URLs",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. Use the Opener plugin to pass a URL to an explicit local recorder. No browser or network access.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Deep link handling",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. Register a temporary scheme through the Deep Link plugin. Inspect the generated Linux desktop file and process a matching argument at launch. No OS link click tested.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Launch at login",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. Use the Autostart plugin to enable and remove an XDG entry in a temporary profile. Verify the executable, argument and reported state. No login attempted.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Remote web content",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. Load two external URLs on the fixture’s loopback HTTP server. Verify their locations and receive a request from JavaScript on both pages.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Split panes",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. Enable the unstable feature. Add two child WebViews to one window and check their CSS viewport widths from the rendered pages.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Cookie management",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. Read a cookie set by the loopback server through the Rust WebView API, remove it and query the jar again.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Downloads",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. Request a loopback attachment, choose a temporary destination in on_download, wait for completion and compare the saved bytes.",
+      "expected": "true",
+      "actual": [
+        "false",
+        "false"
+      ],
+      "passed": false
+    },
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "Application lifecycle",
+      "version": "2.13.1",
+      "scenario": "Tauri WebKitGTK on Xvfb. Observe Ready, ExitRequested and Exit from a running desktop application.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18330448180,
+    "artifact_digest": "sha256:574d1893737105ad0946751ceb23566b2955f5e70387aaee53351155c5e00c3c",
+    "revision": "ecfebfa06985ca09fd199c6abdd65062d5b46b66",
+    "run": 52967607608,
+    "job": 163995473616
+  }
+}

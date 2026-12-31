@@ -1,0 +1,70 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "wails-build",
+  "revision": "7fba7964829b035800fdaaee0cdcf7b78ddf79aa",
+  "run": "52966530632",
+  "attempt": "1",
+  "platform": "Darwin arm64",
+  "time": "2026-12-31T12:50:20.971473+00:00",
+  "rows": [
+    {
+      "id": "wails",
+      "track": "native",
+      "name": "Build CLI",
+      "version": "2.17.8",
+      "scenario": "Run wails build with a Node frontend command. Verify that the compiled executable embeds the generated HTML.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "wails",
+      "track": "native",
+      "name": "TypeScript bindings",
+      "version": "2.17.8",
+      "scenario": "Inspect the generated TypeScript model and bound method signature, then check the upstream model and promise tests.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "wails",
+      "track": "native",
+      "name": "macOS application bundle",
+      "version": "2.17.8",
+      "scenario": "Build an app bundle, check the package type and executable in Info.plist, and verify the resulting binary is executable.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "wails",
+      "track": "native",
+      "name": "Windows installer",
+      "version": "2.17.8",
+      "scenario": "Cross-compile a Windows AMD64 executable and create an NSIS installer on macOS. Inspect both headers and the installer marker. No installer executed.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18330338130,
+    "artifact_digest": "sha256:179c566257be97db7854cc61c20b6b668b57b7582d7aea21d8a26dbd9903042d",
+    "revision": "7fba7964829b035800fdaaee0cdcf7b78ddf79aa",
+    "run": 52966530632,
+    "job": 163991874278
+  }
+}

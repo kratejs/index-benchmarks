@@ -1,0 +1,31 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "zola-legacy",
+  "revision": "5230889851451397aeb4acef3db8485307556953",
+  "run": "52967892694",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:51:54.050557+00:00",
+  "rows": [
+    {
+      "id": "zola",
+      "name": "Shortcodes",
+      "track": "tooling",
+      "version": "0.23.6",
+      "scenario": "Invoke a legacy shortcodes template in Markdown. Check that the build rejects the garden function.",
+      "expected": "Unknown function garden",
+      "actual": [
+        "Unknown function garden",
+        "Unknown function garden"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18329873818,
+    "artifact_digest": "sha256:2746047bf40c0afaa5ec929a83537fc6130975d6dcf97c1051b65ab3539f1146",
+    "revision": "5230889851451397aeb4acef3db8485307556953",
+    "run": 52967892694,
+    "job": 163996408648
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "tauri-file-types",
+  "revision": "ecfebfa06985ca09fd199c6abdd65062d5b46b66",
+  "run": "52967607608",
+  "attempt": "1",
+  "platform": "Darwin arm64",
+  "time": "2026-12-31T12:51:55.786520+00:00",
+  "rows": [
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "File associations",
+      "version": "CLI 2.13.1",
+      "scenario": "Bundle a debug macOS application and verify its custom extension in CFBundleDocumentTypes. No installation or Finder launch.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18331346674,
+    "artifact_digest": "sha256:8ea6fe275edce836b14e583d3dab97612fc47931bcee47df19e72b9e2d453576",
+    "revision": "ecfebfa06985ca09fd199c6abdd65062d5b46b66",
+    "run": 52967607608,
+    "job": 163995473366
+  }
+}

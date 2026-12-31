@@ -1,0 +1,238 @@
+{
+  "protocol": "matched-1",
+  "group": "win32",
+  "contract": {
+    "title": "Windows app launch",
+    "contract": "One Windows x64 runner. Time until more than 30,000 green pixels appear, including screenshot polling. Combined working set of the application process tree two seconds later. Shared pages can count more than once. Blank-window test with text, no interaction.",
+    "rounds": 6,
+    "metrics": {
+      "marker_ms": [
+        500,
+        60
+      ],
+      "working_set_mib": [
+        150,
+        40
+      ]
+    }
+  },
+  "system": {
+    "os": "Windows",
+    "release": "2025Server",
+    "arch": "AMD64",
+    "cpu": "AMD64 Family 25 Model 1 Stepping 1, AuthenticAMD",
+    "threads": 4,
+    "image": "20261213.340.1"
+  },
+  "run": "52964203826",
+  "attempt": "1",
+  "revision": "1a6fc4fdf0c717f22481af5f485245199f53b096",
+  "started": "2026-12-31T12:30:27.798537+00:00",
+  "versions": {
+    "react-native-windows": "0.85.4",
+    "electron": "45.8.3"
+  },
+  "details": {
+    "marker": "#20b070",
+    "pixels": 30000,
+    "settle": 2
+  },
+  "order": [
+    "react-native-windows",
+    "electron"
+  ],
+  "warmup": [
+    {
+      "tool": "react-native-windows",
+      "block": 0,
+      "position": 1,
+      "metrics": {
+        "marker_ms": 296.9999999999686,
+        "working_set_mib": 60.94921875
+      },
+      "checks": {
+        "stable": true,
+        "processes": 1
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 0,
+      "position": 2,
+      "metrics": {
+        "marker_ms": 1093.0000000000177,
+        "working_set_mib": 259.078125
+      },
+      "checks": {
+        "stable": true,
+        "processes": 4
+      }
+    }
+  ],
+  "trials": [
+    {
+      "tool": "react-native-windows",
+      "block": 1,
+      "position": 1,
+      "metrics": {
+        "marker_ms": 218.9999999999941,
+        "working_set_mib": 59.04296875
+      },
+      "checks": {
+        "stable": true,
+        "processes": 1
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 1,
+      "position": 2,
+      "metrics": {
+        "marker_ms": 375.0,
+        "working_set_mib": 256.51953125
+      },
+      "checks": {
+        "stable": true,
+        "processes": 4
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 2,
+      "position": 1,
+      "metrics": {
+        "marker_ms": 360.00000000001364,
+        "working_set_mib": 254.859375
+      },
+      "checks": {
+        "stable": true,
+        "processes": 4
+      }
+    },
+    {
+      "tool": "react-native-windows",
+      "block": 2,
+      "position": 2,
+      "metrics": {
+        "marker_ms": 265.9999999999627,
+        "working_set_mib": 59.03515625
+      },
+      "checks": {
+        "stable": true,
+        "processes": 1
+      }
+    },
+    {
+      "tool": "react-native-windows",
+      "block": 3,
+      "position": 1,
+      "metrics": {
+        "marker_ms": 234.0000000000373,
+        "working_set_mib": 59.265625
+      },
+      "checks": {
+        "stable": true,
+        "processes": 1
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 3,
+      "position": 2,
+      "metrics": {
+        "marker_ms": 358.99999999998045,
+        "working_set_mib": 253.89453125
+      },
+      "checks": {
+        "stable": true,
+        "processes": 4
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 4,
+      "position": 1,
+      "metrics": {
+        "marker_ms": 360.00000000001364,
+        "working_set_mib": 255.01171875
+      },
+      "checks": {
+        "stable": true,
+        "processes": 4
+      }
+    },
+    {
+      "tool": "react-native-windows",
+      "block": 4,
+      "position": 2,
+      "metrics": {
+        "marker_ms": 250.0,
+        "working_set_mib": 59.0703125
+      },
+      "checks": {
+        "stable": true,
+        "processes": 1
+      }
+    },
+    {
+      "tool": "react-native-windows",
+      "block": 5,
+      "position": 1,
+      "metrics": {
+        "marker_ms": 250.0,
+        "working_set_mib": 58.88671875
+      },
+      "checks": {
+        "stable": true,
+        "processes": 1
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 5,
+      "position": 2,
+      "metrics": {
+        "marker_ms": 390.9999999999627,
+        "working_set_mib": 253.45703125
+      },
+      "checks": {
+        "stable": true,
+        "processes": 4
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 6,
+      "position": 1,
+      "metrics": {
+        "marker_ms": 375.0,
+        "working_set_mib": 256.1171875
+      },
+      "checks": {
+        "stable": true,
+        "processes": 4
+      }
+    },
+    {
+      "tool": "react-native-windows",
+      "block": 6,
+      "position": 2,
+      "metrics": {
+        "marker_ms": 265.00000000010004,
+        "working_set_mib": 59.046875
+      },
+      "checks": {
+        "stable": true,
+        "processes": 1
+      }
+    }
+  ],
+  "ended": "2026-12-31T12:31:18.123541+00:00",
+  "github": {
+    "artifact": 18329843150,
+    "artifact_digest": "sha256:6d009590b4d141e5da4df12ebff693761221b490897968a6d5ae043a925194a4",
+    "revision": "1a6fc4fdf0c717f22481af5f485245199f53b096",
+    "run": 52964203826,
+    "job": 163984177922
+  }
+}

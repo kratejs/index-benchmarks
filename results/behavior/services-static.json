@@ -1,0 +1,1110 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "services-static",
+  "revision": "6c0ab0586835589e9c1322ab4652621f50543561",
+  "run": "52967436261",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:48:51.615906+00:00",
+  "rows": [
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Build CLI",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Run the generator from a temporary site root and check the process status.",
+      "expected": "0",
+      "actual": [
+        "0",
+        "0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Custom output directory",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Build into dist and check that the article is written there only.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Markdown rendering",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Render a strong-emphasis phrase in a Markdown article.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Templates",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Read the front matter title from a page template.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Static HTML export",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Read the article from disk after the generator process exits.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Taxonomies",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Find the tagged article on the generated Trees term page.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Multilingual sites",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Publish a distinct French article under the language prefix.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Sitemap generation",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Find the published article in the XML sitemap.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "RSS feeds",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Find the article title inside a generated RSS feed.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Image processing",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Resize a local 4 × 4 PNG and inspect the generated file’s dimensions.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Sass compilation",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Use a Sass variable to double a CSS length from 6 to 12 pixels.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Table of contents",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Generate a link to a level-two heading inside a navigation element.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Syntax highlighting",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Render a JavaScript code fence and inspect its highlighted tokens.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Pagination",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Limit the listing to one article per page and read page two.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Page generation",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Publish two Markdown files at independent article URLs.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Modules",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Import a local theme module and call its partial from the article template.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Shortcodes",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Expand a custom shortcode in Markdown with the argument Oak.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Template caching",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Render the same keyed partial twice with different contexts and check the first value is reused.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Content adapters",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Generate a new page from a JSON data record through AddPage.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "JSON output",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Parse a custom home-page output format and read its title.",
+      "expected": "Forest",
+      "actual": [
+        "Forest",
+        "Forest"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "JavaScript bundling",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Resolve a TypeScript import and inspect the emitted JavaScript bundle.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Tree shaking",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Check that the bundle retains a used export and drops an unused string.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Source maps",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Open the linked source map and check for a TypeScript source and mappings.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Build segmentation",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Render a JSON-only segment and compare the home outputs.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Draft preview",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Exclude a draft by default and include it in an explicit preview build.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Minification",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Compare the same article before and after HTML minification.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Development server",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Request a rendered Markdown article from the local preview server.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Watch mode",
+      "version": "0.173.2 · Dart Sass 2.3.0",
+      "scenario": "Edit Markdown while the server runs and wait for updated content at the same URL.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Build CLI",
+      "version": "0.23.6",
+      "scenario": "Run the generator from a temporary site root and check the process status.",
+      "expected": "0",
+      "actual": [
+        "0",
+        "0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Custom output directory",
+      "version": "0.23.6",
+      "scenario": "Build into dist and check that the article is written there only.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Markdown rendering",
+      "version": "0.23.6",
+      "scenario": "Render a strong-emphasis phrase in a Markdown article.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Templates",
+      "version": "0.23.6",
+      "scenario": "Read the front matter title from a page template.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Static HTML export",
+      "version": "0.23.6",
+      "scenario": "Read the article from disk after the generator process exits.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Taxonomies",
+      "version": "0.23.6",
+      "scenario": "Find the tagged article on the generated Trees term page.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Multilingual sites",
+      "version": "0.23.6",
+      "scenario": "Publish a distinct French article under the language prefix.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Sitemap generation",
+      "version": "0.23.6",
+      "scenario": "Find the published article in the XML sitemap.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "RSS feeds",
+      "version": "0.23.6",
+      "scenario": "Find the article title inside a generated RSS feed.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Image processing",
+      "version": "0.23.6",
+      "scenario": "Resize a local 4 × 4 PNG and inspect the generated file’s dimensions.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Sass compilation",
+      "version": "0.23.6",
+      "scenario": "Use a Sass variable to double a CSS length from 6 to 12 pixels.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Table of contents",
+      "version": "0.23.6",
+      "scenario": "Generate a link to a level-two heading inside a navigation element.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Syntax highlighting",
+      "version": "0.23.6",
+      "scenario": "Render a JavaScript code fence and inspect its highlighted tokens.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Pagination",
+      "version": "0.23.6",
+      "scenario": "Limit the listing to one article per page and read page two.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Asset colocation",
+      "version": "0.23.6",
+      "scenario": "Publish a local text file beside its article.",
+      "expected": "beside the page",
+      "actual": [
+        "beside the page",
+        "beside the page"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Content sorting",
+      "version": "0.23.6",
+      "scenario": "Put the newer article on page one and the older article on page two.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Data files",
+      "version": "0.23.6",
+      "scenario": "Load a local JSON record in a Tera template and render its value.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Template components",
+      "version": "0.23.6",
+      "scenario": "Invoke a Tera component with a named argument.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Themes",
+      "version": "0.23.6",
+      "scenario": "Activate a local theme and read its static asset.",
+      "expected": "Garden theme asset",
+      "actual": [
+        "Garden theme asset",
+        "Garden theme asset"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Robots.txt generation",
+      "version": "0.23.6",
+      "scenario": "Inspect the generated crawler file for a sitemap entry.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Redirect generation",
+      "version": "0.23.6",
+      "scenario": "Check the redirect page generated for an old article alias.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Search index",
+      "version": "0.23.6",
+      "scenario": "Find the article title in the generated search index.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Link checking",
+      "version": "0.23.6",
+      "scenario": "Check a clean site and repeat with a missing internal page while skipping external links.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Draft preview",
+      "version": "0.23.6",
+      "scenario": "Exclude a draft by default and include it in an explicit preview build.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Minification",
+      "version": "0.23.6",
+      "scenario": "Compare the same article before and after HTML minification.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Development server",
+      "version": "0.23.6",
+      "scenario": "Request a rendered Markdown article from the local preview server.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Watch mode",
+      "version": "0.23.6",
+      "scenario": "Edit Markdown while the server runs and wait for updated content at the same URL.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Build CLI",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Run the Eleventy CLI from a fresh project directory.",
+      "expected": "0",
+      "actual": [
+        "0",
+        "0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Custom input directory",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Compile pages under the selected directory and ignore an adjacent Markdown file.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Custom output directory",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Publish the site in dist and check the default output path stays empty.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Permalinks",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Map post.md to a custom article directory instead of the input stem.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Static HTML export",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Read a rendered article from disk after the CLI exits.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Layouts",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Wrap Markdown content in a Nunjucks template with a front matter title.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Markdown rendering",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Convert a strong-emphasis phrase inside Markdown.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Syntax highlighting",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Inspect the highlighted keyword in a JavaScript fence.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Data files",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Render a property from a global JSON file.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Plugins",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Register a plugin that injects a global value into the templates.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Template filters",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Apply a registered uppercase filter.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Shortcodes",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Pass the argument Oak into a custom shortcode.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Content collections",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Enumerate the titles of pages assigned the trees tag.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Public path configuration",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Use pathPrefix with the HTML base plugin to rewrite a root-relative link.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "RSS feeds",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Render a tagged item into the RSS plugin’s XML feed.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Image processing",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Generate a 1 × 1 thumbnail from a 4 × 4 PNG using Eleventy Image.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Multilingual sites",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Resolve language-specific links from matching English and French pages.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Pagination",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Split two values into separate numbered pages.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Passthrough file copy",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Copy a text file containing template syntax without evaluating it.",
+      "expected": "{{ forest.tree }}",
+      "actual": [
+        "{{ forest.tree }}",
+        "{{ forest.tree }}"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "JavaScript templates",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Render global data in an exported JavaScript template function.",
+      "expected": "JS-Elm",
+      "actual": [
+        "JS-Elm",
+        "JS-Elm"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Templates",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Render the same data through both Liquid and Nunjucks templates.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Asset pipeline",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Collect two CSS fragments and emit them together in one style element.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "JSON output",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Parse --to=json for a Markdown page, then add a .11ty.js function that renders global data.",
+      "expected": "Markdown ok, with JS ok",
+      "actual": [
+        "Markdown ok, with JS circular rawInput",
+        "Markdown ok, with JS circular rawInput"
+      ],
+      "passed": false
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Streaming JSON output",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Parse each --to=ndjson line, then add a .11ty.js function that renders global data.",
+      "expected": "Markdown ok, with JS ok",
+      "actual": [
+        "Markdown ok, with JS circular rawInput",
+        "Markdown ok, with JS circular rawInput"
+      ],
+      "passed": false
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Draft preview",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Use a preprocessor to omit a draft by default and include it with a preview flag.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Development server",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Request a rendered Markdown article from the local preview server.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Watch mode",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Edit Markdown while the server runs and wait for updated content at the same URL.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Incremental builds",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Use --incremental, edit one page and compare the untouched page’s modification time.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Browser reload",
+      "version": "3.2.0 · Node v24.24.0",
+      "scenario": "Connect to the development WebSocket and receive an eleventy.reload notification after editing a page.",
+      "expected": "True",
+      "actual": [
+        "True",
+        "True"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18330912375,
+    "artifact_digest": "sha256:6c3cca208d6a57d6ead56ac3b797b7028b3485e621613997609dd396b75fe866",
+    "revision": "6c0ab0586835589e9c1322ab4652621f50543561",
+    "run": 52967436261,
+    "job": 163994893796
+  }
+}

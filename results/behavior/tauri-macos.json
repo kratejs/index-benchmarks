@@ -1,0 +1,31 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "tauri-macos",
+  "revision": "7fba7964829b035800fdaaee0cdcf7b78ddf79aa",
+  "run": "52966530632",
+  "attempt": "1",
+  "platform": "Darwin arm64",
+  "time": "2026-12-31T12:48:32.113321+00:00",
+  "rows": [
+    {
+      "id": "tauri",
+      "track": "native",
+      "name": "macOS application bundle",
+      "version": "CLI 2.13.1",
+      "scenario": "Use the CLI bundler on a debug fixture. Check the bundle identifier and executable specified in Info.plist. No launch or signing.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18330627390,
+    "artifact_digest": "sha256:afba29e4b4a863ad21f34bc08a401badf12bf55b47d7adb6c184589dd68b0b18",
+    "revision": "7fba7964829b035800fdaaee0cdcf7b78ddf79aa",
+    "run": 52966530632,
+    "job": 163991873970
+  }
+}

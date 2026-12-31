@@ -1,0 +1,83 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "windows-gpui",
+  "revision": "eccb512865f0a63ffa53405bcd77c643690141c3",
+  "run": "52966918731",
+  "attempt": "1",
+  "platform": "Windows AMD64",
+  "time": "2026-12-31T12:52:26.762479+00:00",
+  "rows": [
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Windows GPUI backend",
+      "scenario": "Shared upstream Windows GPUI integration test. Present a page through GPUI, check red and green pixels on the screen, then close and destroy the window.",
+      "version": "63d9ea1117",
+      "expected": "integration assertions passed",
+      "actual": [
+        "integration assertions passed",
+        "integration assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Clipboard access",
+      "scenario": "Shared upstream Windows GPUI integration test. Round-trip UTF-8 text, HTML and PNG on the Windows clipboard and check a delayed bitmap. The test uses the toolkit directly.",
+      "version": "63d9ea1117",
+      "expected": "integration assertions passed",
+      "actual": [
+        "integration assertions passed",
+        "integration assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "IME composition",
+      "scenario": "Shared upstream Windows GPUI integration test. Send Windows IME reconversion requests with mixed Unicode text and check the selected range. This covers reconversion only.",
+      "version": "63d9ea1117",
+      "expected": "integration assertions passed",
+      "actual": [
+        "integration assertions passed",
+        "integration assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Drag and drop",
+      "scenario": "Shared upstream Windows GPUI integration test. Send and accept a file offer with Windows OLE. The fixture controls both the source and destination.",
+      "version": "63d9ea1117",
+      "expected": "integration assertions passed",
+      "actual": [
+        "integration assertions passed",
+        "integration assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Window management",
+      "scenario": "Shared upstream Windows GPUI integration test. Check title-bar and resize hit tests, resize to 420×260, verify pixels, maximize, restore and toggle fullscreen.",
+      "version": "63d9ea1117",
+      "expected": "integration assertions passed",
+      "actual": [
+        "integration assertions passed",
+        "integration assertions passed"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18331501261,
+    "artifact_digest": "sha256:9276328b4ba1198d13f25027a04086bab830892a8073c559c88c1290d30fa8ab",
+    "revision": "eccb512865f0a63ffa53405bcd77c643690141c3",
+    "run": 52966918731,
+    "job": 163993187239
+  }
+}

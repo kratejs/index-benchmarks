@@ -1,0 +1,109 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "wails-extra",
+  "revision": "e59be80fdf689bc4731b6cc7d1ef3a0697278d82",
+  "run": "52968101009",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:54:47.632223+00:00",
+  "rows": [
+    {
+      "id": "wails",
+      "track": "native",
+      "name": "Native menus",
+      "version": "2.17.8",
+      "scenario": "Wails GTK on Xvfb. Find the native GTK submenu item by its label, activate it through GTK and check the Go callback. No accelerator tested.",
+      "expected": "activated",
+      "actual": [
+        "activated",
+        "activated"
+      ],
+      "passed": true
+    },
+    {
+      "id": "wails",
+      "track": "native",
+      "name": "Native dialogs",
+      "version": "2.17.8",
+      "scenario": "Wails GTK on Xvfb. Find and click the OK button of a Wails message dialog through GTK. Verify the result in Go.",
+      "expected": "OK",
+      "actual": [
+        "OK",
+        "OK"
+      ],
+      "passed": true
+    },
+    {
+      "id": "wails",
+      "track": "native",
+      "name": "File dialogs",
+      "version": "2.17.8",
+      "scenario": "Wails GTK on Xvfb. Invoke the native GTK save button on a mapped Wails file chooser and verify the proposed temporary path is returned.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "wails",
+      "track": "native",
+      "name": "Notifications",
+      "version": "2.17.8",
+      "scenario": "Wails GTK on Xvfb. Use a private simulated D-Bus notification service. Verify title and body delivery and return the default action to Go.",
+      "expected": "Local message note-1",
+      "actual": [
+        "Local message note-1",
+        "Local message note-1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "wails",
+      "track": "native",
+      "name": "Open external URLs",
+      "version": "2.17.8",
+      "scenario": "Wails GTK on Xvfb. Check that BrowserOpenURL passes the URL to a test xdg-open handler. No real browser or network request.",
+      "expected": "https://example.invalid/local",
+      "actual": [
+        "https://example.invalid/local",
+        "https://example.invalid/local"
+      ],
+      "passed": true
+    },
+    {
+      "id": "wails",
+      "track": "native",
+      "name": "Printing",
+      "version": "2.17.8",
+      "scenario": "Wails GTK on Xvfb. Verify that WindowPrint calls a test replacement for window.print in WebKitGTK. No printer or output tested.",
+      "expected": "requested",
+      "actual": [
+        "requested",
+        "requested"
+      ],
+      "passed": true
+    },
+    {
+      "id": "wails",
+      "track": "native",
+      "name": "Single instance",
+      "version": "2.17.8",
+      "scenario": "Wails GTK on Xvfb. Confirm the first instance receives the argument from a second process. The Linux implementation exits 1 after forwarding.",
+      "expected": "1 --relay",
+      "actual": [
+        "1 --relay",
+        "1 --relay"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18331375924,
+    "artifact_digest": "sha256:bd5b06f05c47afc2880c84f90409051420b2fed87f229c5ac78792a40c4acac7",
+    "revision": "e59be80fdf689bc4731b6cc7d1ef3a0697278d82",
+    "run": 52968101009,
+    "job": 163997099586
+  }
+}

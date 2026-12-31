@@ -1,0 +1,31 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "krate-speech",
+  "revision": "eccb512865f0a63ffa53405bcd77c643690141c3",
+  "run": "52966918731",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T12:49:05.614706+00:00",
+  "rows": [
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Screen reader support",
+      "scenario": "On Linux Xvfb use the upstream AT-SPI reader to inspect a page, menu and dialog through a private registry. No end-user screen reader was tested.",
+      "version": "63d9ea1117",
+      "expected": "integration assertions passed",
+      "actual": [
+        "integration assertions passed",
+        "integration assertions passed"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18330404414,
+    "artifact_digest": "sha256:5459c2b3777aadbebab6ffdedd74a25e19fb5e6a50a4a35ea4d87041656b61b9",
+    "revision": "eccb512865f0a63ffa53405bcd77c643690141c3",
+    "run": 52966918731,
+    "job": 163993186871
+  }
+}
