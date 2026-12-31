@@ -57,10 +57,11 @@ case "$SUITE" in
     sudo apt-get install -y libwebkit2gtk-4.1-dev xvfb openbox xdotool xauth dbus-x11 libxdo-dev libasound2-dev
     python3 -B "$here/desktop/krate-webview.py"
     ;;
-  qt)
+  wails-associations) python3 -B "$here/desktop/wails-associations.py" ;;
+  qt|qt-controls)
     sudo apt-get update -qq
     sudo apt-get install -y libegl1 libgl1 libxkbcommon0 libdbus-1-3 libfontconfig1
-    bash "$here/desktop/qt.sh"
+    bash "$here/desktop/$SUITE.sh"
     ;;
   wails)
     source "$GITHUB_WORKSPACE/automation/coverage/display.sh" libwebkit2gtk-4.1-dev

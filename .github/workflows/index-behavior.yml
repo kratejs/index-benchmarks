@@ -10,7 +10,7 @@ permissions:
   contents: read
 jobs:
   check:
-    runs-on: ${{ (matrix.suite == 'krate-extra' || matrix.suite == 'wails-build') && 'macos-15' || startsWith(matrix.suite, 'windows') && 'windows-2025' || 'ubuntu-24.04' }}
+    runs-on: ${{ (matrix.suite == 'krate-extra' || matrix.suite == 'wails-build' || matrix.suite == 'wails-associations') && 'macos-15' || startsWith(matrix.suite, 'windows') && 'windows-2025' || 'ubuntu-24.04' }}
     timeout-minutes: 50
     strategy:
       fail-fast: false

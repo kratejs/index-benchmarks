@@ -85,13 +85,27 @@ def read(source,lang):
         if result.returncode:
             raise ValueError('TypeScript syntax')
         return (*json.loads(result.stdout),'TypeScript 6.0.3')
+    if lang=='js':
+        result=subprocess.run(['node',str(Path(__file__).with_name('flow.cjs'))],
+                              input=source,capture_output=True,timeout=40)
+        if result.returncode:
+            raise ValueError('Flow syntax')
+        return (*json.loads(result.stdout),'Babel Flow 7.28.5')
     if lang=='rust':
         # The pinned grammar predates safe declarations in unsafe external blocks.
-        normalized=re.sub(rb'(?m)^(\s*)safe([ \t]+fn\b)',rb'\1    \2',source)
+        normalized=re.sub(rb'(?m)^([ \t]*(?:pub(?:\([\w:]+\))?[ \t]+)?)safe([ \t]+fn\b)',rb'\1    \2',source)
+        # Older grammar rejects qualified struct patterns, attributes on fields
+        # in destructuring patterns and casts directly before comparison.
+        normalized=re.sub(rb'(\blet\s+\w+)::<\w+>(?=\s*\{)',rb'\1',normalized)
+        normalized=re.sub(rb'(?m)^([ \t]*)#\[cfg\(all\(\w+, *\w+\)\)\](?=\n[ \t]+\w+,)',rb'\1',normalized)
+        normalized=re.sub(rb'(\b[\w.]+\(\) as \w+) <= ',rb'(\1) <= ',normalized)
+    elif lang=='dart':
+        normalized=re.sub(rb'(\bextension type \w+(?:\.\w+)?\(\s*\([^()]+\) \w+),(?=\s*\)\s*\{)',rb'\1',source)
     elif lang=='go':
         # New Go permits the type of a composite argument to be inferred. Add a
-        # syntactic type token only at a call boundary. Do not change the line map.
+        # syntactic type token at argument, assignment and return boundaries. Do not change the line map.
         normalized=re.sub(rb'(\b\w+\([ \t]*|,[ \t]*)\{(?=\s*(?:\}|\w+\s*:))',rb'\1Inferred{',source)
+        normalized=re.sub(rb'(\breturn[ \t]+|\b\w+[ \t]*=[ \t]*)\{(?=\s*(?:\}|\w+\s*:))',rb'\1Inferred{',normalized)
         normalized=re.sub(rb'\bnew\((?="|\w+\.)',b'alloc(',normalized)
     else:
         raise ValueError('parse')

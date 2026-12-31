@@ -9,7 +9,8 @@ from automation.quality.extended import COMPONENTS as INITIAL, PRACTICES, score,
 VERSION='structure-0.6'
 COMPONENTS={**INITIAL, 'remix':{**INITIAL['remix'],'paths':['packages/remix/src','packages/fetch-router/src']}}
 METHODS={'tree-sitter','srcML 1.2.0','TypeScript 6.0.3',
-         'tree-sitter with rust syntax adapter','tree-sitter with go syntax adapter'}
+         'tree-sitter with rust syntax adapter','tree-sitter with go syntax adapter',
+         'tree-sitter with dart syntax adapter','Babel Flow 7.28.5'}
 
 
 def validate(key,row,payload=None):

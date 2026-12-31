@@ -32,7 +32,7 @@ jobs:
       - name: Install pinned grammars and verify syntax fixtures
         run: |
           python -m pip install --only-binary=:all: -r automation/quality/requirements.txt
-          npm install --prefix "$PWD" --ignore-scripts --no-audit --no-fund typescript@6.0.3
+          npm install --prefix "$PWD" --ignore-scripts --no-audit --no-fund typescript@6.0.3 @babel/parser@7.28.5
           curl -fsSL --retry 3 -o srcml.deb https://github.com/srcML/srcML/releases/download/v1.2.0/srcml_1.2.0-1_ubuntu24.04_amd64.deb
           echo 'accd249b99228b26a6c218caca1b676d93ddaca720a5b8d7d3612694255af06e  srcml.deb' | sha256sum -c -
           sudo apt-get update -qq

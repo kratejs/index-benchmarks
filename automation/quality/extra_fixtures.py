@@ -24,3 +24,14 @@ class ExtraSyntax(unittest.TestCase):
         self.assertEqual(read(code,'ts')[1][0][:5],[2,1,1,2,1])
         with self.assertRaises(ValueError):
             read(b'export type * from', 'ts')
+
+    def test_inferred_literals(self):
+        text=b'package q\nfunc get(q *S) M { q.Values = {}\nreturn {} }'
+        rows=read(text,'go')[1]
+        self.assertEqual(rows[0][:5],[1,0,2,2,1])
+
+    def test_flow(self):
+        text=b'// @flow\nexport function test(a: ?string): string { if(a) return a; return "" }'
+        self.assertEqual(read(text,'js')[1][0][:5],[2,1,1,2,1])
+        with self.assertRaises(ValueError):
+            read(b'export function test(a: ?string): string {','js')
