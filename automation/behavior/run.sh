@@ -46,6 +46,9 @@ case "$SUITE" in
     python3 -B "$here/services/install.py" "$TOOLS" static
     python3 -B "$here/cloudflare/static.py"
     ;;
+  pages-workers)
+    python3 -B "$here/cloudflare/workers.py"
+    ;;
   pages-apps)
     python3 -B "$here/cloudflare/apps.py"
     ;;
