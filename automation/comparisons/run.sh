@@ -3,6 +3,7 @@ set -euo pipefail
 here="$GITHUB_WORKSPACE/automation/comparisons"
 export DENO_NO_UPDATE_CHECK=1 BUN_DISABLE_TELEMETRY=1 CARGO_INCREMENTAL=0 CARGO_PROFILE_RELEASE_DEBUG=0
 case "$SUITE" in
+  windows-ui) bash "$here/windows/run.sh" ;;
   shells)
     cp "$GITHUB_WORKSPACE/automation/coverage/jsc.c" .
     bash "$GITHUB_WORKSPACE/automation/coverage/engines.sh" --install-only

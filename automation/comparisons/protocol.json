@@ -71,6 +71,21 @@
           0
         ]
       }
+    },
+    "win32": {
+      "title": "Windows app launch",
+      "contract": "One Windows x64 runner. Time until more than 30,000 green pixels appear, including screenshot polling. Combined working set of the application process tree two seconds later. Shared pages can count more than once. Blank-window test with text, no interaction.",
+      "rounds": 6,
+      "metrics": {
+        "marker_ms": [
+          500,
+          60
+        ],
+        "working_set_mib": [
+          150,
+          40
+        ]
+      }
     }
   }
 }
