@@ -12,6 +12,12 @@ case "$SUITE" in
     python -m pip install psutil==7.2.2 Pillow==12.2.0
     python -B "$here/windows/desktop.py" "${SUITE#windows-}"
     ;;
+  catalogue-*)
+    python3 -m venv browser-env
+    browser-env/bin/pip install playwright==1.66.1
+    browser-env/bin/playwright install --with-deps chromium --only-shell
+    browser-env/bin/python -B "$here/catalogue.py" "${SUITE#catalogue-}"
+    ;;
   shells)
     cp "$GITHUB_WORKSPACE/automation/coverage/jsc.c" .
     bash "$GITHUB_WORKSPACE/automation/coverage/engines.sh" --install-only

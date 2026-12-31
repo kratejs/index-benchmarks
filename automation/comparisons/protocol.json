@@ -105,6 +105,47 @@
           20
         ]
       }
+    },
+    "catalogue": {
+      "title": "Search a 100-product catalogue",
+      "contract": "One Linux runner and Chromium. Rebuild after editing the page, then load production output in a fresh browser context over loopback. Verify all 100 items, the edit and six searches or clears. View and input include two animation frames. Transfer covers same-origin navigation and resources through the interactions. Heap is retained JavaScript after garbage collection. Build RSS is the OS high-water mark. Static and server deployment choices are documented with the fixtures.",
+      "rounds": 17,
+      "metrics": {
+        "first_view_ms": [
+          200,
+          30
+        ],
+        "input_ms": [
+          50,
+          20
+        ],
+        "heap_mib": [
+          10,
+          15
+        ],
+        "total_transfer_kib": [
+          200,
+          15
+        ],
+        "rebuild_ms": [
+          5000,
+          20
+        ],
+        "peak_rss_mib": [
+          512,
+          0
+        ]
+      },
+      "tooling": {
+        "rebuild_ms": [
+          5000,
+          75
+        ],
+        "peak_rss_mib": [
+          512,
+          25
+        ]
+      }
     }
   }
 }
