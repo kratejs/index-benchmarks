@@ -10,7 +10,7 @@ permissions:
   contents: read
 jobs:
   check:
-    runs-on: ${{ (matrix.suite == 'krate-extra' || matrix.suite == 'wails-build' || matrix.suite == 'wails-associations') && 'macos-15' || startsWith(matrix.suite, 'windows') && 'windows-2025' || 'ubuntu-24.04' }}
+    runs-on: ${{ (matrix.suite == 'krate-extra' || matrix.suite == 'wails-build' || matrix.suite == 'wails-associations' || matrix.suite == 'tauri-macos') && 'macos-15' || startsWith(matrix.suite, 'windows') && 'windows-2025' || 'ubuntu-24.04' }}
     timeout-minutes: 50
     strategy:
       fail-fast: false
@@ -28,6 +28,11 @@ jobs:
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: '3.13'
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16
+        if: runner.os == 'macOS'
+        with:
+          go-version: '1.27.5'
+          cache: false
       - name: Exercise the application twice
         shell: bash
         env:

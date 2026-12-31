@@ -3,6 +3,13 @@ set -euo pipefail
 here="$GITHUB_WORKSPACE/automation/behavior"
 mkdir -p "$OUT"
 export CHECKS_OUT="$PWD/checks.json"
+if [[ "$RUNNER_OS" == macOS ]]; then
+  export GOTOOLCHAIN=go1.27.5
+  if [[ "$SUITE" == krate-extra || "$SUITE" == tauri-macos ]]; then
+    command -v cargo >/dev/null || HOMEBREW_NO_AUTO_UPDATE=1 brew install rust
+    cargo --version
+  fi
+fi
 case "$SUITE" in
   routes) python3 -B "$here/web/run.py" remix react-router fresh ;;
   frameworks) python3 -B "$here/web/run.py" krate next-js astro nuxt sveltekit ;;
@@ -34,6 +41,7 @@ case "$SUITE" in
     sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libxdo-dev libasound2-dev
     python3 -B "$here/desktop/krate.py"
     ;;
+  tauri-macos) python3 -B "$here/desktop/tauri-gtk.py" ;;
   tauri-gtk|tauri-rust)
     source "$GITHUB_WORKSPACE/automation/coverage/display.sh" libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev openbox
     python3 -B "$here/desktop/$SUITE.py"
@@ -63,7 +71,7 @@ case "$SUITE" in
     ;;
   wails-associations) python3 -B "$here/desktop/wails-associations.py" ;;
   qt-web)
-    source "$GITHUB_WORKSPACE/automation/coverage/display.sh" libxcb-xinerama0 libxcb-keysyms1 libxcb-icccm4 libxcb-image0 libxcb-render-util0 libgl1
+    source "$GITHUB_WORKSPACE/automation/coverage/display.sh" libxcb-xinerama0 libxcb-keysyms1 libxcb-icccm4 libxcb-image0 libxcb-render-util0 libgl1 libx11-xcb1 libxcb-randr0 libxcb-shape0 libxcb-sync1 libxcb-xfixes0 libxcb-xkb1 libxcb-shm0 libxcb-cursor0 libxcb-util1 libopengl0
     bash "$here/desktop/qt-web.sh"
     ;;
   qt|qt-controls)
@@ -81,10 +89,10 @@ case "$SUITE" in
     flutter config --no-analytics
     bash "$here/desktop/$SUITE.sh"
     ;;
-  electron)
+  electron|electron-extra)
     set --
     source "$GITHUB_WORKSPACE/automation/coverage/display.sh"
-    bash "$here/desktop/electron.sh"
+    bash "$here/desktop/$SUITE.sh"
     ;;
   *) echo "Unknown suite" >&2; exit 2;;
 esac

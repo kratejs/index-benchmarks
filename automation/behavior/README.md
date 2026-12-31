@@ -18,3 +18,9 @@ A passing check requires two exact results. Receipts without an explicit flag re
 - `slint` exercises the Rust library with a software renderer.
 - `rnw` exercises Windows JavaScript modules with simulated host inputs. Look for the separate Windows measurements for application launches.
 - `krate-webview` runs selected WebKitGTK application tests under Xvfb with a private session per scenario.
+
+## Further exercises
+
+The storefront and journey suites build framework examples and exercise the customer, routing, validation and deployment paths listed in each [report](../../results/behavior/). A check of an expected rejection confirms the particular limitation. It never upgrades an unsupported feature. An exact stdout mismatch is recorded as an exception even when a process ran successfully. An earlier environment or a different version can give a different answer.
+
+The extra desktop exercises cover Wails package manifests, local Krate services, isolated renderer scenarios, Tauri's Rust SDK and its WebKitGTK application, Qt controls and web integration, Avalonia headless controls and Flutter's widget test engine. The scenario in each row distinguishes a real window, a simulated host and a source-level test. Where a harness assertion turned out to test the wrong package path, the corrected harness checks the executable named in the generated desktop entry.
