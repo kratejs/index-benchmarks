@@ -8,6 +8,8 @@ This repository contains the public measurements, collection software and eviden
 
 The [matched studies](results/comparisons/) compare complete groups on one host at a time. The same 17-product catalogue run supplies the 14 web app scores and the 17 build tool scores. It includes a verified production rebuild after a small edit. Rebuild time carries 20% of the web score and 75% of the build tool score. The server study covers 19 APIs, the engine study covers nine JavaScript shells and the runtime study covers four CLIs. See the [protocol and interpretation guide](automation/comparisons/) for weights, hosts and limitations.
 
+The [Krate 0.7.0-beta.1 checks](results/prereleases/krate-0.7.0-beta.1.json) include six applications, 690 timed actions and [full evidence](evidence/Krate-0.7.0-beta.1.zip). This was an independent run with no other framework present. It has no ranking. The collector replays the original release lockfiles in isolation.
+
 Separate studies cover three generators building articles on an Intel iMac and two apps launching on Windows. The [earlier measurements](results/coverage/2026-12-31/) and diagnostics record narrower tasks such as Metro packaging for React Native Windows. The [test guide](automation/coverage/) describes what each record verifies. Comparisons across different tasks or machines can be misleading.
 
 The nine-engine rotation used one Linux runner for all nine tools, including Opon. Its results supersede the [original eight-shell batch](https://github.com/kratejs/index-benchmarks/tree/00daee226d03be75696d58a4184f9d45c765d980/results/coverage/2026-12-31) in the current catalogue. The original observations remain available at that revision.
@@ -18,6 +20,7 @@ Use Python 3.10 or newer from the repository root. Replay reads the recorded evi
 
 ```sh
 python3 -B automation/comparisons/verify.py
+python3 -B -m automation.verify_prereleases
 python3 -B -m benchmarks replay pilot
 python3 -B -m benchmarks replay all
 ```

@@ -30,6 +30,8 @@ jobs:
         run: python -B -m unittest discover -s tests
       - name: Validate retained diagnostic records
         run: python -B -m automation.check_diagnostics
+      - name: Replay the isolated prerelease checks
+        run: python -B -m automation.verify_prereleases
       - name: Replay matched trials and score weights
         run: python -B automation/comparisons/verify.py
       - name: Validate unranked product measurements
