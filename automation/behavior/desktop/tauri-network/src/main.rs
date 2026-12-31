@@ -71,8 +71,13 @@ fn run(app: AppHandle) -> tauri::Result<()> {
     let left_url: Url = "http://127.0.0.1:19741/left".parse().unwrap();
     let right_url: Url = "http://127.0.0.1:19741/right".parse().unwrap();
     let holder = dir.join("download.bin");
-    let first = WebviewBuilder::new("left", WebviewUrl::External(left_url.clone())).on_download(
-        move |_, event| match event {
+    // Wry attaches download handlers to the WebKit context. The first webview
+    // on a shared context already has a default destination handler.
+    let data_dir = home.join("downloads-view");
+    fs::create_dir_all(&data_dir)?;
+    let first = WebviewBuilder::new("left", WebviewUrl::External(left_url.clone()))
+        .data_directory(data_dir)
+        .on_download(move |_, event| match event {
             DownloadEvent::Requested { url, destination }
                 if url.as_str() == "http://127.0.0.1:19741/file" =>
             {
@@ -80,13 +85,20 @@ fn run(app: AppHandle) -> tauri::Result<()> {
                 record("requested", true);
                 true
             }
-            DownloadEvent::Finished { success, .. } => {
-                record("completed", success);
+            DownloadEvent::Finished { url, path, success } => {
+                eprintln!("Finished {url} at {path:?}");
+                record(
+                    "completed",
+                    success && url.as_str() == "http://127.0.0.1:19741/file",
+                );
                 true
             }
+            DownloadEvent::Requested { url, .. } => {
+                eprintln!("Unexpected request for {url}");
+                false
+            }
             _ => false,
-        },
-    );
+        });
     let left = host.add_child(
         first,
         PhysicalPosition::new(0, 0),
@@ -124,12 +136,13 @@ fn run(app: AppHandle) -> tauri::Result<()> {
         });
     record("cookies", removed);
     left.eval("document.getElementById('download').click()")?;
-    let done = wait_for(|| dir.join("completed").is_file());
+    let done = wait_for(|| fs::read_to_string("completed").is_ok_and(|s| !s.is_empty()));
+    let requested = dir.join("requested").is_file();
+    let completed = done && fs::read_to_string("completed").unwrap_or_default() == "true";
+    let saved = fs::read("download.bin").unwrap_or_default() == b"checked";
     record(
         "download",
-        done && dir.join("requested").is_file()
-            && fs::read_to_string("completed").unwrap_or_default() == "true"
-            && fs::read("download.bin").unwrap_or_default() == b"checked",
+        format!("requested={requested}, completed={completed}, bytes={saved}"),
     );
     wait_for(|| dir.join("http").is_file());
     Ok(())

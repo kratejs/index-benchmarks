@@ -26,7 +26,7 @@ checks={
  'remote':('Remote web content','Load two external URLs on the fixture’s loopback HTTP server. Verify their locations and receive a request from JavaScript on both pages.'),
  'panes':('Split panes','Enable the unstable feature. Add two child WebViews to one window and check their CSS viewport widths from the rendered pages.'),
  'cookies':('Cookie management','Read a cookie set by the loopback server through the Rust WebView API, remove it and query the jar again.'),
- 'download':('Downloads','Request a loopback attachment, choose a temporary destination in on_download, wait for completion and compare the saved bytes.'),
+ 'download':('Downloads','Give the child view a separate WebKit context. Request a loopback attachment, choose a destination in on_download and compare the saved bytes. The original shared-context run reported completion without passing the destination check.'),
  'lifecycle':('Application lifecycle','Observe Ready, ExitRequested and Exit from a running desktop application.'),
 } if linux else {'assoc':('File associations','Bundle a debug macOS application and verify its custom extension in CFBundleDocumentTypes. No installation or Finder launch.')}
 
@@ -118,6 +118,6 @@ with tempfile.TemporaryDirectory() as d:
             trials.append({'assoc':str(ok).lower()})
     rows=[dict(id='tauri',track='native',name=name,version='2.13.1' if linux else 'CLI 2.13.1',
                 scenario=('Tauri WebKitGTK on Xvfb. ' if linux else '')+detail,
-                expected='200 verified' if k=='http' else 'true',actual=[t[k] for t in trials])
+                expected={'http':'200 verified','download':'requested=true, completed=true, bytes=true'}.get(k,'true'),actual=[t[k] for t in trials])
           for k,(name,detail) in checks.items()]
     dest.write_text(json.dumps(rows,indent=2)+'\n')
