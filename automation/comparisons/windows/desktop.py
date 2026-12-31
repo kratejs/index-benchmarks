@@ -137,6 +137,160 @@ export default function App(){return <main>Index window</main>}""")
     return apps
 
 
+def npm(directory,*packages):
+    write(directory/'package.json','{"name":"indexwindow","version":"1.0.0","private":true}')
+    run('npm.cmd','install','--prefix',directory,'--no-audit','--no-fund','--save-exact',*packages,cwd=directory)
+
+
+def electron():
+    root=BASE/'electron'
+    npm(root,'electron@45.8.3','esbuild@0.27.4')
+    binary=root/'node_modules/electron/dist/electron.exe'
+    if not binary.exists():
+        run('node','node_modules/electron/install.js',cwd=root)
+    return [App('electron','45.8.3',root/'app.cjs',(HERE/'electron.cjs').read_text().replace('20b070','COLOR'),
+                root,[root/'node_modules/.bin/esbuild.cmd','app.cjs','--platform=node','--bundle','--minify',
+                      '--external:electron','--outfile=bundle.cjs'],[binary,root/'bundle.cjs'],
+                'Production JavaScript bundle for the installed Electron runtime')]
+
+
+def avalonia():
+    root=BASE/'avalonia'
+    write(root/'App.csproj','''<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>WinExe</OutputType><NuGetAudit>false</NuGetAudit></PropertyGroup>
+<ItemGroup><PackageReference Include="Avalonia.Desktop" Version="[12.2.2]"/></ItemGroup></Project>''')
+    run('dotnet','restore',cwd=root)
+    template="""using Avalonia;
+using Avalonia.Controls;
+using Avalonia.Media;
+using Avalonia.Controls.ApplicationLifetimes;
+public class App:Application {
+ [System.STAThread] public static void Main(string[] args)=>AppBuilder.Configure<App>().UsePlatformDetect().StartWithClassicDesktopLifetime(args);
+ public override void OnFrameworkInitializationCompleted(){
+ if(ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
+ desktop.MainWindow=new Window{Width=600,Height=400,Content=new TextBlock{Text="Index window"},Background=new SolidColorBrush(Color.Parse("#COLOR"))};
+ base.OnFrameworkInitializationCompleted();
+ }
+}"""
+    return [App('avalonia','12.2.2',root/'Program.cs',template,root,
+                ['dotnet','build','-c','Release','--no-restore','-o',BASE/'avalonia-release'],
+                [BASE/'avalonia-release/App.exe'],'.NET Release build with restored dependencies')]
+
+
+def wails():
+    root=BASE/'wails'
+    root.mkdir()
+    for name in ('go.mod','go.sum'):
+        shutil.copyfile(HERE.parents[1]/'behavior/desktop/wails'/name,root/name)
+    write(root/'main.go','''package main
+import ("embed";"github.com/wailsapp/wails/v2";"github.com/wailsapp/wails/v2/pkg/options";"github.com/wailsapp/wails/v2/pkg/options/assetserver")
+//go:embed all:web
+var assets embed.FS
+func main(){err:=wails.Run(&options.App{Title:"Index",Width:600,Height:400,AssetServer:&assetserver.Options{Assets:assets}}); if err!=nil{panic(err)}}''')
+    write(root/'web/index.html','Index window')
+    run('go','mod','tidy',cwd=root)
+    return [App('wails','2.17.8',root/'web/index.html','<body style="margin:0;background:#COLOR">Index window</body>',
+                root,['go','build','-tags','desktop,production','-ldflags=-H=windowsgui','-o','app.exe','.'],
+                [root/'app.exe'],'Go production build with embedded HTML')]
+
+
+def qt():
+    root=BASE/'qt'
+    root.mkdir()
+    run(sys.executable,'-m','pip','install','aqtinstall==3.3.0')
+    run(sys.executable,'-m','aqt','install-qt','windows','desktop','6.12.1','win64_msvc2022_64',
+        '--outputdir',BASE/'sdk-qt','--archives','qtbase',cwd=root)
+    sdk=next((BASE/'sdk-qt').rglob('Qt6Widgets.dll')).parent.parent
+    write(root/'CMakeLists.txt',"""cmake_minimum_required(VERSION 3.21)
+project(IndexWindow LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+find_package(Qt6 REQUIRED COMPONENTS Widgets)
+add_executable(IndexWindow WIN32 main.cpp)
+target_link_libraries(IndexWindow PRIVATE Qt6::Widgets)
+""")
+    write(root/'main.cpp','')
+    run('cmake','-S','.','-B','build','-A','x64','-DCMAKE_PREFIX_PATH='+str(sdk),cwd=root)
+    release=root/'build/Release'
+    release.mkdir(exist_ok=True)
+    for lib in ('Qt6Widgets','Qt6Core','Qt6Gui'):
+        shutil.copyfile(sdk/('bin/'+lib+'.dll'),release/(lib+'.dll'))
+    shutil.copytree(sdk/'plugins/platforms',release/'platforms')
+    template="""#include <QApplication>
+#include <QLabel>
+int main(int argc,char** argv){QApplication app(argc,argv); QLabel w("Index window"); w.resize(600,400);
+w.setStyleSheet("background:#COLOR;");w.show();return app.exec();}"""
+    return [App('qt','6.12.1',root/'main.cpp',template,root,
+                ['cmake','--build','build','--config','Release','--parallel','3'],
+                [release/'IndexWindow.exe'],'Qt Widgets and the CMake Release target')]
+
+
+def flutter():
+    sdk=BASE/'flutter-sdk'
+    run('git','clone','-q','--depth','1','-b','3.50.4','https://github.com/flutter/flutter.git',sdk)
+    cli=sdk/'bin/flutter.bat'
+    run(cli,'config','--no-analytics')
+    run(cli,'create','--platforms','windows','indexwindow')
+    root=BASE/'indexwindow'
+    runner=root/'windows/runner/main.cpp'
+    text=runner.read_text()
+    import re
+    text,n=re.subn(r'Win32Window::Size size\(\d+,\s*\d+\);','Win32Window::Size size(600, 400);',text)
+    if n!=1:
+        raise RuntimeError('Flutter window sizing changed')
+    write(runner,text)
+    template="""import 'package:flutter/widgets.dart';
+void main()=>runApp(const ColoredBox(color:Color(0xffCOLOR),child:SizedBox.expand(
+  child:Text('Index window',textDirection:TextDirection.ltr))));"""
+    return [App('flutter','3.50.4',root/'lib/main.dart',template,root,
+                [cli,'build','windows','--release','--no-pub'],
+                [root/'build/windows/x64/runner/Release/indexwindow.exe'],'Flutter Windows release build')]
+
+
+def rust_apps():
+    tauri=BASE/'tauri'
+    slint=BASE/'slint'
+    write(tauri/'src/main.rs','''#![windows_subsystem = "windows"]
+fn main(){tauri::Builder::default().run(tauri::generate_context!()).unwrap();}''')
+    write(tauri/'Cargo.toml','''[package]
+name="indexwindow"
+version="0.1.0"
+edition="2021"
+[features]
+default=["custom-protocol"]
+custom-protocol=["tauri/custom-protocol"]
+[build-dependencies]
+tauri-build="2"
+[dependencies]
+tauri="=2.13.1"''')
+    write(tauri/'build.rs','fn main(){tauri_build::build()}')
+    write(tauri/'tauri.conf.json',json.dumps(dict(productName='IndexWindow',version='0.1.0',
+          identifier='org.example.indexwindow',build=dict(frontendDist='web'),
+          app=dict(windows=[dict(width=600,height=400)]))))
+    from PIL import Image
+    (tauri/'icons').mkdir()
+    Image.new('RGBA',(32,32),'white').save(tauri/'icons/icon.ico')
+    write(slint/'Cargo.toml','''[package]
+name="indexslint"
+version="0.1.0"
+edition="2024"
+[dependencies]
+slint={version="=1.19.1",default-features=false,features=["std","backend-winit","renderer-software","compat-1-2"]}''')
+    template='''#![windows_subsystem = "windows"]
+slint::slint! { export component App inherits Window {
+ width: 600px; height: 400px; background: #COLOR;
+ Text { text: "Index window"; }
+}}
+fn main(){App::new().unwrap().run().unwrap()}'''
+    write(slint/'src/main.rs',template.replace('COLOR','20b070'))
+    for path in (tauri,slint):
+        run('cargo','generate-lockfile',cwd=path)
+    cmd=['cargo','build','--locked','--release','-j3']
+    return [App('tauri','2.13.1',tauri/'web/index.html','<body style="margin:0;background:#COLOR">Index window</body>',
+                tauri,cmd,[tauri/'target/release/indexwindow.exe'],'Cargo release build with embedded HTML'),
+            App('slint','1.19.1',slint/'src/main.rs',template,slint,cmd,[slint/'target/release/indexslint.exe'],
+                'Slint Rust and software renderer in a Cargo release build')]
+
+
 def validate_applications(apps):
     rows=[]
     failed=[]
@@ -161,7 +315,10 @@ def main(key):
     os.environ.update(CARGO_INCREMENTAL='0',CARGO_PROFILE_RELEASE_DEBUG='0',CARGO_PROFILE_RELEASE_LTO='false',
                       CARGO_PROFILE_RELEASE_CODEGEN_UNITS='16',DOTNET_CLI_TELEMETRY_OPTOUT='1')
     ctypes.windll.user32.SetProcessDPIAware()
-    groups={'krate':krate}
+    groups={'krate':krate,'rust':rust_apps,'flutter':flutter,'qt':qt,'electron':electron,'wails':wails,'avalonia':avalonia}
+    if key=='light':
+        validate_applications(electron()+wails()+avalonia())
+        return
     if key!='all':
         validate_applications(groups[key]())
         return
