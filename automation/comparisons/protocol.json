@@ -7,13 +7,70 @@
       "title": "JavaScript shells",
       "contract": "Linux x64, one machine. Each fresh shell prints an exact result for launch, 1,000 JSON round trips and a 4,096-integer sort. All times include the host. V8 runs in Node and JavaScriptCore in a small C launcher. Memory is the highest process RSS across the three tasks.",
       "rounds": 9,
-      "metrics": {"launch_ms":[20,20],"json_ms":[30,30],"sort_ms":[30,30],"peak_rss_mib":[64,20]}
+      "metrics": {
+        "launch_ms": [
+          20,
+          20
+        ],
+        "json_ms": [
+          30,
+          30
+        ],
+        "sort_ms": [
+          30,
+          30
+        ],
+        "peak_rss_mib": [
+          64,
+          20
+        ]
+      }
     },
     "runtime": {
       "title": "Command-line tasks",
       "contract": "Linux x64, one machine. Each fresh runtime prints an exact result for launch, JSON, text search and numeric sort. Times include startup. Memory is the highest process RSS across the four tasks.",
       "rounds": 8,
-      "metrics": {"launch_ms":[20,20],"json_ms":[60,20],"search_ms":[40,20],"sort_ms":[40,20],"peak_rss_mib":[64,20]}
+      "metrics": {
+        "launch_ms": [
+          20,
+          20
+        ],
+        "json_ms": [
+          60,
+          20
+        ],
+        "search_ms": [
+          40,
+          20
+        ],
+        "sort_ms": [
+          40,
+          20
+        ],
+        "peak_rss_mib": [
+          64,
+          20
+        ]
+      }
+    },
+    "articles": {
+      "title": "100 Markdown articles",
+      "contract": "Intel iMac, one machine. Build 100 Markdown articles with a fresh output directory and retained caches. Verify every heading marker and all 4,000 bold spans after each build. Report the peak RSS of the build process. HTML size covers the 100 checked articles.",
+      "rounds": 9,
+      "metrics": {
+        "build_ms": [
+          1000,
+          75
+        ],
+        "peak_rss_mib": [
+          256,
+          25
+        ],
+        "html_kib": [
+          250,
+          0
+        ]
+      }
     }
   }
 }
