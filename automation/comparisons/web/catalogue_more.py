@@ -42,7 +42,7 @@ export default function Catalogue(){
  <ul id="results" data-round="__ROUND__">{visible.map(name=><li key={name}>{name}</li>)}</ul></div>
 }"""
         build=[deno,'run','--cached-only','--allow-read=.,../.work/fresh','--allow-write=.,../.work/fresh','--allow-env',
-            '--allow-ffi=.','--allow-run=__BUILD_TOOLS__',
+            '--allow-sys=osRelease','--allow-ffi=.','--allow-run=__BUILD_TOOLS__',
             'npm:vite@7.3.8','build']
         server=[deno,'serve','--cached-only','--host=127.0.0.1','--port=__PORT__','--allow-read=.',
                  '--allow-env','--allow-net=127.0.0.1:__PORT__','_fresh/server.js']

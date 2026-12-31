@@ -53,7 +53,7 @@ def prepare(tool,base):
         (root/'hugo.toml').write_text('baseURL = "https://example.org"\ndisableKinds = ["RSS","sitemap","taxonomy","term","404"]\n')
         data=root/'data/products.json'
         entry=root/'layouts/home.html'
-        loop='{{ range site.Data.products }}<li>{{ . }}</li>{{ end }}'
+        loop='{{ range hugo.Data.products }}<li>{{ . }}</li>{{ end }}'
     elif tool=='zola':
         (root/'config.toml').write_text('base_url = "https://example.org"\ngenerate_sitemap = false\n')
         data=root/'data/products.json'

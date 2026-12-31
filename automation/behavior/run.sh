@@ -89,6 +89,10 @@ case "$SUITE" in
     sudo apt-get install -y libegl1 libgl1 libxkbcommon0 libdbus-1-3 libfontconfig1
     bash "$here/desktop/$SUITE.sh"
     ;;
+  wails-extra)
+    source "$GITHUB_WORKSPACE/automation/coverage/display.sh" libwebkit2gtk-4.1-dev openbox
+    bash "$here/desktop/wails-extra.sh"
+    ;;
   wails)
     source "$GITHUB_WORKSPACE/automation/coverage/display.sh" libwebkit2gtk-4.1-dev
     bash "$here/desktop/wails.sh"
