@@ -19,11 +19,15 @@ case "$SUITE" in
     npx --yes playwright@1.66.1 install --with-deps chromium --only-shell
     python3 -B "$here/web/run.py" vite-react
     ;;
-  avalonia)
+  avalonia|avalonia-extra)
     curl -fsSL --retry 3 https://dot.net/v1/dotnet-install.sh -o install-sdk.sh
     bash install-sdk.sh --version 10.0.405 --install-dir "$PWD/sdk"
     export PATH="$PWD/sdk:$PATH" DOTNET_ROOT="$PWD/sdk"
-    bash "$here/desktop/avalonia.sh"
+    if [[ "$SUITE" == avalonia ]]; then
+      bash "$here/desktop/avalonia.sh"
+    else
+      python3 -B "$here/desktop/avalonia-extra.py"
+    fi
     ;;
   krate-desktop)
     sudo apt-get update -qq
@@ -67,11 +71,11 @@ case "$SUITE" in
     source "$GITHUB_WORKSPACE/automation/coverage/display.sh" libwebkit2gtk-4.1-dev
     bash "$here/desktop/wails.sh"
     ;;
-  flutter)
+  flutter|flutter-extra)
     git clone -q --depth 1 -b 3.50.4 https://github.com/flutter/flutter.git sdk
     export PATH="$PWD/sdk/bin:$PATH"
     flutter config --no-analytics
-    bash "$here/desktop/flutter.sh"
+    bash "$here/desktop/$SUITE.sh"
     ;;
   electron)
     set --

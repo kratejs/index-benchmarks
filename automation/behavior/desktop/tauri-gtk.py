@@ -67,8 +67,17 @@ with tempfile.TemporaryDirectory() as d:
         files=list((out/'deb').glob('*.deb'))
         ok=False
         if result.returncode==0 and len(files)==1:
-            listing=subprocess.check_output(['dpkg-deb','--contents',files[0]],text=True)
-            ok='/usr/bin/'+binary.name in listing and '.desktop' in listing
+            # Debian package names can be derived from productName instead of the Cargo target.
+            import shlex
+            unpacked=trial/'unpacked'
+            subprocess.run(['dpkg-deb','--extract',files[0],unpacked],check=True)
+            desktop=list((unpacked/'usr/share/applications').glob('*.desktop'))
+            if len(desktop)==1:
+                commands=[s[5:] for s in desktop[0].read_text().splitlines() if s.startswith('Exec=')]
+                if commands:
+                    exe=unpacked/'usr/bin'/Path(shlex.split(commands[0])[0]).name
+                    ok=exe.is_file() and os.access(exe,os.X_OK) and exe.read_bytes()[:4]==b'\x7fELF'
+                    print('Desktop launcher',commands[0],'packaged executable',exe.name,ok)
         record('Linux packaging','Create a Debian package with the CLI bundler and inspect its executable and desktop entry. No installation.',ok,'CLI 2.13.1')
         home=trial/'home'
         home.mkdir(mode=0o700)
