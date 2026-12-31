@@ -167,6 +167,8 @@ else:
 scope='Linux x64. '+mode+'.'
 builds=[]
 for i in range(4):
+    if tool=='gatsby' and Path('.cache').exists():
+        shutil.rmtree('.cache')
     if Path(out).exists():
         shutil.rmtree(out)
     Path(out).mkdir()
@@ -214,7 +216,7 @@ try:
                     rows.append(row)
                 page.close()
             save('web','article',tool,version,scope+' One heading in Chromium. Five fresh contexts after warmup. Heading must be visible. Independent runners and rendering modes, no index score.',rows,browser=browser.version)
-    save('tooling','page-build',tool,version,scope+' Three builds after warmup, output cleared and caches retained. Verified final page. Output sizes exclude dependencies outside the build directory.',builds)
+    save('tooling','page-build',tool,version,scope+' Three builds after warmup. '+('Output and Gatsby cache cleared.' if tool=='gatsby' else 'Output cleared, caches retained.')+' Verified final page. Output sizes exclude external dependencies.',builds)
 finally:
     if proc.poll() is None:
         os.killpg(proc.pid,signal.SIGTERM)
