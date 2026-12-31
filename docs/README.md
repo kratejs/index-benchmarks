@@ -6,6 +6,8 @@
 - [Verification and replay](../benchmarks/)
 - [Historical multi-workload method](../tools/references/methodology.md)
 
-Open `docs/lab.html` locally to explore the historical comparison. The archived collector uses the exact bytes of `lab.html`, `lab.css`, `lab.js` and `theme.js` when it packages a report. Keep these files at their original paths.
+Historical reports and raw results are in [results](../results/). The [live directory](https://jswebindex.pages.dev/) is maintained separately.
 
-Run `python3 -B tools/build.py --check` from the repository root to verify the historical data. The [published measurements](../results/) and [evidence bundles](../evidence/) are available independently of the offline viewer.
+Run `python3 -B tools/build.py --check` from the repository root to verify the historical data. The [published measurements](../results/) and [evidence bundles](../evidence/) are available.
+
+The frozen collector checks the exact paths and bytes of `lab.html`, `lab.css`, `lab.js` and `theme.js` against the original pilot bundle. The snapshots and icons are historical validation inputs. These files are not deployed to Cloudflare.

@@ -26,13 +26,8 @@ const path = require('node:path');
     p.setDefaultTimeout(5000);
     const errors = [];
     p.on('pageerror', (e) => errors.push(e.message));
-    const report = process.env.INDEX_REPORT;
-    if (report) await p.goto(pathToFileURL(path.resolve(report)).href);
-    else {
-      await p.goto(pathToFileURL(path.resolve('docs/index.html')).href);
-      await p.click('#guide-menu summary');
-      await p.click('#framework-lab');
-    }
+    const report = process.env.INDEX_REPORT || 'results/Framework-benchmarks.html';
+    await p.goto(pathToFileURL(path.resolve(report)).href);
     if (process.env.INDEX_ZIP) {
       const [download] = await Promise.all([p.waitForEvent('download'), p.click('#bundle')]);
       const expected = fs.readFileSync(process.env.INDEX_ZIP);

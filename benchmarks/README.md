@@ -35,4 +35,4 @@ python3 -B automation/preview_readings.py --check
 python3 -B -m benchmarks replay all
 ```
 
-The tests exercise the isolated Linux collector prepared by [prepare_linux.py](../automation/prepare_linux.py) and compare the original collector files byte for byte with the pilot archive. Run the [collection and export checks](../automation/) from this checkout. The [historical reports](../docs/) use the original file layout.
+The tests exercise the isolated Linux collector prepared by [prepare_linux.py](../automation/prepare_linux.py) and compare the original collector files byte for byte with the pilot archive. Run the [collection and export checks](../automation/) from this checkout. The [historical reports](../results/) retain their original evidence.

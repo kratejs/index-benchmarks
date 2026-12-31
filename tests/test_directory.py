@@ -17,7 +17,7 @@ class Directory(TestCase):
         self.assertTrue({"krate", "krate-native-cpu", "krate-native-gpui", "opon"} <= ids)
         for t in d["tools"]:
             self.assertTrue(t["repo"] and t["tabs"])
-        self.assertTrue((ROOT / "docs/.nojekyll").exists())
+        self.assertEqual({p.name for p in (ROOT / "docs").glob("*.html")}, {"lab.html"})
 
     def test_inputs(self):
         self.assertEqual(len(HARDWARE), 231)
@@ -74,12 +74,8 @@ class Directory(TestCase):
             build.public_context({"krate": {"compute_cost": None}}, {"krate"}, read(REF / "context.json"))
 
     def test_no_preview_generation(self):
-        app = (ROOT / "docs/app.js").read_text()
-        self.assertNotIn("sampleRows", app)
-        self.assertNotIn("Math.random", app)
-        self.assertNotIn("PREVIEW_ENABLED", app)
-        self.assertNotIn("Most stars", app)
-        self.assertNotIn("stars:", app)
+        self.assertFalse((ROOT / "tools/local_site.py").exists())
+        self.assertFalse((ROOT / "tools/renderer/package.json").exists())
 
     def test_published_snapshot(self):
         write_assets(ROOT / "docs", build.snapshot(), check=True)

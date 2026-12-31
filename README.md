@@ -43,7 +43,7 @@ The [pilot](results/pilot.json) covers seven frameworks, six applications and [5
 | [evidence/](evidence/) | Original evidence bundles, controls, archive parts and SHA-256 checksums |
 | [suites/web/](suites/web/) | Test applications, lockfiles and scoring protocol |
 | [tools/lab/](tools/lab/) | Collector, instrumentation and replay software |
-| [docs/](docs/) | Offline explorer and historical reference material used in verification |
+| [docs/](docs/) | Methodology and verification references |
 | [automation/](automation/) | Collection schedules, export helpers and validators |
 
 Use a full commit ID when consuming results so an update cannot change an existing comparison. The first commit preserves the published benchmark records from the split on 30 December 2026. Earlier GitHub run numbers and revisions identify records from the original repository. Old job logs are access-restricted. The retained files and [historical test fixtures](results/fixtures/) are public.

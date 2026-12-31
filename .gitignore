@@ -8,10 +8,3 @@ reports/
 *.log
 .env
 .env.*
-
-# Cloudflare Pages build and local runtime
-/dist/
-/.wrangler/
-
-tools/renderer/.krate/
-tools/renderer/src/krate-env.d.ts

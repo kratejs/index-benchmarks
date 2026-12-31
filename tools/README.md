@@ -1,6 +1,6 @@
 # Benchmark tools
 
-[Study method](references/methodology.md) · [Driver contract](drivers/README.md) · [Workload registry](references/profiles.json) · [Metric definitions](https://lksslbh.github.io/index/?page=metrics)
+[Study method](references/methodology.md) · [Driver contract](drivers/README.md) · [Workload registry](references/profiles.json) · [Metric definitions](references/hardware.json)
 
 The [framework benchmark lab](lab/README.md) uses `./index`, `python3 -B -m tools.lab` or `python3 tools/scripts/index.py lab`. It has its own six-application web protocol, browser collection, qualification and reproduction commands. Only the commands with `--execute` may launch an implementation. The optional `--install` flag installs the pinned project dependencies.
 
