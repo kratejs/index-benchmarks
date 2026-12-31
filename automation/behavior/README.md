@@ -1,0 +1,9 @@
+# Application behavior checks
+
+The **Product behavior checks** workflow runs selected examples twice on a clean hosted runner, using real packages with pinned direct versions. Each row records the product, role, feature name, package version, specific scenario, expected answer and both observed answers. One exercise can apply to more than one role. Counts of feature rows are distinct from counts of independent operations. These records do not change historic benchmark scores or imply support across platforms and releases.
+
+- `routes` sends application requests through the framework handler without an external server.
+- `qt` uses PySide with the Qt offscreen plugin. Native system dialogs and a hardware display are outside this check.
+- `electron` uses an isolated Xvfb session and a loopback HTTP service. Display scaling is simulated. Clipboard and shortcut checks stay in the virtual session.
+
+A receipt requires two exact results. A failed or incomplete run does not prove lack of support. Retain a CI record only after checking the artifact and the exact link to the documented feature. The runner uses disposable directories. Setup can download dependencies. Some transitive versions may change over time.
