@@ -1,0 +1,38 @@
+{
+  "mac": {
+    "hu": [
+      "https://github.com/gohugoio/hugo/releases/download/v0.173.2/hugo_0.173.2_darwin-universal.pkg",
+      "c822d34d40f5bb0c81e47aff7d720d12824a4df3245689312f50be4eb135103a"
+    ],
+    "zo": [
+      "https://github.com/getzola/zola/releases/download/v0.23.6/zola-v0.23.6-aarch64-apple-darwin.tar.gz",
+      "cbffbd29b3f59c3f52633507c8cb945a7a02d8b1399b43b235f5932912297aa3"
+    ],
+    "go": [
+      "https://go.dev/dl/go1.26.12.darwin-arm64.tar.gz",
+      "8b4ad658d0e26c675a8ea1577dd19720e0abaa71d1b74745fb780e271889674d"
+    ],
+    "bun": [
+      "https://registry.npmjs.org/@oven/bun-darwin-aarch64/-/bun-darwin-aarch64-1.5.0.tgz",
+      "e13c4061909f55871b8d62d20894079d21f2e8c3be5dc55eca7b60b8a6225197ee62c40055bdccd2eacb6f87ba1a4528b0beabde17db654c2f8ca4e21b7b8d35"
+    ]
+  },
+  "linux": {
+    "hu": [
+      "https://github.com/gohugoio/hugo/releases/download/v0.173.2/hugo_0.173.2_linux-amd64.tar.gz",
+      "39c0e752107a8c38249cc44d5202c702b449a691619f977c4d011bec052c8d02"
+    ],
+    "zo": [
+      "https://github.com/getzola/zola/releases/download/v0.23.6/zola-v0.23.6-x86_64-unknown-linux-gnu.tar.gz",
+      "8f5132b3522412d04e395e0b25f6d68613ad272a873e54a2b3ebf664873024a4"
+    ],
+    "go": [
+      "https://go.dev/dl/go1.26.12.linux-amd64.tar.gz",
+      "625e6b3f7170876645a980a9c5813c1bba8b3182ba2d06f002b8dcbb599b9f1f"
+    ],
+    "bun": [
+      "https://registry.npmjs.org/@oven/bun-linux-x64/-/bun-linux-x64-1.5.0.tgz",
+      "0f8d9d2902aa10918627b102487905f0157633f9d33fa6493ebd69d698772c7a3bf51e163e270b4437b077d3bbc8b467131131366af4df761e6d613c20d1c03e"
+    ]
+  }
+}
