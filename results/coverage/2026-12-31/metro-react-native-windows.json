@@ -1,0 +1,32 @@
+{
+  "ranked": false,
+  "track": "native",
+  "cohort": "metro",
+  "tool": "react-native-windows",
+  "version": "0.85.4",
+  "scope": "Windows production Metro bundle for a Text and View app. Three builds after warmup, separate source map excluded. Verifies Windows modules and app text. Packaging only, no app launch or UI timings.",
+  "samples": [
+    {
+      "build_ms": 1859.0717000000154,
+      "output_kib": 1369.7626953125,
+      "gzip_kib": 354.2001953125
+    },
+    {
+      "build_ms": 1826.0798000000023,
+      "output_kib": 1369.7626953125,
+      "gzip_kib": 354.2001953125
+    },
+    {
+      "build_ms": 1849.9903999999958,
+      "output_kib": 1369.7626953125,
+      "gzip_kib": 354.2001953125
+    }
+  ],
+  "details": {},
+  "date": "2026-12-31T11:33:42.922188+00:00",
+  "os": "Windows",
+  "arch": "AMD64",
+  "release": "2025Server",
+  "run": "52956941429",
+  "revision": "9dffd628574197f84a14b413763e3a717e0d5a6d"
+}

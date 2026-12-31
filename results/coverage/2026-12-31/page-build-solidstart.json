@@ -1,0 +1,32 @@
+{
+  "ranked": false,
+  "track": "tooling",
+  "cohort": "page-build",
+  "tool": "solidstart",
+  "version": "2.2.6",
+  "scope": "Linux x64. SolidStart Vite server rendering. Three builds after warmup, output cleared and caches retained. Verified final page. Output sizes exclude dependencies outside the build directory.",
+  "samples": [
+    {
+      "build_ms": 2119.3990220000032,
+      "output_kib": 100.873046875,
+      "files": 4
+    },
+    {
+      "build_ms": 2172.063834999996,
+      "output_kib": 100.873046875,
+      "files": 4
+    },
+    {
+      "build_ms": 2321.1386580000026,
+      "output_kib": 100.873046875,
+      "files": 4
+    }
+  ],
+  "details": {},
+  "date": "2026-12-31T11:30:24.308557+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1020-azure",
+  "run": "52956574318",
+  "revision": "67d00735d22082ce087834728a4b2e53296547b1"
+}

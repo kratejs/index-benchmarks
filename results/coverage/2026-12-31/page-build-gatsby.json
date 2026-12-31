@@ -1,0 +1,32 @@
+{
+  "ranked": false,
+  "track": "tooling",
+  "cohort": "page-build",
+  "tool": "gatsby",
+  "version": "5.16.3",
+  "scope": "Linux x64. Gatsby static production page. Three builds after warmup. Output and Gatsby cache cleared. Verified final page. Output sizes exclude external dependencies.",
+  "samples": [
+    {
+      "build_ms": 13108.501560999997,
+      "output_kib": 1091.677734375,
+      "files": 27
+    },
+    {
+      "build_ms": 13012.511794000005,
+      "output_kib": 1091.677734375,
+      "files": 27
+    },
+    {
+      "build_ms": 13008.892231999995,
+      "output_kib": 1091.677734375,
+      "files": 27
+    }
+  ],
+  "details": {},
+  "date": "2026-12-31T11:35:05.816657+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1020-azure",
+  "run": "52957077428",
+  "revision": "e21d5d3deb538472bc94c86b07679982da357ac2"
+}

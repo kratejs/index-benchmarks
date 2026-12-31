@@ -1,0 +1,44 @@
+{
+  "ranked": false,
+  "track": "web",
+  "cohort": "article",
+  "tool": "fresh",
+  "version": "2.3.3",
+  "scope": "Linux x64. Fresh HTML route, Deno standalone executable. One heading in Chromium. Five fresh contexts after warmup. Heading must be visible. Independent runners and rendering modes, no index score.",
+  "samples": [
+    {
+      "ttfb_ms": 2,
+      "fcp_ms": 16,
+      "dom_loaded_ms": 9.69999999999709
+    },
+    {
+      "ttfb_ms": 1.5,
+      "fcp_ms": 12,
+      "dom_loaded_ms": 6.2000000000116415
+    },
+    {
+      "ttfb_ms": 1.2999999999883585,
+      "fcp_ms": 28,
+      "dom_loaded_ms": 9.39999999999418
+    },
+    {
+      "ttfb_ms": 2.1999999999970896,
+      "fcp_ms": 20,
+      "dom_loaded_ms": 9.099999999991269
+    },
+    {
+      "ttfb_ms": 1.4000000000087311,
+      "fcp_ms": 24,
+      "dom_loaded_ms": 10.80000000000291
+    }
+  ],
+  "details": {
+    "browser": "161.0.8219.4"
+  },
+  "date": "2026-12-31T11:32:13.516347+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1020-azure",
+  "run": "52956829497",
+  "revision": "8b8ad141480ec071eb0bf9284112b1c610c55e5a"
+}

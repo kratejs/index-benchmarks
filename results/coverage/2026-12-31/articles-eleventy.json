@@ -1,0 +1,45 @@
+{
+  "ranked": false,
+  "track": "tooling",
+  "cohort": "articles",
+  "tool": "eleventy",
+  "version": "3.2.0",
+  "scope": "100 Markdown pages on Intel iMac. Output cleared between builds, caches retained. One warmup, five measured builds in rotating order. HTML size covers the 100 verified articles.",
+  "samples": [
+    {
+      "build_ms": 533.3963819999781,
+      "pages_per_second": 187.4778370731508,
+      "html_kib": 129.5703125
+    },
+    {
+      "build_ms": 598.1361110000307,
+      "pages_per_second": 167.18602699443917,
+      "html_kib": 129.5703125
+    },
+    {
+      "build_ms": 461.5137869999444,
+      "pages_per_second": 216.67825061098782,
+      "html_kib": 129.5703125
+    },
+    {
+      "build_ms": 424.1085630000043,
+      "pages_per_second": 235.78868413463036,
+      "html_kib": 129.5703125
+    },
+    {
+      "build_ms": 472.00298000007024,
+      "pages_per_second": 211.86306916957415,
+      "html_kib": 129.5703125
+    }
+  ],
+  "details": {
+    "sha256": "5d69befe5c70778709f7a81c2230097eb89c2cab7437f0846a1b65e7472c83c0",
+    "node": "v24.24.0"
+  },
+  "date": "2026-12-31T11:23:58.807575+00:00",
+  "os": "Darwin",
+  "arch": "x86_64",
+  "release": "25.6.0",
+  "run": null,
+  "revision": null
+}

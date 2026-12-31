@@ -1,0 +1,44 @@
+{
+  "ranked": false,
+  "track": "web",
+  "cohort": "article",
+  "tool": "qwik-city",
+  "version": "1.20.5",
+  "scope": "Linux x64. HTML route, esbuild entry bundle with external packages. One heading in Chromium. Five fresh contexts after warmup. Heading must be visible. Independent runners and rendering modes, no index score.",
+  "samples": [
+    {
+      "ttfb_ms": 2.299999999930151,
+      "fcp_ms": 24,
+      "dom_loaded_ms": 9.099999999976717
+    },
+    {
+      "ttfb_ms": 2.400000000023283,
+      "fcp_ms": 24,
+      "dom_loaded_ms": 7
+    },
+    {
+      "ttfb_ms": 1.900000000023283,
+      "fcp_ms": 20,
+      "dom_loaded_ms": 6.699999999953434
+    },
+    {
+      "ttfb_ms": 1.900000000023283,
+      "fcp_ms": 24,
+      "dom_loaded_ms": 7.600000000093132
+    },
+    {
+      "ttfb_ms": 1.599999999976717,
+      "fcp_ms": 12,
+      "dom_loaded_ms": 7.900000000023283
+    }
+  ],
+  "details": {
+    "browser": "161.0.8219.4"
+  },
+  "date": "2026-12-31T11:32:07.742898+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1018-aws",
+  "run": "52956829497",
+  "revision": "8b8ad141480ec071eb0bf9284112b1c610c55e5a"
+}

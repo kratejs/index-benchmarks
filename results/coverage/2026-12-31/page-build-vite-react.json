@@ -1,0 +1,32 @@
+{
+  "ranked": false,
+  "track": "tooling",
+  "cohort": "page-build",
+  "tool": "vite-react",
+  "version": "8.4.6",
+  "scope": "Linux x64. Vite client build. Three builds after warmup, output cleared and caches retained. Verified final page. Output sizes exclude dependencies outside the build directory.",
+  "samples": [
+    {
+      "build_ms": 264.9731039999921,
+      "output_kib": 213.248046875,
+      "files": 2
+    },
+    {
+      "build_ms": 266.4068669999864,
+      "output_kib": 213.248046875,
+      "files": 2
+    },
+    {
+      "build_ms": 264.3668890000015,
+      "output_kib": 213.248046875,
+      "files": 2
+    }
+  ],
+  "details": {},
+  "date": "2026-12-31T11:30:43.616762+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1020-azure",
+  "run": "52956574318",
+  "revision": "67d00735d22082ce087834728a4b2e53296547b1"
+}

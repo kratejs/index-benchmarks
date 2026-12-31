@@ -1,0 +1,44 @@
+{
+  "ranked": false,
+  "track": "web",
+  "cohort": "article",
+  "tool": "tanstack-start",
+  "version": "1.170.3",
+  "scope": "Linux x64. TanStack Start Vite server rendering. One heading in Chromium. Five fresh contexts after warmup. Heading must be visible. Independent runners and rendering modes, no index score.",
+  "samples": [
+    {
+      "ttfb_ms": 3.3999999999941792,
+      "fcp_ms": 36,
+      "dom_loaded_ms": 10.699999999982538
+    },
+    {
+      "ttfb_ms": 2.7000000000116415,
+      "fcp_ms": 28,
+      "dom_loaded_ms": 11.60000000000582
+    },
+    {
+      "ttfb_ms": 3.1000000000058208,
+      "fcp_ms": 24,
+      "dom_loaded_ms": 11.199999999982538
+    },
+    {
+      "ttfb_ms": 3,
+      "fcp_ms": 32,
+      "dom_loaded_ms": 12.10000000000582
+    },
+    {
+      "ttfb_ms": 3.1999999999825377,
+      "fcp_ms": 24,
+      "dom_loaded_ms": 12.10000000000582
+    }
+  ],
+  "details": {
+    "browser": "161.0.8219.4"
+  },
+  "date": "2026-12-31T11:30:45.794871+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1018-aws",
+  "run": "52956574318",
+  "revision": "67d00735d22082ce087834728a4b2e53296547b1"
+}

@@ -30,6 +30,8 @@ jobs:
         run: python -B -m unittest discover -s tests
       - name: Validate retained diagnostic records
         run: python -B -m automation.check_diagnostics
+      - name: Validate unranked product measurements
+        run: python -B automation/coverage/verify.py
       - name: Check historical inputs and the public results payload
         run: |
           python -B tools/build.py --check

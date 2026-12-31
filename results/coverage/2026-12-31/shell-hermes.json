@@ -1,0 +1,64 @@
+{
+  "ranked": false,
+  "track": "engine",
+  "cohort": "shell",
+  "tool": "hermes",
+  "version": "0.13.0",
+  "scope": "Linux x64. Eight fresh processes per task after warmup, rotating order. Each latency includes shell startup. V8 uses Node.js. Exact checksums required for 1,000 JSON round trips and 4,096 sorted integers.",
+  "samples": [
+    {
+      "launch_ms": 3.8032820000069023,
+      "json_ms": 4.21273699998892,
+      "sort_ms": 6.73766999999259
+    },
+    {
+      "launch_ms": 3.720001999994338,
+      "json_ms": 4.12282199999936,
+      "sort_ms": 6.589051000005952
+    },
+    {
+      "launch_ms": 2.581552000009424,
+      "json_ms": 5.560650999996142,
+      "sort_ms": 6.584258999993153
+    },
+    {
+      "launch_ms": 2.616836000001399,
+      "json_ms": 4.989864000009447,
+      "sort_ms": 7.2181809999989355
+    },
+    {
+      "launch_ms": 3.2660150000083377,
+      "json_ms": 4.06498499999941,
+      "sort_ms": 6.593251999987615
+    },
+    {
+      "launch_ms": 2.548977999992985,
+      "json_ms": 4.852728000003026,
+      "sort_ms": 7.017880999995896
+    },
+    {
+      "launch_ms": 4.287734999991244,
+      "json_ms": 4.25916700000073,
+      "sort_ms": 6.641986000005318
+    },
+    {
+      "launch_ms": 3.1542879999904017,
+      "json_ms": 6.696843000000285,
+      "sort_ms": 7.503044000003456
+    }
+  ],
+  "details": {
+    "shell": "./hermes",
+    "checksums": {
+      "launch_ms": 42,
+      "json_ms": 505500,
+      "sort_ms": 22906490880
+    }
+  },
+  "date": "2026-12-31T11:27:32.362279+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1020-azure",
+  "run": "52956119620",
+  "revision": "094f8f1e9a785e0189bb3821d9d21f5df8942943"
+}

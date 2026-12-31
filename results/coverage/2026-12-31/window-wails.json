@@ -1,0 +1,29 @@
+{
+  "ranked": false,
+  "track": "native",
+  "cohort": "window",
+  "tool": "wails",
+  "version": "2.17.8",
+  "scope": "Linux Xvfb software rendering. Median of three launches after warmup. Includes screenshot polling until 30,000 green pixels appear, then total session RSS after two seconds. Shared pages can count twice. Independent runners.",
+  "samples": [
+    {
+      "marker_ms": 272.5829100000112,
+      "session_rss_mib": 358.95703125
+    },
+    {
+      "marker_ms": 270.88696600000617,
+      "session_rss_mib": 352.19921875
+    },
+    {
+      "marker_ms": 280.476359000005,
+      "session_rss_mib": 359.38671875
+    }
+  ],
+  "details": {},
+  "date": "2026-12-31T11:30:12.478144+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1020-azure",
+  "run": "52956413995",
+  "revision": "5a001d93218879bba1137d4f46cfecbb6a43407a"
+}

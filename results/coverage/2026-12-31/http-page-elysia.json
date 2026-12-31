@@ -1,0 +1,45 @@
+{
+  "ranked": false,
+  "track": "server",
+  "cohort": "http-page",
+  "tool": "elysia",
+  "version": "1.4.34",
+  "scope": "Intel iMac, Bun 1.5.0. JSON route with 20 items. Sequential loopback GET, 100 warmups and 5 batches of 100. Status and response marker checked every time. Includes client cost. No concurrency or saturation test.",
+  "samples": [
+    {
+      "request_p95_ms": 0.3000760000304581,
+      "request_median_ms": 0.1714504999199562,
+      "body_kib": 0.4931640625
+    },
+    {
+      "request_p95_ms": 0.3556669998943107,
+      "request_median_ms": 0.21765450003385922,
+      "body_kib": 0.4931640625
+    },
+    {
+      "request_p95_ms": 0.2489990001777187,
+      "request_median_ms": 0.21671299998615723,
+      "body_kib": 0.4931640625
+    },
+    {
+      "request_p95_ms": 0.23272300018106762,
+      "request_median_ms": 0.21708100018713594,
+      "body_kib": 0.4931640625
+    },
+    {
+      "request_p95_ms": 0.42406900001878967,
+      "request_median_ms": 0.2238499998838961,
+      "body_kib": 0.4931640625
+    }
+  ],
+  "details": {
+    "path": "/",
+    "verified": 600
+  },
+  "date": "2026-12-31T11:28:05.370161+00:00",
+  "os": "Darwin",
+  "arch": "x86_64",
+  "release": "25.6.0",
+  "run": null,
+  "revision": null
+}

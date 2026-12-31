@@ -21,6 +21,7 @@ The [pilot](results/pilot.json) covers seven frameworks, six applications and [5
 | --- | --- |
 | [results/](results/) | Study scores, raw replay outputs, reports, quality and capability checks |
 | [results/diagnostics/](results/diagnostics/) | Separate, unranked Linux and Intel iMac observations, including repeated sessions |
+| [results/coverage/](results/coverage/) | [Unranked product checks](automation/coverage/) with per-run samples from CI and Intel iMac |
 | [results/web/](results/web/) | Browser data generated from the measurements |
 | [results/catalogue-metadata.json](results/catalogue-metadata.json) | Historical study metadata, metric definitions and dated dataset references |
 | [evidence/](evidence/) | Original evidence bundles, controls, archive parts and SHA-256 checksums |

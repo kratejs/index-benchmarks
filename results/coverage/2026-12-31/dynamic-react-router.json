@@ -1,0 +1,44 @@
+{
+  "ranked": false,
+  "track": "server",
+  "cohort": "dynamic",
+  "tool": "react-router",
+  "version": "8.5.5",
+  "scope": "Production SSR on separate Linux runners. Five 40-user bursts after warmup. The client checks all personalized responses. P95 from request issue, burst time from the shared start barrier.",
+  "samples": [
+    {
+      "request_p95_ms": 47.798436999983096,
+      "first_byte_p95_ms": 45.434595999950034,
+      "burst_ms": 48.10727200015208
+    },
+    {
+      "request_p95_ms": 40.47958299997845,
+      "first_byte_p95_ms": 38.75816400000076,
+      "burst_ms": 42.07453000003625
+    },
+    {
+      "request_p95_ms": 41.00773400000435,
+      "first_byte_p95_ms": 38.56769499998336,
+      "burst_ms": 41.24445799993737
+    },
+    {
+      "request_p95_ms": 41.158996999911324,
+      "first_byte_p95_ms": 38.84482900002695,
+      "burst_ms": 41.434446000039316
+    },
+    {
+      "request_p95_ms": 39.280509000036545,
+      "first_byte_p95_ms": 38.042320000158725,
+      "burst_ms": 40.484863000074256
+    }
+  ],
+  "details": {
+    "verified": 240
+  },
+  "date": "2026-12-31T11:30:59.004306+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1018-aws",
+  "run": "52956685470",
+  "revision": "ce79f119ec312b3efae9bc32baafba6f0736958b"
+}

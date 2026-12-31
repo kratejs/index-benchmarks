@@ -1,0 +1,45 @@
+{
+  "ranked": false,
+  "track": "server",
+  "cohort": "http-page",
+  "tool": "solidstart",
+  "version": "2.2.6",
+  "scope": "Linux x64. SolidStart Vite server rendering. Sequential loopback GET, 100 warmups and 5 batches of 100. Status and response marker checked every time. Includes client cost. No concurrency or saturation test.",
+  "samples": [
+    {
+      "request_p95_ms": 1.572500999998283,
+      "request_median_ms": 1.4471235000002025,
+      "body_kib": 0.71484375
+    },
+    {
+      "request_p95_ms": 1.5212029999958077,
+      "request_median_ms": 1.4132000000017797,
+      "body_kib": 0.71484375
+    },
+    {
+      "request_p95_ms": 1.5061499999973194,
+      "request_median_ms": 1.4474365000012313,
+      "body_kib": 0.71484375
+    },
+    {
+      "request_p95_ms": 1.5033970000004615,
+      "request_median_ms": 1.3931890000016267,
+      "body_kib": 0.71484375
+    },
+    {
+      "request_p95_ms": 1.7350669999984802,
+      "request_median_ms": 1.3508555000001365,
+      "body_kib": 0.71484375
+    }
+  ],
+  "details": {
+    "path": "/",
+    "verified": 600
+  },
+  "date": "2026-12-31T11:30:23.379758+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1020-azure",
+  "run": "52956574318",
+  "revision": "67d00735d22082ce087834728a4b2e53296547b1"
+}

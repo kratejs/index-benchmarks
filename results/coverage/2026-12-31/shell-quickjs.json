@@ -1,0 +1,64 @@
+{
+  "ranked": false,
+  "track": "engine",
+  "cohort": "shell",
+  "tool": "quickjs",
+  "version": "2026-06-04",
+  "scope": "Linux x64. Eight fresh processes per task after warmup, rotating order. Each latency includes shell startup. V8 uses Node.js. Exact checksums required for 1,000 JSON round trips and 4,096 sorted integers.",
+  "samples": [
+    {
+      "launch_ms": 1.2874140000036505,
+      "json_ms": 3.2435209999874814,
+      "sort_ms": 3.40320099999758
+    },
+    {
+      "launch_ms": 1.2676840000125367,
+      "json_ms": 4.694154999995703,
+      "sort_ms": 3.0056449999875667
+    },
+    {
+      "launch_ms": 1.299131000010334,
+      "json_ms": 2.899514999995745,
+      "sort_ms": 2.727816999993138
+    },
+    {
+      "launch_ms": 1.293563000004383,
+      "json_ms": 2.879354999990369,
+      "sort_ms": 2.8150379999942743
+    },
+    {
+      "launch_ms": 2.802879999990182,
+      "json_ms": 3.680141999993225,
+      "sort_ms": 2.928248000003464
+    },
+    {
+      "launch_ms": 1.2712890000017296,
+      "json_ms": 2.9304520000010825,
+      "sort_ms": 2.755488999994782
+    },
+    {
+      "launch_ms": 1.2608840000041255,
+      "json_ms": 4.47278800000106,
+      "sort_ms": 3.105579000006742
+    },
+    {
+      "launch_ms": 1.536478000005559,
+      "json_ms": 3.3370120000029146,
+      "sort_ms": 2.8244619999924225
+    }
+  ],
+  "details": {
+    "shell": "./quickjs-2026-06-04/qjs",
+    "checksums": {
+      "launch_ms": 42,
+      "json_ms": 505500,
+      "sort_ms": 22906490880
+    }
+  },
+  "date": "2026-12-31T11:27:32.270892+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1020-azure",
+  "run": "52956119620",
+  "revision": "094f8f1e9a785e0189bb3821d9d21f5df8942943"
+}

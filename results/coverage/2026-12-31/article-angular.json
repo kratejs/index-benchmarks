@@ -1,0 +1,44 @@
+{
+  "ranked": false,
+  "track": "web",
+  "cohort": "article",
+  "tool": "angular",
+  "version": "22.3.4",
+  "scope": "Linux x64. Angular CLI production client application. One heading in Chromium. Five fresh contexts after warmup. Heading must be visible. Independent runners and rendering modes, no index score.",
+  "samples": [
+    {
+      "ttfb_ms": 2.8999999999068677,
+      "fcp_ms": 32,
+      "dom_loaded_ms": 25.09999999962747
+    },
+    {
+      "ttfb_ms": 2.1000000000931323,
+      "fcp_ms": 40,
+      "dom_loaded_ms": 23.200000000186265
+    },
+    {
+      "ttfb_ms": 2.1999999997206032,
+      "fcp_ms": 36,
+      "dom_loaded_ms": 20.09999999962747
+    },
+    {
+      "ttfb_ms": 2,
+      "fcp_ms": 24,
+      "dom_loaded_ms": 20
+    },
+    {
+      "ttfb_ms": 3.6000000000931323,
+      "fcp_ms": 40,
+      "dom_loaded_ms": 23.800000000279397
+    }
+  ],
+  "details": {
+    "browser": "161.0.8219.4"
+  },
+  "date": "2026-12-31T11:32:11.341044+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1018-aws",
+  "run": "52956829497",
+  "revision": "8b8ad141480ec071eb0bf9284112b1c610c55e5a"
+}

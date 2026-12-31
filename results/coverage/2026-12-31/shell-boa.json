@@ -1,0 +1,64 @@
+{
+  "ranked": false,
+  "track": "engine",
+  "cohort": "shell",
+  "tool": "boa",
+  "version": "0.22",
+  "scope": "Linux x64. Eight fresh processes per task after warmup, rotating order. Each latency includes shell startup. V8 uses Node.js. Exact checksums required for 1,000 JSON round trips and 4,096 sorted integers.",
+  "samples": [
+    {
+      "launch_ms": 9.035279999991985,
+      "json_ms": 28.736272000003282,
+      "sort_ms": 22.97659900000326
+    },
+    {
+      "launch_ms": 9.236526999998773,
+      "json_ms": 29.081595000008065,
+      "sort_ms": 22.918818000007946
+    },
+    {
+      "launch_ms": 8.507217000001788,
+      "json_ms": 28.823310999996465,
+      "sort_ms": 23.047356000006403
+    },
+    {
+      "launch_ms": 10.025562000009813,
+      "json_ms": 28.704387999994196,
+      "sort_ms": 22.939909000001535
+    },
+    {
+      "launch_ms": 8.328228999999965,
+      "json_ms": 30.25677399999438,
+      "sort_ms": 23.585284000006368
+    },
+    {
+      "launch_ms": 8.669416000003594,
+      "json_ms": 28.85117799999648,
+      "sort_ms": 23.30821299999286
+    },
+    {
+      "launch_ms": 8.703246999999692,
+      "json_ms": 28.94968600000425,
+      "sort_ms": 23.25707600000726
+    },
+    {
+      "launch_ms": 8.572455000006585,
+      "json_ms": 29.231273999997143,
+      "sort_ms": 23.75354699999832
+    }
+  ],
+  "details": {
+    "shell": "./boa",
+    "checksums": {
+      "launch_ms": 42,
+      "json_ms": 505500,
+      "sort_ms": 22906490880
+    }
+  },
+  "date": "2026-12-31T11:27:32.344531+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1020-azure",
+  "run": "52956119620",
+  "revision": "094f8f1e9a785e0189bb3821d9d21f5df8942943"
+}

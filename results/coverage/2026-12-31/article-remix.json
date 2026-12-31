@@ -1,0 +1,44 @@
+{
+  "ranked": false,
+  "track": "web",
+  "cohort": "article",
+  "tool": "remix",
+  "version": "3.5.0",
+  "scope": "Linux x64. HTML route, esbuild entry bundle with external packages. One heading in Chromium. Five fresh contexts after warmup. Heading must be visible. Independent runners and rendering modes, no index score.",
+  "samples": [
+    {
+      "ttfb_ms": 2.1999999999970896,
+      "fcp_ms": 24,
+      "dom_loaded_ms": 8.19999999999709
+    },
+    {
+      "ttfb_ms": 2.2000000000043656,
+      "fcp_ms": 24,
+      "dom_loaded_ms": 9.200000000004366
+    },
+    {
+      "ttfb_ms": 2.599999999998545,
+      "fcp_ms": 32,
+      "dom_loaded_ms": 8.30000000000291
+    },
+    {
+      "ttfb_ms": 2.900000000001455,
+      "fcp_ms": 20,
+      "dom_loaded_ms": 9.69999999999709
+    },
+    {
+      "ttfb_ms": 2,
+      "fcp_ms": 28,
+      "dom_loaded_ms": 8.39999999999418
+    }
+  ],
+  "details": {
+    "browser": "161.0.8219.4"
+  },
+  "date": "2026-12-31T11:30:08.742209+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1020-azure",
+  "run": "52956574318",
+  "revision": "67d00735d22082ce087834728a4b2e53296547b1"
+}

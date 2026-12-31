@@ -1,0 +1,64 @@
+{
+  "ranked": false,
+  "track": "engine",
+  "cohort": "shell",
+  "tool": "jerryscript",
+  "version": "3.0.0",
+  "scope": "Linux x64. Eight fresh processes per task after warmup, rotating order. Each latency includes shell startup. V8 uses Node.js. Exact checksums required for 1,000 JSON round trips and 4,096 sorted integers.",
+  "samples": [
+    {
+      "launch_ms": 0.9786299999916537,
+      "json_ms": 3.1696899999928974,
+      "sort_ms": 5.3691789999987805
+    },
+    {
+      "launch_ms": 0.9456699999930152,
+      "json_ms": 3.005725000008397,
+      "sort_ms": 5.050389999993854
+    },
+    {
+      "launch_ms": 0.8911289999957717,
+      "json_ms": 3.002809999998135,
+      "sort_ms": 6.106997999992814
+    },
+    {
+      "launch_ms": 0.9529219999961924,
+      "json_ms": 3.186585999998215,
+      "sort_ms": 3.6317550000006804
+    },
+    {
+      "launch_ms": 0.9222449999981563,
+      "json_ms": 3.031953999993675,
+      "sort_ms": 4.549232000002235
+    },
+    {
+      "launch_ms": 0.8765959999976758,
+      "json_ms": 3.0165310000001,
+      "sort_ms": 5.308157000001756
+    },
+    {
+      "launch_ms": 0.9104969999924606,
+      "json_ms": 3.0230609999932767,
+      "sort_ms": 3.593897000001789
+    },
+    {
+      "launch_ms": 1.165410000012912,
+      "json_ms": 3.3668970000064746,
+      "sort_ms": 3.630853999993633
+    }
+  ],
+  "details": {
+    "shell": "./jerryscript-3.0.0/build/bin/jerry",
+    "checksums": {
+      "launch_ms": 42,
+      "json_ms": 505500,
+      "sort_ms": 22906490880
+    }
+  },
+  "date": "2026-12-31T11:27:32.370754+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1020-azure",
+  "run": "52956119620",
+  "revision": "094f8f1e9a785e0189bb3821d9d21f5df8942943"
+}

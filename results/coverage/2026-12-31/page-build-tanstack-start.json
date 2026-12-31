@@ -1,0 +1,32 @@
+{
+  "ranked": false,
+  "track": "tooling",
+  "cohort": "page-build",
+  "tool": "tanstack-start",
+  "version": "1.170.3",
+  "scope": "Linux x64. TanStack Start Vite server rendering. Three builds after warmup, output cleared and caches retained. Verified final page. Output sizes exclude dependencies outside the build directory.",
+  "samples": [
+    {
+      "build_ms": 666.211689000022,
+      "output_kib": 428.8916015625,
+      "files": 8
+    },
+    {
+      "build_ms": 665.1941770000178,
+      "output_kib": 428.8916015625,
+      "files": 8
+    },
+    {
+      "build_ms": 665.4361489999872,
+      "output_kib": 428.8916015625,
+      "files": 8
+    }
+  ],
+  "details": {},
+  "date": "2026-12-31T11:30:45.817708+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1018-aws",
+  "run": "52956574318",
+  "revision": "67d00735d22082ce087834728a4b2e53296547b1"
+}

@@ -1,0 +1,32 @@
+{
+  "ranked": false,
+  "track": "tooling",
+  "cohort": "page-build",
+  "tool": "remix",
+  "version": "3.5.0",
+  "scope": "Linux x64. HTML route, esbuild entry bundle with external packages. Three builds after warmup, output cleared and caches retained. Verified final page. Output sizes exclude dependencies outside the build directory.",
+  "samples": [
+    {
+      "build_ms": 7.534619000004739,
+      "output_kib": 1.1533203125,
+      "files": 1
+    },
+    {
+      "build_ms": 7.570613999995146,
+      "output_kib": 1.1533203125,
+      "files": 1
+    },
+    {
+      "build_ms": 7.526051000006362,
+      "output_kib": 1.1533203125,
+      "files": 1
+    }
+  ],
+  "details": {},
+  "date": "2026-12-31T11:30:08.768955+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1020-azure",
+  "run": "52956574318",
+  "revision": "67d00735d22082ce087834728a4b2e53296547b1"
+}

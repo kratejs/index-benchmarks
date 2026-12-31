@@ -1,0 +1,32 @@
+{
+  "ranked": false,
+  "track": "tooling",
+  "cohort": "page-build",
+  "tool": "qwik-city",
+  "version": "1.20.5",
+  "scope": "Linux x64. HTML route, esbuild entry bundle with external packages. Three builds after warmup, output cleared and caches retained. Verified final page. Output sizes exclude dependencies outside the build directory.",
+  "samples": [
+    {
+      "build_ms": 7.533004999913828,
+      "output_kib": 1.8330078125,
+      "files": 1
+    },
+    {
+      "build_ms": 7.480009999994763,
+      "output_kib": 1.8330078125,
+      "files": 1
+    },
+    {
+      "build_ms": 7.453157999975701,
+      "output_kib": 1.8330078125,
+      "files": 1
+    }
+  ],
+  "details": {},
+  "date": "2026-12-31T11:32:07.761930+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1018-aws",
+  "run": "52956829497",
+  "revision": "8b8ad141480ec071eb0bf9284112b1c610c55e5a"
+}

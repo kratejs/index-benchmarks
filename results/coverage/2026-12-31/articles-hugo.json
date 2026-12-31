@@ -1,0 +1,45 @@
+{
+  "ranked": false,
+  "track": "tooling",
+  "cohort": "articles",
+  "tool": "hugo",
+  "version": "0.173.2",
+  "scope": "100 Markdown pages on Intel iMac. Output cleared between builds, caches retained. One warmup, five measured builds in rotating order. HTML size covers the 100 verified articles.",
+  "samples": [
+    {
+      "build_ms": 93.17570100006378,
+      "pages_per_second": 1073.2411876346555,
+      "html_kib": 132.978515625
+    },
+    {
+      "build_ms": 91.88787800007958,
+      "pages_per_second": 1088.2828309509268,
+      "html_kib": 132.978515625
+    },
+    {
+      "build_ms": 100.60834500006877,
+      "pages_per_second": 993.9533345860291,
+      "html_kib": 132.978515625
+    },
+    {
+      "build_ms": 71.22526499995274,
+      "pages_per_second": 1403.9961802889234,
+      "html_kib": 132.978515625
+    },
+    {
+      "build_ms": 58.358956999995826,
+      "pages_per_second": 1713.5330228744006,
+      "html_kib": 132.978515625
+    }
+  ],
+  "details": {
+    "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0",
+    "node": "v24.24.0"
+  },
+  "date": "2026-12-31T11:23:58.271886+00:00",
+  "os": "Darwin",
+  "arch": "x86_64",
+  "release": "25.6.0",
+  "run": null,
+  "revision": null
+}

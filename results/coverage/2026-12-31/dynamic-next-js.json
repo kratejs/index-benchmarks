@@ -1,0 +1,44 @@
+{
+  "ranked": false,
+  "track": "server",
+  "cohort": "dynamic",
+  "tool": "next-js",
+  "version": "16.5.3",
+  "scope": "Production SSR on separate Linux runners. Five 40-user bursts after warmup. The client checks all personalized responses. P95 from request issue, burst time from the shared start barrier.",
+  "samples": [
+    {
+      "request_p95_ms": 122.57892600001696,
+      "first_byte_p95_ms": 122.14564200002087,
+      "burst_ms": 122.8262500000028
+    },
+    {
+      "request_p95_ms": 116.18431800002327,
+      "first_byte_p95_ms": 114.68593500001134,
+      "burst_ms": 116.75030200001402
+    },
+    {
+      "request_p95_ms": 107.29383000000325,
+      "first_byte_p95_ms": 105.87579999997843,
+      "burst_ms": 107.89734099995485
+    },
+    {
+      "request_p95_ms": 105.57299800001374,
+      "first_byte_p95_ms": 105.05523599999833,
+      "burst_ms": 106.00244599999087
+    },
+    {
+      "request_p95_ms": 86.46981300000789,
+      "first_byte_p95_ms": 84.69053699997175,
+      "burst_ms": 87.06223699999782
+    }
+  ],
+  "details": {
+    "verified": 240
+  },
+  "date": "2026-12-31T11:30:58.965664+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1020-azure",
+  "run": "52956685470",
+  "revision": "ce79f119ec312b3efae9bc32baafba6f0736958b"
+}

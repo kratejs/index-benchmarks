@@ -1,0 +1,45 @@
+{
+  "ranked": false,
+  "track": "server",
+  "cohort": "http-page",
+  "tool": "tanstack-start",
+  "version": "1.170.3",
+  "scope": "Linux x64. TanStack Start Vite server rendering. Sequential loopback GET, 100 warmups and 5 batches of 100. Status and response marker checked every time. Includes client cost. No concurrency or saturation test.",
+  "samples": [
+    {
+      "request_p95_ms": 1.1603760000014063,
+      "request_median_ms": 0.8555459999968207,
+      "body_kib": 1.1318359375
+    },
+    {
+      "request_p95_ms": 1.1300110000149743,
+      "request_median_ms": 0.8384245000030432,
+      "body_kib": 1.1318359375
+    },
+    {
+      "request_p95_ms": 0.9397830000068552,
+      "request_median_ms": 0.7250925000050756,
+      "body_kib": 1.1318359375
+    },
+    {
+      "request_p95_ms": 0.7574019999765369,
+      "request_median_ms": 0.6336940000011282,
+      "body_kib": 1.1318359375
+    },
+    {
+      "request_p95_ms": 0.8747520000156328,
+      "request_median_ms": 0.5628129999877274,
+      "body_kib": 1.1318359375
+    }
+  ],
+  "details": {
+    "path": "/",
+    "verified": 600
+  },
+  "date": "2026-12-31T11:30:44.600816+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1018-aws",
+  "run": "52956574318",
+  "revision": "67d00735d22082ce087834728a4b2e53296547b1"
+}

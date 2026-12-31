@@ -1,0 +1,44 @@
+{
+  "ranked": false,
+  "track": "web",
+  "cohort": "article",
+  "tool": "solidstart",
+  "version": "2.2.6",
+  "scope": "Linux x64. SolidStart Vite server rendering. One heading in Chromium. Five fresh contexts after warmup. Heading must be visible. Independent runners and rendering modes, no index score.",
+  "samples": [
+    {
+      "ttfb_ms": 3.6999999999970896,
+      "fcp_ms": 24,
+      "dom_loaded_ms": 12.400000000001455
+    },
+    {
+      "ttfb_ms": 3.400000000001455,
+      "fcp_ms": 20,
+      "dom_loaded_ms": 13.30000000000291
+    },
+    {
+      "ttfb_ms": 3.3000000000029104,
+      "fcp_ms": 20,
+      "dom_loaded_ms": 12.5
+    },
+    {
+      "ttfb_ms": 3.1000000000058208,
+      "fcp_ms": 16,
+      "dom_loaded_ms": 10.200000000004366
+    },
+    {
+      "ttfb_ms": 3.2999999999956344,
+      "fcp_ms": 36,
+      "dom_loaded_ms": 9.099999999998545
+    }
+  ],
+  "details": {
+    "browser": "161.0.8219.4"
+  },
+  "date": "2026-12-31T11:30:24.282469+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1020-azure",
+  "run": "52956574318",
+  "revision": "67d00735d22082ce087834728a4b2e53296547b1"
+}

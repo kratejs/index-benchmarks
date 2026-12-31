@@ -1,0 +1,29 @@
+{
+  "ranked": false,
+  "track": "native",
+  "cohort": "window",
+  "tool": "avalonia",
+  "version": "12.2.2",
+  "scope": "Linux Xvfb software rendering. Median of three launches after warmup. Includes screenshot polling until 30,000 green pixels appear, then total session RSS after two seconds. Shared pages can count twice. Independent runners.",
+  "samples": [
+    {
+      "marker_ms": 731.3796769999499,
+      "session_rss_mib": 144.82421875
+    },
+    {
+      "marker_ms": 716.9944849999865,
+      "session_rss_mib": 144.57421875
+    },
+    {
+      "marker_ms": 729.0913950000686,
+      "session_rss_mib": 144.83203125
+    }
+  ],
+  "details": {},
+  "date": "2026-12-31T11:32:42.815981+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1020-azure",
+  "run": "52956228925",
+  "revision": "18c75a26999915abf963850b7f67e9db0c54991a"
+}

@@ -1,0 +1,44 @@
+{
+  "ranked": false,
+  "track": "web",
+  "cohort": "article",
+  "tool": "gatsby",
+  "version": "5.16.3",
+  "scope": "Linux x64. Gatsby static production page. One heading in Chromium. Five fresh contexts after warmup. Heading must be visible. Independent runners and rendering modes, no index score.",
+  "samples": [
+    {
+      "ttfb_ms": 1.6000000000058208,
+      "fcp_ms": 20,
+      "dom_loaded_ms": 9.39999999999418
+    },
+    {
+      "ttfb_ms": 3.8999999999941792,
+      "fcp_ms": 32,
+      "dom_loaded_ms": 12.799999999988358
+    },
+    {
+      "ttfb_ms": 3,
+      "fcp_ms": 24,
+      "dom_loaded_ms": 12.5
+    },
+    {
+      "ttfb_ms": 2.6999999999825377,
+      "fcp_ms": 28,
+      "dom_loaded_ms": 12.599999999976717
+    },
+    {
+      "ttfb_ms": 2.599999999976717,
+      "fcp_ms": 20,
+      "dom_loaded_ms": 10.39999999999418
+    }
+  ],
+  "details": {
+    "browser": "161.0.8219.4"
+  },
+  "date": "2026-12-31T11:35:05.789066+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1020-azure",
+  "run": "52957077428",
+  "revision": "e21d5d3deb538472bc94c86b07679982da357ac2"
+}

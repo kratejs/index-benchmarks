@@ -1,0 +1,45 @@
+{
+  "ranked": false,
+  "track": "server",
+  "cohort": "http-page",
+  "tool": "remix",
+  "version": "3.5.0",
+  "scope": "Linux x64. HTML route, esbuild entry bundle with external packages. Sequential loopback GET, 100 warmups and 5 batches of 100. Status and response marker checked every time. Includes client cost. No concurrency or saturation test.",
+  "samples": [
+    {
+      "request_p95_ms": 0.3587200000012558,
+      "request_median_ms": 0.26643400000025963,
+      "body_kib": 0.09375
+    },
+    {
+      "request_p95_ms": 0.34686200000066947,
+      "request_median_ms": 0.2691325000014899,
+      "body_kib": 0.09375
+    },
+    {
+      "request_p95_ms": 0.2751869999997325,
+      "request_median_ms": 0.13383850000181496,
+      "body_kib": 0.09375
+    },
+    {
+      "request_p95_ms": 0.29880700000006755,
+      "request_median_ms": 0.13816999999605173,
+      "body_kib": 0.09375
+    },
+    {
+      "request_p95_ms": 0.446264999993673,
+      "request_median_ms": 0.1504180000004851,
+      "body_kib": 0.09375
+    }
+  ],
+  "details": {
+    "path": "/",
+    "verified": 600
+  },
+  "date": "2026-12-31T11:30:07.888571+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1020-azure",
+  "run": "52956574318",
+  "revision": "67d00735d22082ce087834728a4b2e53296547b1"
+}

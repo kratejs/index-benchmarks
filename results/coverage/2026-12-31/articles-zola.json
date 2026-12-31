@@ -1,0 +1,45 @@
+{
+  "ranked": false,
+  "track": "tooling",
+  "cohort": "articles",
+  "tool": "zola",
+  "version": "0.23.6",
+  "scope": "100 Markdown pages on Intel iMac. Output cleared between builds, caches retained. One warmup, five measured builds in rotating order. HTML size covers the 100 verified articles.",
+  "samples": [
+    {
+      "build_ms": 55.46912499994505,
+      "pages_per_second": 1802.8047134347091,
+      "html_kib": 132.978515625
+    },
+    {
+      "build_ms": 64.5192560000396,
+      "pages_per_second": 1549.92487824005,
+      "html_kib": 132.978515625
+    },
+    {
+      "build_ms": 35.95235800003138,
+      "pages_per_second": 2781.4587293526815,
+      "html_kib": 132.978515625
+    },
+    {
+      "build_ms": 51.708162000068114,
+      "pages_per_second": 1933.9306626266907,
+      "html_kib": 132.978515625
+    },
+    {
+      "build_ms": 44.745189000082064,
+      "pages_per_second": 2234.8771395248014,
+      "html_kib": 132.978515625
+    }
+  ],
+  "details": {
+    "sha256": "b23ffc239edf4ef264935aad6e961001a45931eb501fed5f6b64f22570aa9ac0",
+    "node": "v24.24.0"
+  },
+  "date": "2026-12-31T11:23:58.162610+00:00",
+  "os": "Darwin",
+  "arch": "x86_64",
+  "release": "25.6.0",
+  "run": null,
+  "revision": null
+}
