@@ -270,10 +270,21 @@ def trial(browser, app, key, i):
                 )
             edit(after)
             page.wait_for_function(current, arg=after, timeout=35000)
+            # A server can apply the style and immediately request a full
+            # document reload. Check the settled page, including its identity.
+            page.wait_for_timeout(1250)
+            page.wait_for_function(current, arg=after, timeout=35000)
             state = page.evaluate(
                 "()=>[window.originalCatalogue===true,document.querySelector('#query')?.value,document.querySelectorAll('#results li').length]"
             )
             retained = state == [True, "Product 042", 1]
+            observed = (
+                "updated in place"
+                if retained
+                else "updated after document reload"
+                if not state[0]
+                else "updated but the filter was lost"
+            )
             if not retained:
                 print("After edit", key, state, flush=True)
             if key == "krate":
@@ -304,7 +315,7 @@ def trial(browser, app, key, i):
                     + subject
                     + " and observe the new value while preserving the document, entered query and one matching result.",
                     "updated in place",
-                    "updated in place" if retained else "reload or lost filter",
+                    observed,
                 )
             if key == "remix":
                 note(
