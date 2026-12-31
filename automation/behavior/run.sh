@@ -62,6 +62,10 @@ case "$SUITE" in
     python3 -B "$here/desktop/krate-webview.py"
     ;;
   wails-associations) python3 -B "$here/desktop/wails-associations.py" ;;
+  qt-web)
+    source "$GITHUB_WORKSPACE/automation/coverage/display.sh" libxcb-xinerama0 libxcb-keysyms1 libxcb-icccm4 libxcb-image0 libxcb-render-util0 libgl1
+    bash "$here/desktop/qt-web.sh"
+    ;;
   qt|qt-controls)
     sudo apt-get update -qq
     sudo apt-get install -y libegl1 libgl1 libxkbcommon0 libdbus-1-3 libfontconfig1

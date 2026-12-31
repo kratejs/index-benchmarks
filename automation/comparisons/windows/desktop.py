@@ -37,6 +37,32 @@ def visible(color):
                if abs(r-red)<7 and abs(g-green)<7 and abs(b-blue)<7)>1875
 
 
+def arrange(pid,close=False):
+    """Keep only our fixture in front of the CI console while measuring."""
+    from ctypes import wintypes as win
+    user=ctypes.windll.user32
+    handles=[]
+    @ctypes.WINFUNCTYPE(win.BOOL,win.HWND,win.LPARAM)
+    def visit(hwnd,_):
+        owner=win.DWORD()
+        user.GetWindowThreadProcessId(hwnd,ctypes.byref(owner))
+        if pid==owner.value and user.IsWindowVisible(hwnd):
+            area=win.RECT()
+            user.GetWindowRect(hwnd,ctypes.byref(area))
+            width=area.right-area.left
+            height=area.bottom-area.top
+            if width>=300 and height>=200:
+                handles.append((width,height))
+                if close:
+                    user.PostMessageW(hwnd,0x10,0,0)
+                else:
+                    # HWND_TOPMOST, SWP_NOSIZE | SWP_NOMOVE | SWP_NOACTIVATE
+                    user.SetWindowPos(hwnd,-1,0,0,0,0,0x13)
+        return True
+    user.EnumWindows(visit,0)
+    return handles
+
+
 def launch(tool,cmd,color,trace=None):
     if visible(color):
         raise ValueError('Unexpected existing marker')
@@ -48,10 +74,13 @@ def launch(tool,cmd,color,trace=None):
         start=time.monotonic()
         proc=sp.Popen(cmd,cwd=Path(cmd[0]).parent,env=env,stderr=stream,stdin=sp.PIPE)
         try:
-            while not visible(color):
+            while True:
+                windows=arrange(proc.pid)
+                if windows and visible(color):
+                    break
                 if proc.poll() is not None or time.monotonic()-start>35:
                     image=ImageGrab.grab().convert('RGB')
-                    print('Largest solid areas',sorted(image.getcolors(image.width*image.height),reverse=True)[:8],flush=True)
+                    print('Window sizes',windows,'Largest solid areas',sorted(image.getcolors(image.width*image.height),reverse=True)[:8],flush=True)
                     print(err.read_text(encoding='utf-8',errors='replace')[-1200:],flush=True)
                     raise RuntimeError((tool,'no marker',proc.poll()))
                 time.sleep(.01)
@@ -68,6 +97,11 @@ def launch(tool,cmd,color,trace=None):
             return dict(marker_ms=duration,working_set_mib=size/1048576),dict(
                 stable=True,color=color,processes=len(members),renderer=trace)
         finally:
+            if proc.poll() is None and arrange(proc.pid,True):
+                try:
+                    proc.wait(timeout=3)
+                except sp.TimeoutExpired:
+                    pass
             if proc.poll() is None:
                 sp.run(['taskkill','/pid',str(proc.pid),'/T','/F'],stdout=sp.DEVNULL,check=True)
                 proc.wait(timeout=10)
