@@ -29,7 +29,9 @@ case "$suite" in
     ;;
   engines-hermes)
     h=src/hermes-0.13.0
-    CC=clang CXX=clang++ cmake -S "$h" -B hb -DCMAKE_BUILD_TYPE=Release \
+    # Linux uses libstdc++, whose locks lack the libc++ annotations
+    # assumed by Hermes 0.13's optional Clang analysis pass.
+    CC=clang CXX=clang++ cmake -S "$h" -B hb -DCMAKE_BUILD_TYPE=Release -DHERMES_THREAD_SAFETY_ANALYSIS=OFF \
       -DCMAKE_CXX_FLAGS_RELEASE="-O1 -DNDEBUG" -DHERMES_ENABLE_TEST_SUITE=OFF \
       -DHERMES_BUILD_APPLE_FRAMEWORK=OFF -DHERMES_ENABLE_WERROR=OFF -DBUILD_SHARED_LIBS=ON
     cmake --build hb --target libhermes -j2

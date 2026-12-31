@@ -1,0 +1,174 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "windows-react-extra",
+  "revision": "7a1ccf81128b16f42dcf5418e3afb043173990d9",
+  "run": "52972096498",
+  "attempt": "1",
+  "platform": "Windows AMD64",
+  "time": "2026-12-31T13:28:54.881794+00:00",
+  "rows": [
+    {
+      "id": "react-native-windows",
+      "track": "native",
+      "version": "0.85.4",
+      "name": "Native text input",
+      "scenario": "Windows x64 release host. Focus a Fabric TextInput and type 7 through Win32. Check the changed string and collapsed selection in JavaScript.",
+      "expected": "text 7, caret 1",
+      "actual": [
+        "text 7, caret 1",
+        "text 7, caret 1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-native-windows",
+      "track": "native",
+      "version": "0.85.4",
+      "name": "Focus management",
+      "scenario": "Windows x64 release host. Use Windows UI Automation to move focus between two text inputs. Verify native focus and the corresponding JavaScript focus and blur events.",
+      "expected": "first focus and blur, second focus",
+      "actual": [
+        "first focus and blur, second focus",
+        "first focus and blur, second focus"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-native-windows",
+      "track": "native",
+      "version": "0.85.4",
+      "name": "Keyboard events",
+      "scenario": "Windows x64 release host. Focus a separate Fabric button and send the Windows 8 key. Read both key and code on keydown and keyup.",
+      "expected": "8 and Digit8 on down and up",
+      "actual": [
+        "8 and Digit8 on down and up",
+        "8 and Digit8 on down and up"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-native-windows",
+      "track": "native",
+      "version": "0.85.4",
+      "name": "Accessible roles",
+      "scenario": "Windows x64 release host. Read the native UI Automation names and control types for a button and a link with distinct labels.",
+      "expected": "Action button, Reference hyperlink",
+      "actual": [
+        "Action button, Reference hyperlink",
+        "Action button, Reference hyperlink"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-native-windows",
+      "track": "native",
+      "version": "0.85.4",
+      "name": "Screen reader support",
+      "scenario": "Windows x64 release host. Use AccessibilityInfo to announce a fresh token. Match it in a separate Windows UI Automation notification listener. Speech output was outside this check.",
+      "expected": "matching UIA notification",
+      "actual": [
+        "matching UIA notification",
+        "matching UIA notification"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-native-windows",
+      "track": "native",
+      "version": "0.85.4",
+      "name": "Switch controls",
+      "scenario": "Windows x64 release host. Toggle a Fabric Switch via UI Automation. Observe the native state change and the JavaScript value callback.",
+      "expected": "off to on, callback true",
+      "actual": [
+        "off to on, callback true",
+        "off to on, callback true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-native-windows",
+      "track": "native",
+      "version": "0.85.4",
+      "name": "Images",
+      "scenario": "Windows x64 release host. Decode an inline PNG in a Fabric Image. Check the load event and the two colored halves in the visible window.",
+      "expected": "loaded, left and right pixels match",
+      "actual": [
+        "loaded, left and right pixels match",
+        "loaded, left and right pixels match"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-native-windows",
+      "track": "native",
+      "version": "0.85.4",
+      "name": "Scroll views",
+      "scenario": "Windows x64 release host. Scroll a 52-unit viewport to y=156. Check the native scroll event and that the bottom panel replaces the original top panel.",
+      "expected": "top then bottom, offset at least 150",
+      "actual": [
+        "top then bottom, offset at least 150",
+        "top then bottom, offset at least 150"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-native-windows",
+      "track": "native",
+      "version": "0.85.4",
+      "name": "Right-to-left layout",
+      "scenario": "Windows x64 release host. Compare marked children in rows with explicit LTR and RTL directions. Read the automatic style swapping flag. No language preference was changed.",
+      "expected": "reversed positions, automatic swapping off",
+      "actual": [
+        "reversed positions, automatic swapping off",
+        "reversed positions, automatic swapping off"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-native-windows",
+      "track": "native",
+      "version": "0.85.4",
+      "name": "HTTP client",
+      "scenario": "Windows x64 release host. POST a unique body using fetch to a temporary loopback endpoint. Check the received bytes, response status and response body.",
+      "expected": "request matched, 201 and reply matched",
+      "actual": [
+        "request matched, 201 and reply matched",
+        "request matched, 201 and reply matched"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-native-windows",
+      "track": "native",
+      "version": "0.85.4",
+      "name": "Clipboard access",
+      "scenario": "Windows x64 release host. Set a fresh Unicode string on the disposable runner using the RNW Clipboard module, then read and compare it.",
+      "expected": "Unicode text round trip",
+      "actual": [
+        "Unicode text round trip",
+        "Unicode text round trip"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-native-windows",
+      "track": "native",
+      "version": "0.85.4",
+      "name": "Plugin API",
+      "scenario": "Windows x64 release host. Register an app-local C++ TurboModule and call a synchronous multiplication method from JavaScript with two pairs of arguments.",
+      "expected": "42 and -5",
+      "actual": [
+        "42 and -5",
+        "42 and -5"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18333143279,
+    "artifact_digest": "sha256:4a33794fd8683bdd05f6f4aa27ddbf7a04e7bff9df07b03e299d40c0c89aed4e",
+    "revision": "7a1ccf81128b16f42dcf5418e3afb043173990d9",
+    "run": 52972096498,
+    "job": 164010331894
+  }
+}

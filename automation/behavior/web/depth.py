@@ -48,6 +48,9 @@ def prepare(tool):
         import adapter
         app=adapter.prepare(tool,WORK)
         env.update(app.env)
+        # setup-python's shared library path belongs to Python only. Deno
+        # rejects inherited loader settings when spawning a scoped esbuild.
+        env.pop('LD_LIBRARY_PATH',None)
         # This test runs Chromium as the original CI user. Deno's home is isolated.
         if sys.platform.startswith('linux'):
             env.setdefault('PLAYWRIGHT_BROWSERS_PATH',str(Path(os.getenv('XDG_CACHE_HOME',Path.home()/'.cache'))/'ms-playwright'))
