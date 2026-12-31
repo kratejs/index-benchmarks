@@ -4,47 +4,52 @@
   "cohort": "shell",
   "tool": "v8",
   "version": "13.6.233.17-node.66 via Node v24.24.0",
-  "scope": "Linux x64. Eight fresh processes per task after warmup, rotating order. Each latency includes shell startup. V8 uses Node.js. Exact checksums required for 1,000 JSON round trips and 4,096 sorted integers.",
+  "scope": "Linux x64. Nine fresh processes per task after warmup, rotating order. Each latency includes shell startup. V8 uses Node.js. Exact checksums required for 1,000 JSON round trips and 4,096 sorted integers.",
   "samples": [
     {
-      "launch_ms": 25.123703999994973,
-      "json_ms": 25.6885089999912,
-      "sort_ms": 24.052390000008472
+      "launch_ms": 20.427908000101525,
+      "json_ms": 20.37511200001063,
+      "sort_ms": 20.94879900005253
     },
     {
-      "launch_ms": 23.910442000001808,
-      "json_ms": 23.289599999998245,
-      "sort_ms": 24.84235300001103
+      "launch_ms": 20.520192000049065,
+      "json_ms": 20.726611999862143,
+      "sort_ms": 19.756263999852308
     },
     {
-      "launch_ms": 23.37224400000082,
-      "json_ms": 23.815600000006043,
-      "sort_ms": 23.96201999999903
+      "launch_ms": 21.811331999970207,
+      "json_ms": 20.5255749999651,
+      "sort_ms": 20.318310999982714
     },
     {
-      "launch_ms": 24.910243999997306,
-      "json_ms": 24.423704000000157,
-      "sort_ms": 24.471765000001255
+      "launch_ms": 21.600373999945077,
+      "json_ms": 21.013659999880474,
+      "sort_ms": 19.66277400015315
     },
     {
-      "launch_ms": 25.683771000004185,
-      "json_ms": 22.706894999998894,
-      "sort_ms": 22.342432000002077
+      "launch_ms": 18.69877500007533,
+      "json_ms": 21.264978000090196,
+      "sort_ms": 20.32961100007924
     },
     {
-      "launch_ms": 24.888861999997403,
-      "json_ms": 24.1365170000023,
-      "sort_ms": 25.16631899999311
+      "launch_ms": 19.99229199986985,
+      "json_ms": 21.20579000006728,
+      "sort_ms": 21.643312999913178
     },
     {
-      "launch_ms": 23.612615000004666,
-      "json_ms": 24.795677000000182,
-      "sort_ms": 24.944235000006643
+      "launch_ms": 20.285665000074005,
+      "json_ms": 20.119937000117716,
+      "sort_ms": 21.12282000007326
     },
     {
-      "launch_ms": 26.59268500001133,
-      "json_ms": 24.400027999988083,
-      "sort_ms": 24.87771600000599
+      "launch_ms": 21.602978999908373,
+      "json_ms": 19.25503900019976,
+      "sort_ms": 20.562164000011762
+    },
+    {
+      "launch_ms": 21.024095999791825,
+      "json_ms": 20.044848999987153,
+      "sort_ms": 19.920066000167935
     }
   ],
   "details": {
@@ -55,10 +60,10 @@
       "sort_ms": 22906490880
     }
   },
-  "date": "2026-12-31T11:27:32.185614+00:00",
+  "date": "2026-12-31T11:41:40.956041+00:00",
   "os": "Linux",
   "arch": "x86_64",
-  "release": "7.0.0-1020-azure",
-  "run": "52956119620",
-  "revision": "094f8f1e9a785e0189bb3821d9d21f5df8942943"
+  "release": "7.0.0-1018-aws",
+  "run": "52957636923",
+  "revision": "278db920d06b1839bd8a019a9f4f8e7bed4404aa"
 }

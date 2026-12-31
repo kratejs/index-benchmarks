@@ -4,6 +4,12 @@
 
 This repository contains the public measurements, collection software and evidence behind Web Analysis. The directory covers 48 developer tools. Benchmark coverage varies by product and workload. The operator contributes to Krate.
 
+## Coverage on 31 December 2026
+
+The [new measurements](results/coverage/2026-12-31/) and earlier studies together cover 48 products across 74 category entries. Seven web frameworks have scored pilot results. Other products have experimental checks with differing scopes. For React Native Windows the measurement is Metro packaging. For GPUI it is a Windows debug shell test. The [test guide](automation/coverage/) describes what each record verifies.
+
+The nine-engine rotation used one Linux runner for all nine tools, including Opon. Its results supersede the [original eight-shell batch](https://github.com/kratejs/index-benchmarks/tree/00daee226d03be75696d58a4184f9d45c765d980/results/coverage/2026-12-31) in the current catalogue. The original observations remain available at that revision.
+
 ## Reproduce a result
 
 Use Python 3.10 or newer from the repository root. Replay reads the recorded evidence locally and requires no browser, network or installed packages.

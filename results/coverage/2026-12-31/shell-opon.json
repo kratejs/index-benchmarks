@@ -1,0 +1,69 @@
+{
+  "ranked": false,
+  "track": "engine",
+  "cohort": "shell",
+  "tool": "opon",
+  "version": "1afc85aa53",
+  "scope": "Linux x64. Nine fresh processes per task after warmup, rotating order. Each latency includes shell startup. V8 uses Node.js. Exact checksums required for 1,000 JSON round trips and 4,096 sorted integers.",
+  "samples": [
+    {
+      "launch_ms": 1.0761170001387654,
+      "json_ms": 1.9239550001657335,
+      "sort_ms": 1.3630829998874106
+    },
+    {
+      "launch_ms": 1.021431000026496,
+      "json_ms": 1.8517849998715974,
+      "sort_ms": 1.3357090001591132
+    },
+    {
+      "launch_ms": 1.0261469999477413,
+      "json_ms": 3.1290309998439625,
+      "sort_ms": 1.7540199999075412
+    },
+    {
+      "launch_ms": 1.4926800001830998,
+      "json_ms": 2.006017999974574,
+      "sort_ms": 1.2867810000898317
+    },
+    {
+      "launch_ms": 1.0896129999764526,
+      "json_ms": 1.9574989999000536,
+      "sort_ms": 1.257802000054653
+    },
+    {
+      "launch_ms": 0.9892419998323021,
+      "json_ms": 1.7876059998798155,
+      "sort_ms": 1.2306749999879685
+    },
+    {
+      "launch_ms": 1.0672040000372363,
+      "json_ms": 3.145122999967498,
+      "sort_ms": 2.8799279998565908
+    },
+    {
+      "launch_ms": 1.0088550000091345,
+      "json_ms": 1.7958460000500054,
+      "sort_ms": 1.2014389999421837
+    },
+    {
+      "launch_ms": 1.079620999917097,
+      "json_ms": 1.871660000006159,
+      "sort_ms": 1.2877869999101677
+    }
+  ],
+  "details": {
+    "shell": "./opon/target/release/opon",
+    "checksums": {
+      "launch_ms": 42,
+      "json_ms": 505500,
+      "sort_ms": 22906490880
+    }
+  },
+  "date": "2026-12-31T11:41:40.894618+00:00",
+  "os": "Linux",
+  "arch": "x86_64",
+  "release": "7.0.0-1018-aws",
+  "run": "52957636923",
+  "revision": "278db920d06b1839bd8a019a9f4f8e7bed4404aa"
+}

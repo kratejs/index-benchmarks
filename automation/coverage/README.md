@@ -8,7 +8,7 @@ Run [Product coverage](https://github.com/kratejs/index-benchmarks/actions/workf
 
 | Suites | Workload |
 | --- | --- |
-| `engines` | Eight shells run launch, JSON and sorting tasks in rotating order on one Linux VM. Includes process cost. V8 uses Node, JavaScriptCore uses a small C wrapper. |
+| `engines` | Nine shells run launch, JSON and sorting tasks in rotating order on one Linux VM. Includes process cost. V8 uses Node, JavaScriptCore uses a small C wrapper. |
 | `angular`, `fresh`, `gatsby`, `qwik-city`, `remix`, `solidstart`, `tanstack-start` | Build a minimal page and verify its heading in fresh Chromium contexts. Rendering modes vary. Fresh and the server routes also check 600 HTTP responses each. |
 | `react-router`, `vite-react` | Vite client builds with a verified final page. |
 | `ssr-astro`, `ssr-krate`, `ssr-next-js`, `ssr-nuxt`, `ssr-react-router`, `ssr-sveltekit` | Pilot production adapters serving six bursts of 40 personalized requests. One warmup. |
