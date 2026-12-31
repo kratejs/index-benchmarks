@@ -1,0 +1,34 @@
+{
+  "ranked": false,
+  "track": "native",
+  "cohort": "gpui",
+  "tool": "krate-native-gpui",
+  "version": "63d9ea1117",
+  "scope": "Krate desktop fixture on Windows x64. Three debug shell launches. Native frame log verifies presentation. Memory is the process tree working set.",
+  "samples": [
+    {
+      "first_paint_ms": 358.619,
+      "working_set_mib": 74.359375,
+      "input_ms": 15.1305
+    },
+    {
+      "first_paint_ms": 153.209,
+      "working_set_mib": 74.19140625,
+      "input_ms": 13.9875
+    },
+    {
+      "first_paint_ms": 157.595,
+      "working_set_mib": 74.0703125,
+      "input_ms": 14.18
+    }
+  ],
+  "details": {
+    "revision": "63d9ea1117201055b5e7b4374b80e627dddd43f1"
+  },
+  "date": "2026-12-31T11:37:01.217992+00:00",
+  "os": "Windows",
+  "arch": "AMD64",
+  "release": "2025Server",
+  "run": "52956077734",
+  "revision": "adb89a2e1a07daaf8b1bf1572651116a0e6f17c6"
+}

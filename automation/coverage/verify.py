@@ -22,10 +22,17 @@ def verify(folder):
     roster = {t['id']: t['tabs'] for t in json.loads(Path('data/roster.json').read_text())['tools']}
     seen = set()
     count = 0
+    shell_runs = set()
+    shells = list(folder.glob('shell-*.json'))
     for path in sorted(folder.glob('*.json')):
         d = json.loads(path.read_text())
         cohort, tool = d['cohort'], d['tool']
         track, system, size, fields = CONTRACTS[cohort]
+        if cohort == 'shell':
+            size = len(shells)
+            shell_runs.add(d['run'])
+            if size not in (8, 9) or len(shell_runs) != 1:
+                raise ValueError('All shells must share one complete rotation')
         if tool == 'elysia':
             system = 'Darwin'
         key = (tool, track)
