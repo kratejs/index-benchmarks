@@ -121,8 +121,11 @@ def generated(raw):
     return False
 
 
-def collect(k):
+def collect(k, extended=False, destination=Path(".")):
     from automation.quality.extended import COMPONENTS, VERSION, practices, derive, validate
+    if extended:
+        from automation.quality.audit import COMPONENTS, VERSION, validate
+        from automation.quality.recovery import read
     entry = COMPONENTS[k]
     revision = entry['revision']
     if not re.fullmatch(r'[\w.-]+/[\w.-]+',entry['repo']) or not re.fullmatch('[0-9a-f]{40}',revision):
@@ -160,6 +163,7 @@ def collect(k):
         paths = b''.join(name.encode()+b'\0' for name in names)
         git('--literal-pathspecs','checkout',revision,'--pathspec-from-file=-','--pathspec-file-nul',data=paths)
         langs = Counter()
+        parsers = Counter()
         rejected, evidence, skipped = {}, [], []
         for name, blob in sorted(names.items()):
             raw = (Path(tmp)/name).read_bytes()
@@ -169,11 +173,15 @@ def collect(k):
                 skipped.append(name)
                 continue
             lang = EXTENSIONS[Path(name).suffix]
-            if len(raw)>1024*1024:
+            if len(raw)>(8 if extended else 1)*1024*1024:
                 rejected[name]='size'
                 continue
             try:
-                lines,rows = measure(raw,lang,True)
+                if extended:
+                    lines,rows,method = read(raw,lang)
+                    parsers[method]+=1
+                else:
+                    lines,rows = measure(raw,lang,True)
             except ValueError:
                 rejected[name]='parse'
                 continue
@@ -184,9 +192,11 @@ def collect(k):
         result=dict(product=k,version=VERSION,index_weight=0,ranked=False,source=entry,summary=summary,
                     languages=dict(langs),practices=signals,rejected=rejected,skipped_headers=skipped,
                     example=example,details_sha256=hashlib.sha256(payload).hexdigest(),result=result)
+        if extended:
+            result['parsers']=dict(parsers)
         validate(k,result)
-        Path('quality.json').write_text(json.dumps(result))
-        Path('functions.json').write_bytes(payload)
+        (destination/'quality.json').write_text(json.dumps(result))
+        (destination/'functions.json').write_bytes(payload)
         print(k, result['languages'], result['result'])
 
 

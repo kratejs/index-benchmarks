@@ -37,3 +37,9 @@ python -B -m automation.quality.scan express
 ```
 
 A changed rubric requires a new version. Keep historical records and their source pins together. Neither GitHub popularity nor download volume enters this indicator.
+
+## Grammar recheck 0.6
+
+The [recheck workflow](../../.github/workflows/index-structure.yml) scans the same 48 pinned revisions. Remix's original package is predominantly re-exports. The new scope retains the original directory and includes the implementation of its first-party Fetch Router. The per-file input limit is now 8 MiB so the two large single-file QuickJS implementations can be analyzed. The minimum of 20 routines, both 95% coverage gates, six dimensions and weights are unchanged.
+
+The first parser remains tree-sitter. Rejected C and C++ files get a second pass through [srcML 1.2.0](https://www.srcml.org/), with source text required to round-trip and explicit parser errors rejected. Macros are read as written. That parser may recognize different routine boundaries and token duplicates. Rejected TypeScript uses the 6.0.3 compiler's syntax tree without project resolution or execution. Go and Rust syntax adapters mark inferred literal types, allocations and safe foreign declarations for the older parser, preserving line numbers. Remaining failures still count against coverage. Each receipt lists the parser counts. The scanner is a structural heuristic, and a successfully parsed file can still have unrecognized idioms.

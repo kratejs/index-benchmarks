@@ -1,0 +1,52 @@
+name: Cross-language source review
+on:
+  workflow_dispatch:
+    inputs:
+      shards:
+        description: JSON array of source review shards
+        default: '[0,1,2,3,4,5,6,7]'
+        required: true
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        shard: ${{ fromJSON(inputs.shards) }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          sparse-checkout: automation/quality
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24.24.0'
+          package-manager-cache: false
+      - name: Install pinned grammars and verify syntax fixtures
+        run: |
+          python -m pip install --only-binary=:all: -r automation/quality/requirements.txt
+          npm install --prefix "$PWD" --ignore-scripts --no-audit --no-fund typescript@6.0.3
+          curl -fsSL --retry 3 -o srcml.deb https://github.com/srcML/srcML/releases/download/v1.2.0/srcml_1.2.0-1_ubuntu24.04_amd64.deb
+          echo 'accd249b99228b26a6c218caca1b676d93ddaca720a5b8d7d3612694255af06e  srcml.deb' | sha256sum -c -
+          sudo apt-get update -qq
+          sudo apt-get install -y ./srcml.deb
+          srcml --version
+          python -B -m unittest automation.quality.fixtures automation.quality.extra_fixtures
+      - name: Read source at verified revisions and replay every summary
+        env:
+          SHARD: ${{ matrix.shard }}
+          GIT_TERMINAL_PROMPT: '0'
+        run: python -B -m automation.quality.audit "$SHARD"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: structure-${{ matrix.shard }}-${{ github.run_attempt }}
+          path: inspections/
+          if-no-files-found: error
+          retention-days: 14
