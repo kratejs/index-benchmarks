@@ -1,0 +1,1071 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "web-extras",
+  "revision": "868b49034e6d6a6b95e490bf48a7e9a375016ee9",
+  "run": "52974633883",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T13:43:06.825671+00:00",
+  "rows": [
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Search indexing",
+      "scenario": "Build a JSON search index containing a distinctive word from an equipment guide.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Image component",
+      "scenario": "Render a local 1200 × 600 image with the built-in Image component and decode two distinct advertised sizes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Image component",
+      "scenario": "Render a local 1200 × 600 image with the built-in Image component and decode two distinct advertised sizes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Environment variables",
+      "scenario": "Load KRATE_PUBLIC_REGION from .env at build time and read the rendered value.",
+      "expected": "Portland",
+      "actual": [
+        "Portland",
+        "Portland"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Link prefetch",
+      "scenario": "Hover a product Link and observe a successful prefetch before leaving the page.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Client routing",
+      "scenario": "Click the built-in Link and verify the existing browser document survives navigation.",
+      "expected": "55:/shop/",
+      "actual": [
+        "55:/shop/",
+        "55:/shop/"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "View transitions",
+      "scenario": "Observe the browser view transition API during Krate client navigation.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Locale-aware routing",
+      "scenario": "Read the default guide and translated guide using the docs locale prefix.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Search indexing",
+      "scenario": "Search for a body-only keyword through @krate/base-docs-theme and inspect the first result.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Per-route caching",
+      "scenario": "Edit a local price and verify the old value and s-maxage remain during the configured cache interval.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Per-route caching",
+      "scenario": "Edit a local price and verify the old value and s-maxage remain during the configured cache interval.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Incremental regeneration",
+      "scenario": "Request the cached page after its revalidation interval and observe the updated price.",
+      "expected": "Four pounds/Two pounds",
+      "actual": [
+        "Four pounds/Two pounds",
+        "Four pounds/Two pounds"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Incremental regeneration",
+      "scenario": "Request the cached page after its revalidation interval and observe the updated price.",
+      "expected": "Four pounds/Two pounds",
+      "actual": [
+        "Four pounds/Two pounds",
+        "Four pounds/Two pounds"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Custom error pages",
+      "scenario": "Serve a custom 404 from the product directory for an unknown product.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Page data loading",
+      "scenario": "Read a market header from an async child and replace the product fallback in Chromium.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Page data loading",
+      "scenario": "Read a market header from an async child and replace the product fallback in Chromium.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Streaming HTML",
+      "scenario": "Observe the page heading before an asynchronous child arrives in another response fragment.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Streaming HTML",
+      "scenario": "Observe the page heading before an asynchronous child arrives in another response fragment.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Partial prerendering",
+      "scenario": "Find the product fallback in the baked shell and the late price in a live response.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Partial prerendering",
+      "scenario": "Find the product fallback in the baked shell and the late price in a live response.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Environment variables",
+      "scenario": "Read a separately supplied runtime environment variable on the generated Node server.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "Page data loading",
+      "scenario": "Read a product price in an asynchronous Server Component from local JSON.",
+      "expected": "7 pounds",
+      "actual": [
+        "7 pounds",
+        "7 pounds"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Per-route caching",
+      "scenario": "Read the same price before and after a source edit under a ten-minute revalidate setting.",
+      "expected": "7 pounds/7 pounds",
+      "actual": [
+        "7 pounds/7 pounds",
+        "7 pounds/7 pounds"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "Per-route caching",
+      "scenario": "Read the same price before and after a source edit under a ten-minute revalidate setting.",
+      "expected": "7 pounds/7 pounds",
+      "actual": [
+        "7 pounds/7 pounds",
+        "7 pounds/7 pounds"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Incremental regeneration",
+      "scenario": "Invalidate the cached price with revalidatePath and fetch the edited price.",
+      "expected": "7 pounds/4 pounds",
+      "actual": [
+        "7 pounds/4 pounds",
+        "7 pounds/4 pounds"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "server",
+      "name": "Incremental regeneration",
+      "scenario": "Invalidate the cached price with revalidatePath and fetch the edited price.",
+      "expected": "7 pounds/4 pounds",
+      "actual": [
+        "7 pounds/4 pounds",
+        "7 pounds/4 pounds"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Production bundling",
+      "scenario": "Serve a generated page through next start using the production webpack output.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Sass compilation",
+      "scenario": "Install Sass and inspect the computed value of an SCSS variable.",
+      "expected": "17px",
+      "actual": [
+        "17px",
+        "17px"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Font loading",
+      "scenario": "Load a local Inter font through next/font/local and inspect the self-hosted browser request.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Font loading",
+      "scenario": "Load a local Inter font through next/font/local and inspect the self-hosted browser request.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Image component",
+      "scenario": "Inspect lazy loading and decode an optimized local candidate from next/image.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Locale-aware routing",
+      "scenario": "Resolve two language prefixes through a dynamic App Router language segment.",
+      "expected": "Pears/Poires",
+      "actual": [
+        "Pears/Poires",
+        "Pears/Poires"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Internationalization",
+      "scenario": "Render locale-specific translations with next-intl and its useTranslations hook.",
+      "expected": "Poires",
+      "actual": [
+        "Poires",
+        "Poires"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Form handling",
+      "scenario": "Submit a zero quantity and display the field error returned by a Server Action.",
+      "expected": "Choose at least one pear",
+      "actual": [
+        "Choose at least one pear",
+        "Choose at least one pear"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Optimistic updates",
+      "scenario": "Observe the useOptimistic quantity before the action replaces the previous message.",
+      "expected": "Choose at least one pear/Reserved 3",
+      "actual": [
+        "Choose at least one pear/Reserved 3",
+        "Choose at least one pear/Reserved 3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "MDX pages",
+      "scenario": "Compile a JSX price component and a Markdown heading with @next/mdx.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "MDX pages",
+      "scenario": "Compile a JSX price component and a Markdown heading with @next/mdx.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "web",
+      "name": "Markdown pages",
+      "scenario": "Compile a plain .md page with @next/mdx, its extension rule and webpack.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Markdown pages",
+      "scenario": "Compile a plain .md page with @next/mdx, its extension rule and webpack.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Dynamic rewrites in static export",
+      "scenario": "Compare a working runtime rewrite with the exported files on an unconfigured static host.",
+      "expected": "200/404",
+      "actual": [
+        "200/404",
+        "200/404"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Server redirects in static export",
+      "scenario": "Compare a working server redirect with its absence on the static host.",
+      "expected": "200/404",
+      "actual": [
+        "200/404",
+        "200/404"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Request cookies in static export",
+      "scenario": "Add a page that reads request cookies to a working export and inspect the page-specific build error.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Locale builds",
+      "scenario": "Compile a product page twice with English and French locales using @angular/localize.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Internationalization",
+      "scenario": "Read the source and translated template strings in two browser builds.",
+      "expected": "Pear basket/Panier de poires",
+      "actual": [
+        "Pear basket/Panier de poires",
+        "Pear basket/Panier de poires"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "web",
+      "name": "Image component",
+      "scenario": "Check the loading and fetch priority applied by NgOptimizedImage to a priority image.",
+      "expected": "eager/high",
+      "actual": [
+        "eager/high",
+        "eager/high"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Web worker bundling",
+      "scenario": "Send a basket to a production worker module in the translated build.",
+      "expected": "28",
+      "actual": [
+        "28",
+        "28"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Image component",
+      "scenario": "Render a local 1200 × 600 image with Astro Picture and decode two distinct advertised sizes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "Image component",
+      "scenario": "Render a local 1200 × 600 image with Astro Picture and decode two distinct advertised sizes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Icon components",
+      "scenario": "Render a local SVG with the separate astro-icon integration.",
+      "expected": "6",
+      "actual": [
+        "6",
+        "6"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "Public path configuration",
+      "scenario": "Serve the build under its base path and fetch a generated asset there.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "web",
+      "name": "Locale-aware routing",
+      "scenario": "Generate a French URL with getRelativeLocaleUrl and open the localized page.",
+      "expected": "/market/fr",
+      "actual": [
+        "/market/fr",
+        "/market/fr"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Image component",
+      "scenario": "Render a local 1200 × 600 image with @sveltejs/enhanced-img and decode two distinct advertised sizes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "tooling",
+      "name": "Image component",
+      "scenario": "Render a local 1200 × 600 image with @sveltejs/enhanced-img and decode two distinct advertised sizes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "tooling",
+      "name": "Image processing",
+      "scenario": "Decode two generated variants and verify a smaller image retains the original 2:1 proportions.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "web",
+      "name": "Single-page app mode",
+      "scenario": "Serve a client-only product URL from the static adapter fallback.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Image component",
+      "scenario": "Render a local 1200 × 600 image with a Qwik City image import with the jsx query and decode two distinct advertised sizes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "tooling",
+      "name": "Image component",
+      "scenario": "Render a local 1200 × 600 image with a Qwik City image import with the jsx query and decode two distinct advertised sizes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "tooling",
+      "name": "Image processing",
+      "scenario": "Decode two generated variants and verify a smaller image retains the original 2:1 proportions.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Link prefetch",
+      "scenario": "Hover a Qwik City Link and inspect the product data request before activating it.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "View transitions",
+      "scenario": "Observe the view transition API during a Link navigation.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "web",
+      "name": "Scroll restoration",
+      "scenario": "Record a lower-page position, follow the offer link and return through browser history.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Per-route caching",
+      "scenario": "Compare two requests under a Nitro swr route rule with a separate uncached counter.",
+      "expected": "1/1/1/2",
+      "actual": [
+        "1/1/1/2",
+        "1/1/1/2"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "Per-route caching",
+      "scenario": "Compare two requests under a Nitro swr route rule with a separate uncached counter.",
+      "expected": "1/1/1/2",
+      "actual": [
+        "1/1/1/2",
+        "1/1/1/2"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Single-page app mode",
+      "scenario": "Compare the empty HTML shell with the page rendered by Chromium under ssr false.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Internationalization",
+      "scenario": "Display strings from the English and French Vue I18n dictionaries with @nuxtjs/i18n.",
+      "expected": "Pear basket/Panier de poires",
+      "actual": [
+        "Pear basket/Panier de poires",
+        "Pear basket/Panier de poires"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Locale-aware routing",
+      "scenario": "Open the default page without a prefix and the French page with its module-generated prefix.",
+      "expected": "/:/fr",
+      "actual": [
+        "/:/fr",
+        "/:/fr"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "web",
+      "name": "Image component",
+      "scenario": "Render a local 1200 × 600 image with NuxtImg from @nuxt/image and decode two distinct advertised sizes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "Image component",
+      "scenario": "Render a local 1200 × 600 image with NuxtImg from @nuxt/image and decode two distinct advertised sizes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Service workers",
+      "scenario": "Register a handwritten public worker from the client entry and intercept a browser request.",
+      "expected": "Pear stock 4",
+      "actual": [
+        "Pear stock 4",
+        "Pear stock 4"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Loading states",
+      "scenario": "Show a Suspense fallback and replace it with a resolved product quantity.",
+      "expected": "4 pears",
+      "actual": [
+        "4 pears",
+        "4 pears"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "web",
+      "name": "Single-page app mode",
+      "scenario": "Compare the ssr false HTML shell with the product mounted client-side on a direct visit.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "tooling",
+      "name": "Single-page app mode",
+      "scenario": "Compare the ssr false HTML shell with the product mounted client-side on a direct visit.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Single-page app mode",
+      "scenario": "Open a deep product URL from the generated SPA shell on a static host.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "tooling",
+      "name": "Single-page app mode",
+      "scenario": "Open a deep product URL from the generated SPA shell on a static host.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Per-route caching",
+      "scenario": "Revisit a product within its configured staleTime and inspect browser loader invocations.",
+      "expected": "1/1",
+      "actual": [
+        "1/1",
+        "1/1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "web",
+      "name": "Import protection",
+      "scenario": "Import a server-only label into a page component and require a client-build denial for that module.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "tooling",
+      "name": "Import protection",
+      "scenario": "Import a server-only label into a page component and require a client-build denial for that module.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "Image component",
+      "scenario": "Render a local 1200 × 600 image with gatsby-plugin-image with Sharp and decode two distinct advertised sizes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Image component",
+      "scenario": "Render a local 1200 × 600 image with gatsby-plugin-image with Sharp and decode two distinct advertised sizes.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Image processing",
+      "scenario": "Decode two generated variants and verify a smaller image retains the original 2:1 proportions.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Public path configuration",
+      "scenario": "Generate an application at /fruit using --prefix-paths and inspect its module requests.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18334420779,
+    "artifact_digest": "sha256:3b5821625e1f916954124d6d09992f8e5890cda609c947f3ae771f94d9be2a30",
+    "revision": "868b49034e6d6a6b95e490bf48a7e9a375016ee9",
+    "run": 52974633883,
+    "job": 164018745218
+  }
+}

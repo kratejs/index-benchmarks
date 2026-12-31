@@ -1,0 +1,31 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "pages-fresh",
+  "revision": "0ec3befda528583bb4cbdfe0ce5db8c7ffa07693",
+  "run": "52975145945",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T13:43:10.656826+00:00",
+  "rows": [
+    {
+      "id": "fresh",
+      "track": "tooling",
+      "name": "Cloudflare deployment",
+      "version": "2.3.3",
+      "scenario": "Build with Vite, export the production server fetch handler in a Worker and use Wrangler 4.177.0. Check two request-dependent responses, WebSocketPair and the bytes of a changed asset. Local preview only. Account provisioning, Git integration and public hosting were outside this check.",
+      "expected": "responses 2/2, asset 1/1",
+      "actual": [
+        "responses 2/2, asset 1/1",
+        "responses 2/2, asset 1/1"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18333906479,
+    "artifact_digest": "sha256:75b254b2e5a6b174c876ef796f727518048ba03c303eeab5ea1622534e1d85a4",
+    "revision": "0ec3befda528583bb4cbdfe0ce5db8c7ffa07693",
+    "run": 52975145945,
+    "job": 164020444269
+  }
+}

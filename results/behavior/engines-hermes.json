@@ -1,0 +1,122 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "engines-hermes",
+  "revision": "868b49034e6d6a6b95e490bf48a7e9a375016ee9",
+  "run": "52974633883",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T13:44:36.797226+00:00",
+  "rows": [
+    {
+      "id": "hermes",
+      "version": "0.13.0 source build with JSI",
+      "track": "engine",
+      "name": "Embedding API",
+      "scenario": "Evaluate 6 × 7 using makeHermesRuntime and return a number through JSI.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hermes",
+      "version": "0.13.0 source build with JSI",
+      "track": "engine",
+      "name": "Memory limits",
+      "scenario": "Set 8 MiB initial and 64 MiB maximum GC hints and read back both byte counts from the runtime configuration used for evaluation. No pressure test.",
+      "expected": "8388608:67108864",
+      "actual": [
+        "8388608:67108864",
+        "8388608:67108864"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hermes",
+      "version": "0.13.0 source build with JSI",
+      "track": "engine",
+      "name": "Stack limit",
+      "scenario": "Set and read a register capacity of 65,536 and sum 1 through 6 recursively. This exercises configuration only.",
+      "expected": "65536:21",
+      "actual": [
+        "65536:21",
+        "65536:21"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hermes",
+      "version": "0.13.0 source build with JSI",
+      "track": "engine",
+      "name": "Runtime identification",
+      "scenario": "Check whether this standalone JSI runtime exposes HermesInternal as an object. React Native is outside this example.",
+      "expected": "1",
+      "actual": [
+        "1",
+        "1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hermes",
+      "version": "0.13.0 source build with JSI",
+      "track": "engine",
+      "name": "Native extensions",
+      "scenario": "Invoke a C++ function created with JSI from JavaScript. Only the JSI host function path is exercised.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hermes",
+      "version": "0.13.0 source build with JSI",
+      "track": "engine",
+      "name": "Host object bridge",
+      "scenario": "Expose a JSI HostObject with a numeric property and multiply it by six from JavaScript.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hermes",
+      "version": "0.13.0 source build with JSI",
+      "track": "engine",
+      "name": "GC instrumentation",
+      "scenario": "Use a GCConfig callback to observe collection start and end around an explicit collection.",
+      "expected": "1:1",
+      "actual": [
+        "1:1",
+        "1:1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "hermes",
+      "version": "0.13.0 source build with JSI",
+      "track": "engine",
+      "name": "Weak references",
+      "scenario": "Lock a JSI WeakObject while its target is still strongly held. Check identity and read the host property after collection.",
+      "expected": "1:7",
+      "actual": [
+        "1:7",
+        "1:7"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18333238297,
+    "artifact_digest": "sha256:76469316373d53ecf387363540d15e145dab53a7d2d6aca6c7468029b70e8b8f",
+    "revision": "868b49034e6d6a6b95e490bf48a7e9a375016ee9",
+    "run": 52974633883,
+    "job": 164018745704
+  }
+}

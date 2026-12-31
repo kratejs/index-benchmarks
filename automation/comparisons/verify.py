@@ -90,12 +90,18 @@ def verify_row(group,row,details):
         if group=='win32':
             require(details['marker']=='#20b070' and details['pixels']==30000,'Wrong window marker')
         else:
+            action=details['actions'].get(tool)
             require(details['colors']==COLORS and details['minimumPixels']==30000 and
-                    details['actions'][tool] and c['color']==COLORS[row['block']] and
-                    c['renderer']==RENDERERS.get(tool) and same(metrics['working_set_mib'],c['rss_bytes']/1048576),
+                    isinstance(action,str) and action.strip() and c['color']==COLORS[row['block']] and
+                    c['renderer']==RENDERERS.get(tool) and type(c['rss_bytes']) is int and
+                    same(metrics['working_set_mib'],c['rss_bytes']/1048576),
                     'Desktop edit or rendering backend mismatch')
             if tool=='krate-native-gpui':
-                require('gpui d3d11 adapter=' in c['adapter'] and 'software=' in c['adapter'],'No GPU trace')
+                require(isinstance(c.get('adapter'),str) and
+                        re.search(r'gpui d3d11 adapter=.+ software=(true|false)\b',c['adapter']),
+                        'No Direct3D adapter or software flag')
+            else:
+                require(c.get('adapter') is None,'Unexpected GPU trace')
     elif group=='catalogue':
         queries=['Product 04','Product 042','','PRODUCT 08','zzz','']
         counts=[10,1,100,10,0,100]

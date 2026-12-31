@@ -23,6 +23,24 @@ class MatchedStudies(unittest.TestCase):
         reference={metric:value for metric,(value,weight) in weights.items()}
         self.assertEqual(points({**reference,'rebuild_ms':reference['rebuild_ms']*2},weights),81.25)
 
+    def test_desktop_marker_and_memory(self):
+        from automation.comparisons.verify import COLORS, RENDERERS, verify_row
+        tool='krate-native-gpui'
+        details=dict(actions={tool:'build'},colors=COLORS,minimumPixels=30000,settle=2)
+        checks=dict(stable=True,processes=1,color=COLORS[1],renderer=RENDERERS[tool],
+                    adapter='gpui d3d11 adapter="Test device" software=true',rss_bytes=1048576)
+        row=dict(tool=tool,block=1,metrics=dict(rebuild_ms=1,marker_ms=1,working_set_mib=1),checks=checks)
+        verify_row('desktop',row,details)
+        for field,value in (
+            ('color',COLORS[0]),('stable',False),('processes',0),('rss_bytes',2048),
+            ('renderer',RENDERERS['krate-native-cpu']),('adapter',None),
+            ('adapter','gpui d3d11 adapter="Test device" software=unknown'),
+        ):
+            with self.subTest(field=field,value=value), self.assertRaises(ValueError):
+                verify_row('desktop',dict(row,checks={**checks,field:value}),details)
+        with self.assertRaises(ValueError):
+            verify_row('desktop',row,dict(details,actions={}))
+
     def test_catalogue_edit_and_browser_checks(self):
         for mutate in (
             lambda r:r['checks'].update(round='0'),
