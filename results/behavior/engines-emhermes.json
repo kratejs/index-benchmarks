@@ -1,0 +1,31 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "engines-emhermes",
+  "revision": "868b49034e6d6a6b95e490bf48a7e9a375016ee9",
+  "run": "52974633883",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T13:46:43.083123+00:00",
+  "rows": [
+    {
+      "id": "hermes",
+      "version": "0eb9b94e72438fa29e298f1756b96e38cfa3e033 with Emscripten 7.0.5 and pthreads",
+      "track": "engine",
+      "name": "WebAssembly target",
+      "scenario": "Compile the Hermes shell to WebAssembly with Emscripten and a two-worker pthread pool. Run a local arithmetic script through that shell in Node and require a clean exit.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18332819379,
+    "artifact_digest": "sha256:6ecd9ff0d8487c9b009042926513204ae0171b4794dfaf59e05c53be76493a18",
+    "revision": "868b49034e6d6a6b95e490bf48a7e9a375016ee9",
+    "run": 52974633883,
+    "job": 164018745487
+  }
+}

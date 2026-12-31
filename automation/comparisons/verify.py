@@ -19,7 +19,7 @@ ROSTER=json.loads((ROOT/'data/roster.json').read_text())['tools']
 TRACKS={'engine':['engine'],'runtime':['runtime'],'articles':['tooling'],'win32':['native'],
         'desktop':['native'],'catalogue':['web','tooling'],'api':['server']}
 LIMITED={'articles':{'hugo','zola','eleventy'},'win32':{'react-native-windows','electron'}}
-COLORS=['20b070','c46235','406ecd','7b42c2','d63470','427382','cb2d43','3979ba','53682d','9d8561','685194','bf408c']
+COLORS=['20b070','c46235','406fcd','7b42c2','d63470','427382','cb2d43','3979ba','53682d','9d8561','685194','bf408c']
 RENDERERS={'krate-native-cpu':'renderer=native window=cpu','krate-native-gpui':'renderer=native window=gpui',
            'krate-webview':'renderer=webview window=system'}
 

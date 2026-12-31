@@ -15,7 +15,7 @@ sys.path.insert(0,str(HERE.parent))
 from common import collect, checksum
 BASE=Path.cwd()
 VERSION='63d9ea1117201055b5e7b4374b80e627dddd43f1'
-COLORS=['20b070','c46235','406ecd','7b42c2','d63470','427382','cb2d43','3979ba','53682d','9d8561','685194','bf408c']
+COLORS=['20b070','c46235','406fcd','7b42c2','d63470','427382','cb2d43','3979ba','53682d','9d8561','685194','bf408c']
 
 
 def run(*cmd,cwd=None,limit=1800,env=None):
@@ -166,6 +166,15 @@ class App:
         elapsed=(time.monotonic()-start)*1000
         values,checks=launch(self.tool,self.launch_args,color,self.trace)
         return dict(rebuild_ms=elapsed,**values),checks
+
+
+def check_palette():
+    # Slint's inline macro passes through the Rust tokenizer before Slint
+    # reads the colour. An e after decimal digits can start an exponent.
+    src=BASE/'check_colors.rs'
+    write(src,'macro_rules! mark {($($t:tt)*) => {}}\nfn main(){\n'
+          +'\n'.join(f'mark!{{background: #{v};}}' for v in COLORS)+'\n}\n')
+    run('rustc','--edition','2024','--emit','metadata',src,cwd=BASE)
 
 
 def krate():
@@ -421,6 +430,7 @@ def main(key):
     if key!='all':
         validate_applications(groups[key]())
         return
+    check_palette()
     apps={}
     for prepare in groups.values():
         print('Preparing',prepare.__name__,'free GiB',round(shutil.disk_usage(BASE).free/2**30,1),flush=True)
