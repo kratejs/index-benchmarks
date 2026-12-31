@@ -15,7 +15,7 @@ jobs:
       max-parallel: 6
       matrix:
         suite: ${{ fromJSON(inputs.suites) }}
-    runs-on: ${{ matrix.suite == 'windows' && 'windows-2025' || 'ubuntu-24.04' }}
+    runs-on: ${{ startsWith(matrix.suite, 'windows') && 'windows-2025' || 'ubuntu-24.04' }}
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
