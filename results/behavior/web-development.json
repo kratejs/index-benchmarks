@@ -1,0 +1,265 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "web-development",
+  "revision": "e9e6b2c0609515a54bec88c92f3b1299c43fee08",
+  "run": "52978113198",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T14:07:56.082161+00:00",
+  "rows": [
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "tooling",
+      "name": "Hot module updates",
+      "scenario": "Filter the catalogue, edit the component template and observe the new value while preserving the document, entered query and one matching result.",
+      "expected": "updated in place",
+      "actual": [
+        "updated in place",
+        "updated in place"
+      ],
+      "passed": true
+    },
+    {
+      "id": "remix",
+      "version": "3.5.0",
+      "track": "tooling",
+      "name": "Watch mode",
+      "scenario": "Save an imported component with the asset server watching, and read the new marker from the running browser.",
+      "expected": "marker updated",
+      "actual": [
+        "marker updated",
+        "marker updated"
+      ],
+      "passed": true
+    },
+    {
+      "id": "next-js",
+      "version": "16.5.3",
+      "track": "tooling",
+      "name": "Hot module updates",
+      "scenario": "Filter the catalogue, edit the component template and observe the new value while preserving the document, entered query and one matching result.",
+      "expected": "updated in place",
+      "actual": [
+        "updated in place",
+        "updated in place"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "Hot module updates",
+      "scenario": "Filter the catalogue, edit the imported stylesheet and observe the new value while preserving the document, entered query and one matching result.",
+      "expected": "updated in place",
+      "actual": [
+        "updated in place",
+        "updated in place"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "tooling",
+      "name": "Hot module updates",
+      "scenario": "Filter the catalogue, edit the imported stylesheet and observe the new value while preserving the document, entered query and one matching result.",
+      "expected": "updated in place",
+      "actual": [
+        "updated in place",
+        "updated in place"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "tooling",
+      "name": "Hot module updates",
+      "scenario": "Filter the catalogue, edit the imported stylesheet and observe the new value while preserving the document, entered query and one matching result.",
+      "expected": "updated in place",
+      "actual": [
+        "updated in place",
+        "updated in place"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "tooling",
+      "name": "Hot module updates",
+      "scenario": "Filter the catalogue, edit the imported stylesheet and observe the new value while preserving the document, entered query and one matching result.",
+      "expected": "updated in place",
+      "actual": [
+        "updated after document reload",
+        "updated after document reload"
+      ],
+      "passed": false
+    },
+    {
+      "id": "tanstack-start",
+      "version": "1.170.3",
+      "track": "tooling",
+      "name": "Hot module updates",
+      "scenario": "Filter the catalogue, edit the imported stylesheet and observe the new value while preserving the document, entered query and one matching result.",
+      "expected": "updated in place",
+      "actual": [
+        "updated in place",
+        "updated in place"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Development proxy",
+      "scenario": "Configure the development server to proxy the inventory route to a second loopback port. Fetch a variable order count from that route in the page.",
+      "expected": "count returned",
+      "actual": [
+        "count returned",
+        "count returned"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "web",
+      "name": "Hot update protocol",
+      "scenario": "Observe an event stream and a new computed CSS value after editing the imported stylesheet without a page reload.",
+      "expected": "event stream and new style",
+      "actual": [
+        "event stream and new style",
+        "event stream and new style"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Watch mode",
+      "scenario": "Edit an imported stylesheet while the development server is running. Wait for a new computed value in the browser.",
+      "expected": "style changed",
+      "actual": [
+        "style changed",
+        "style changed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Development proxy",
+      "scenario": "Configure the development server to proxy the inventory route to a second loopback port. Fetch a variable order count from that route in the page.",
+      "expected": "count returned",
+      "actual": [
+        "count returned",
+        "count returned"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Dependency prebundling",
+      "scenario": "Enable the Angular CLI cache, serve the catalogue and verify that Vite has prebundled the imports of Angular core.",
+      "expected": "core prebundled",
+      "actual": [
+        "core prebundled",
+        "core prebundled"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angular",
+      "version": "22.3.4",
+      "track": "tooling",
+      "name": "Hot module updates",
+      "scenario": "Filter the catalogue, edit the external Angular component template (the inline bootstrap module triggered a reload in a separate local check) and observe the new value while preserving the document, entered query and one matching result.",
+      "expected": "updated in place",
+      "actual": [
+        "updated in place",
+        "updated in place"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Development proxy",
+      "scenario": "Configure the development server to proxy the inventory route to a second loopback port. Fetch a variable order count from that route in the page.",
+      "expected": "count returned",
+      "actual": [
+        "count returned",
+        "count returned"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "web",
+      "name": "GraphQL explorer",
+      "scenario": "Open the GraphiQL route and submit a site query on the local Gatsby server.",
+      "expected": "explorer and site id",
+      "actual": [
+        "explorer and site id",
+        "explorer and site id"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Hot module updates",
+      "scenario": "Filter the catalogue, edit the component template and observe the new value while preserving the document, entered query and one matching result.",
+      "expected": "updated in place",
+      "actual": [
+        "updated in place",
+        "updated in place"
+      ],
+      "passed": true
+    },
+    {
+      "id": "gatsby",
+      "version": "5.16.3",
+      "track": "tooling",
+      "name": "Development server",
+      "scenario": "Open the catalogue on gatsby develop, filter the list and observe a saved component edit.",
+      "expected": "rendered, filtered, updated",
+      "actual": [
+        "rendered, filtered, updated",
+        "rendered, filtered, updated"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fresh",
+      "version": "2.3.3",
+      "track": "tooling",
+      "name": "Hot module updates",
+      "scenario": "Filter the catalogue, edit the imported stylesheet and observe the new value while preserving the document, entered query and one matching result.",
+      "expected": "updated in place",
+      "actual": [
+        "updated after document reload",
+        "updated after document reload"
+      ],
+      "passed": false
+    }
+  ],
+  "github": {
+    "artifact": 18335516359,
+    "artifact_digest": "sha256:99025037862149f0879e300a19af98c53181c4c7ec0d338bd481b7173b55fab0",
+    "revision": "e9e6b2c0609515a54bec88c92f3b1299c43fee08",
+    "run": 52978113198,
+    "job": 164030305851
+  }
+}

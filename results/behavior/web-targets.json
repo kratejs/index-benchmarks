@@ -1,0 +1,382 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "web-targets",
+  "revision": "6352317b32d0672415adb5d2b31739c4d2887774",
+  "run": "52978476917",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T14:07:51.918841+00:00",
+  "rows": [
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Vercel deployment",
+      "scenario": "Build the Vercel target from source twice. Find the generated function or server entry and compare the exact bytes of an edited asset. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "entry and asset",
+      "actual": [
+        "entry and asset",
+        "entry and asset"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Vercel deployment",
+      "scenario": "Run the Vercel handler or server with Node 24.24.0. Check two responses that include the request parameter and a value changed between builds. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "2/2 responses",
+      "actual": [
+        "2/2 responses",
+        "2/2 responses"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "tooling",
+      "name": "Netlify deployment",
+      "scenario": "Build the Netlify target from source twice. Find the generated function or server entry and compare the exact bytes of an edited asset. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "entry and asset",
+      "actual": [
+        "entry and asset",
+        "entry and asset"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate",
+      "version": "0.6.0",
+      "track": "server",
+      "name": "Netlify deployment",
+      "scenario": "Run the Netlify handler or server with Node 24.24.0. Check two responses that include the request parameter and a value changed between builds. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "2/2 responses",
+      "actual": [
+        "2/2 responses",
+        "2/2 responses"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "Vercel deployment",
+      "scenario": "Build the Vercel target from source twice. Find the generated function or server entry and compare the exact bytes of an edited asset. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "entry and asset",
+      "actual": [
+        "entry and asset",
+        "entry and asset"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "Vercel deployment",
+      "scenario": "Run the Vercel handler or server with Node 24.24.0. Check two responses that include the request parameter and a value changed between builds. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "2/2 responses",
+      "actual": [
+        "2/2 responses",
+        "2/2 responses"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "tooling",
+      "name": "Netlify deployment",
+      "scenario": "Build the Netlify target from source twice. Find the generated function or server entry and compare the exact bytes of an edited asset. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "entry and asset",
+      "actual": [
+        "entry and asset",
+        "entry and asset"
+      ],
+      "passed": true
+    },
+    {
+      "id": "astro",
+      "version": "7.5.5",
+      "track": "server",
+      "name": "Netlify deployment",
+      "scenario": "Run the Netlify handler or server with Node 24.24.0. Check two responses that include the request parameter and a value changed between builds. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "2/2 responses",
+      "actual": [
+        "2/2 responses",
+        "2/2 responses"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "Vercel deployment",
+      "scenario": "Build the Vercel target from source twice. Find the generated function or server entry and compare the exact bytes of an edited asset. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "entry and asset",
+      "actual": [
+        "entry and asset",
+        "entry and asset"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "Vercel deployment",
+      "scenario": "Run the Vercel handler or server with Node 24.24.0. Check two responses that include the request parameter and a value changed between builds. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "2/2 responses",
+      "actual": [
+        "2/2 responses",
+        "2/2 responses"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "tooling",
+      "name": "Netlify deployment",
+      "scenario": "Build the Netlify target from source twice. Find the generated function or server entry and compare the exact bytes of an edited asset. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "entry and asset",
+      "actual": [
+        "entry and asset",
+        "entry and asset"
+      ],
+      "passed": true
+    },
+    {
+      "id": "nuxt",
+      "version": "4.7.1",
+      "track": "server",
+      "name": "Netlify deployment",
+      "scenario": "Run the Netlify handler or server with Node 24.24.0. Check two responses that include the request parameter and a value changed between builds. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "2/2 responses",
+      "actual": [
+        "2/2 responses",
+        "2/2 responses"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "tooling",
+      "name": "Vercel deployment",
+      "scenario": "Build the Vercel target from source twice. Find the generated function or server entry and compare the exact bytes of an edited asset. Also verify the requested iad1 value in the function metadata. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "entry and asset",
+      "actual": [
+        "entry and asset",
+        "entry and asset"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "Vercel deployment",
+      "scenario": "Run the Vercel handler or server with Node 24.24.0. Check two responses that include the request parameter and a value changed between builds. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "2/2 responses",
+      "actual": [
+        "2/2 responses",
+        "2/2 responses"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "tooling",
+      "name": "Netlify deployment",
+      "scenario": "Build the Netlify target from source twice. Find the generated function or server entry and compare the exact bytes of an edited asset. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "entry and asset",
+      "actual": [
+        "entry and asset",
+        "entry and asset"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "Netlify deployment",
+      "scenario": "Run the Netlify handler or server with Node 24.24.0. Check two responses that include the request parameter and a value changed between builds. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "2/2 responses",
+      "actual": [
+        "2/2 responses",
+        "2/2 responses"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "tooling",
+      "name": "Bun request adapter",
+      "scenario": "Build the Bun target from source twice. Find the generated function or server entry and compare the exact bytes of an edited asset. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "entry and asset",
+      "actual": [
+        "entry and asset",
+        "entry and asset"
+      ],
+      "passed": true
+    },
+    {
+      "id": "sveltekit",
+      "version": "3.7.0",
+      "track": "server",
+      "name": "Bun request adapter",
+      "scenario": "Run the Bun handler or server with Bun 1.5.0. Check two responses that include the request parameter and a value changed between builds. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "2/2 responses",
+      "actual": [
+        "2/2 responses",
+        "2/2 responses"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "tooling",
+      "name": "Netlify deployment",
+      "scenario": "Build the Netlify target from source twice. Find the generated function or server entry and compare the exact bytes of an edited asset. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "entry and asset",
+      "actual": [
+        "entry and asset",
+        "entry and asset"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "version": "2.2.6",
+      "track": "server",
+      "name": "Netlify deployment",
+      "scenario": "Run the Netlify handler or server with Node 24.24.0. Check two responses that include the request parameter and a value changed between builds. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "2/2 responses",
+      "actual": [
+        "2/2 responses",
+        "2/2 responses"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "tooling",
+      "name": "Netlify deployment",
+      "scenario": "Build the Netlify target from source twice. Find the generated function or server entry and compare the exact bytes of an edited asset. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "entry and asset",
+      "actual": [
+        "entry and asset",
+        "entry and asset"
+      ],
+      "passed": true
+    },
+    {
+      "id": "react-router",
+      "version": "8.5.5",
+      "track": "server",
+      "name": "Netlify deployment",
+      "scenario": "Run the Netlify handler or server with Node 24.24.0. Check two responses that include the request parameter and a value changed between builds. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "2/2 responses",
+      "actual": [
+        "2/2 responses",
+        "2/2 responses"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "tooling",
+      "name": "Vercel deployment",
+      "scenario": "Build the Vercel target from source twice. Find the generated function or server entry and compare the exact bytes of an edited asset. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "entry and asset",
+      "actual": [
+        "entry and asset",
+        "entry and asset"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Vercel deployment",
+      "scenario": "Run the Vercel handler or server with Node 24.24.0. Check two responses that include the request parameter and a value changed between builds. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "2/2 responses",
+      "actual": [
+        "2/2 responses",
+        "2/2 responses"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "tooling",
+      "name": "Netlify deployment",
+      "scenario": "Build the Netlify target from source twice. Find the generated function or server entry and compare the exact bytes of an edited asset. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "entry and asset",
+      "actual": [
+        "entry and asset",
+        "entry and asset"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Netlify deployment",
+      "scenario": "Run the Netlify handler or server with Deno 2.9.10. Check two responses that include the request parameter and a value changed between builds. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "2/2 responses",
+      "actual": [
+        "2/2 responses",
+        "2/2 responses"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "tooling",
+      "name": "Bun request adapter",
+      "scenario": "Build the Bun target from source twice. Find the generated function or server entry and compare the exact bytes of an edited asset. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "entry and asset",
+      "actual": [
+        "entry and asset",
+        "entry and asset"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "version": "1.20.5",
+      "track": "server",
+      "name": "Bun request adapter",
+      "scenario": "Run the Bun handler or server with Bun 1.5.0. Check two responses that include the request parameter and a value changed between builds. Local execution only. Provisioning, provider bindings, regions in production and public hosting are outside the test.",
+      "expected": "2/2 responses",
+      "actual": [
+        "2/2 responses",
+        "2/2 responses"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18334449328,
+    "artifact_digest": "sha256:78c2bf17f3830456cfe0cfd8bd2789eed98f4b399ff34aa310e2e5822778f9d6",
+    "revision": "6352317b32d0672415adb5d2b31739c4d2887774",
+    "run": 52978476917,
+    "job": 164031498629
+  }
+}
