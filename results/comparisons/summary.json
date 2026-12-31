@@ -1235,6 +1235,242 @@
       }
     },
     {
+      "group": "desktop",
+      "track": "native",
+      "title": "Edit and launch a desktop app",
+      "scope": "One Windows x64 runner. Change a colour, rebuild with dependencies and framework shells already installed, launch and verify a large patch of the requested colour. Time to visible colour includes screen polling. Working set sums the process tree two seconds later and can count shared pages more than once. One small window with text. Excludes installer packaging.",
+      "system": {
+        "os": "Windows",
+        "release": "2025Server",
+        "arch": "AMD64",
+        "cpu": "AMD64 Family 26 Model 2 Stepping 1, AuthenticAMD",
+        "threads": 4,
+        "image": "20261213.340.1"
+      },
+      "date": "2026-12-31",
+      "rounds": 11,
+      "weights": {
+        "marker_ms": [
+          500,
+          50
+        ],
+        "working_set_mib": [
+          150,
+          30
+        ],
+        "rebuild_ms": [
+          5000,
+          20
+        ]
+      },
+      "entries": {
+        "react-native-windows": {
+          "version": "0.85.4",
+          "samples": 11,
+          "index": 123.95403,
+          "averageIndex": 124.01856,
+          "metrics": {
+            "marker_ms": 266.0,
+            "working_set_mib": 81.8203125,
+            "rebuild_ms": 2015.0
+          },
+          "averages": {
+            "marker_ms": 275.6363636,
+            "working_set_mib": 81.8636364,
+            "rebuild_ms": 2035.6363636
+          },
+          "minimum": 120.18438,
+          "maximum": 127.5828
+        },
+        "krate-native-cpu": {
+          "version": "63d9ea1117",
+          "samples": 11,
+          "index": 174.8426,
+          "averageIndex": 176.17294,
+          "metrics": {
+            "marker_ms": 109.0,
+            "working_set_mib": 34.7773438,
+            "rebuild_ms": 63.0
+          },
+          "averages": {
+            "marker_ms": 102.0909091,
+            "working_set_mib": 34.7915483,
+            "rebuild_ms": 65.3636364
+          },
+          "minimum": 168.78096,
+          "maximum": 181.00496
+        },
+        "krate-native-gpui": {
+          "version": "63d9ea1117",
+          "samples": 11,
+          "index": 167.64553,
+          "averageIndex": 168.40634,
+          "metrics": {
+            "marker_ms": 141.0,
+            "working_set_mib": 44.4570312,
+            "rebuild_ms": 62.0
+          },
+          "averages": {
+            "marker_ms": 133.7272727,
+            "working_set_mib": 44.4556108,
+            "rebuild_ms": 66.6363636
+          },
+          "minimum": 163.58414,
+          "maximum": 172.31711
+        },
+        "krate-webview": {
+          "version": "63d9ea1117",
+          "samples": 11,
+          "index": 127.41488,
+          "averageIndex": 127.54544,
+          "metrics": {
+            "marker_ms": 422.0,
+            "working_set_mib": 291.2539062,
+            "rebuild_ms": 63.0
+          },
+          "averages": {
+            "marker_ms": 417.5454545,
+            "working_set_mib": 291.9893466,
+            "rebuild_ms": 64.0
+          },
+          "minimum": 125.38664,
+          "maximum": 130.61798
+        },
+        "tauri": {
+          "version": "2.13.1",
+          "samples": 11,
+          "index": 80.97554,
+          "averageIndex": 80.68317,
+          "metrics": {
+            "marker_ms": 438.0,
+            "working_set_mib": 287.1210938,
+            "rebuild_ms": 35687.0
+          },
+          "averages": {
+            "marker_ms": 451.9090909,
+            "working_set_mib": 287.7727273,
+            "rebuild_ms": 35556.6363636
+          },
+          "minimum": 78.79778,
+          "maximum": 83.1283
+        },
+        "slint": {
+          "version": "1.19.1",
+          "samples": 11,
+          "index": 162.55015,
+          "averageIndex": 163.18175,
+          "metrics": {
+            "marker_ms": 94.0,
+            "working_set_mib": 18.8984375,
+            "rebuild_ms": 1375.0
+          },
+          "averages": {
+            "marker_ms": 90.9090909,
+            "working_set_mib": 18.8892045,
+            "rebuild_ms": 1339.3636364
+          },
+          "minimum": 157.60702,
+          "maximum": 174.78946
+        },
+        "flutter": {
+          "version": "3.50.4",
+          "samples": 11,
+          "index": 108.16971,
+          "averageIndex": 108.78377,
+          "metrics": {
+            "marker_ms": 375.0,
+            "working_set_mib": 69.9023438,
+            "rebuild_ms": 10516.0
+          },
+          "averages": {
+            "marker_ms": 364.8181818,
+            "working_set_mib": 69.8384233,
+            "rebuild_ms": 10450.3636364
+          },
+          "minimum": 104.98905,
+          "maximum": 113.88226
+        },
+        "qt": {
+          "version": "6.12.1",
+          "samples": 11,
+          "index": 147.32318,
+          "averageIndex": 148.62263,
+          "metrics": {
+            "marker_ms": 125.0,
+            "working_set_mib": 31.6875,
+            "rebuild_ms": 2296.0
+          },
+          "averages": {
+            "marker_ms": 120.8181818,
+            "working_set_mib": 31.6867898,
+            "rebuild_ms": 2255.6363636
+          },
+          "minimum": 141.00053,
+          "maximum": 153.24405
+        },
+        "electron": {
+          "version": "45.8.3",
+          "samples": 11,
+          "index": 138.43837,
+          "averageIndex": 138.94582,
+          "metrics": {
+            "marker_ms": 250.0,
+            "working_set_mib": 253.0,
+            "rebuild_ms": 63.0
+          },
+          "averages": {
+            "marker_ms": 238.4545455,
+            "working_set_mib": 253.4534801,
+            "rebuild_ms": 66.9090909
+          },
+          "minimum": 134.66152,
+          "maximum": 142.20275
+        },
+        "wails": {
+          "version": "2.17.8",
+          "samples": 11,
+          "index": 107.77932,
+          "averageIndex": 107.90841,
+          "metrics": {
+            "marker_ms": 453.0,
+            "working_set_mib": 290.8984375,
+            "rebuild_ms": 766.0
+          },
+          "averages": {
+            "marker_ms": 458.9090909,
+            "working_set_mib": 291.4698153,
+            "rebuild_ms": 771.3636364
+          },
+          "minimum": 105.00032,
+          "maximum": 110.23598
+        },
+        "avalonia": {
+          "version": "12.2.2",
+          "samples": 11,
+          "index": 115.1366,
+          "averageIndex": 115.83062,
+          "metrics": {
+            "marker_ms": 781.0,
+            "working_set_mib": 92.5,
+            "rebuild_ms": 375.0
+          },
+          "averages": {
+            "marker_ms": 769.9090909,
+            "working_set_mib": 92.5621449,
+            "rebuild_ms": 399.1818182
+          },
+          "minimum": 112.77571,
+          "maximum": 118.96138
+        }
+      },
+      "path": "results/comparisons/desktop.json",
+      "revision": "f1f0ca805b88e9627ad029efabfbb32177ea9a58",
+      "job": 164023572897,
+      "gpui": [
+        "krate: gpui d3d11 adapter=\"Microsoft Basic Render Driver\" software=true driver=\"Unknown Vendor (ID: 0x1414)\" version=\"10.0.26100.33648\""
+      ]
+    },
+    {
       "group": "engine",
       "track": "engine",
       "title": "JavaScript shells",

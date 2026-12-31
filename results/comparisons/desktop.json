@@ -1,0 +1,2480 @@
+{
+  "protocol": "matched-1",
+  "group": "desktop",
+  "contract": {
+    "title": "Edit and launch a desktop app",
+    "contract": "One Windows x64 runner. Change a colour, rebuild with dependencies and framework shells already installed, launch and verify a large patch of the requested colour. Time to visible colour includes screen polling. Working set sums the process tree two seconds later and can count shared pages more than once. One small window with text. Excludes installer packaging.",
+    "rounds": 11,
+    "metrics": {
+      "marker_ms": [
+        500,
+        50
+      ],
+      "working_set_mib": [
+        150,
+        30
+      ],
+      "rebuild_ms": [
+        5000,
+        20
+      ]
+    }
+  },
+  "system": {
+    "os": "Windows",
+    "release": "2025Server",
+    "arch": "AMD64",
+    "cpu": "AMD64 Family 26 Model 2 Stepping 1, AuthenticAMD",
+    "threads": 4,
+    "image": "20261213.340.1"
+  },
+  "run": "52976082731",
+  "attempt": "1",
+  "revision": "f1f0ca805b88e9627ad029efabfbb32177ea9a58",
+  "started": "2026-12-31T14:17:43.430264+00:00",
+  "versions": {
+    "react-native-windows": "0.85.4",
+    "krate-native-cpu": "63d9ea1117",
+    "krate-native-gpui": "63d9ea1117",
+    "krate-webview": "63d9ea1117",
+    "tauri": "2.13.1",
+    "slint": "1.19.1",
+    "flutter": "3.50.4",
+    "qt": "6.12.1",
+    "electron": "45.8.3",
+    "wails": "2.17.8",
+    "avalonia": "12.2.2"
+  },
+  "details": {
+    "actions": {
+      "react-native-windows": "Production Metro bundle in a prebuilt x64 release host",
+      "krate-native-cpu": "Krate native build with prebuilt release shell",
+      "krate-native-gpui": "Krate native build with prebuilt release shell",
+      "krate-webview": "Krate native build with prebuilt release shell",
+      "tauri": "Cargo release build with embedded HTML",
+      "slint": "Slint Rust and software renderer in a Cargo release build",
+      "flutter": "Flutter Windows release build",
+      "qt": "Qt Widgets and the CMake Release target",
+      "electron": "Production JavaScript bundle for the installed Electron runtime",
+      "wails": "Go production build with embedded HTML",
+      "avalonia": ".NET Release build with restored dependencies"
+    },
+    "colors": [
+      "20b070",
+      "c46235",
+      "406fcd",
+      "7b42c2",
+      "d63470",
+      "427382",
+      "cb2d43",
+      "3979ba",
+      "53682d",
+      "9d8561",
+      "685194",
+      "bf408c"
+    ],
+    "settle": 2,
+    "minimumPixels": 30000
+  },
+  "order": [
+    "react-native-windows",
+    "krate-native-cpu",
+    "krate-native-gpui",
+    "krate-webview",
+    "tauri",
+    "slint",
+    "flutter",
+    "qt",
+    "electron",
+    "wails",
+    "avalonia"
+  ],
+  "warmup": [
+    {
+      "tool": "react-native-windows",
+      "block": 0,
+      "position": 1,
+      "metrics": {
+        "rebuild_ms": 10500.0,
+        "marker_ms": 280.99999999994907,
+        "working_set_mib": 83.94140625
+      },
+      "checks": {
+        "stable": true,
+        "color": "20b070",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 88018944
+      }
+    },
+    {
+      "tool": "krate-native-cpu",
+      "block": 0,
+      "position": 2,
+      "metrics": {
+        "rebuild_ms": 77.99999999997453,
+        "marker_ms": 188.00000000010186,
+        "working_set_mib": 35.26171875
+      },
+      "checks": {
+        "stable": true,
+        "color": "20b070",
+        "processes": 1,
+        "renderer": "renderer=native window=cpu",
+        "adapter": null,
+        "rss_bytes": 36974592
+      }
+    },
+    {
+      "tool": "krate-native-gpui",
+      "block": 0,
+      "position": 3,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 155.99999999994907,
+        "working_set_mib": 44.46484375
+      },
+      "checks": {
+        "stable": true,
+        "color": "20b070",
+        "processes": 1,
+        "renderer": "renderer=native window=gpui",
+        "adapter": "krate: gpui d3d11 adapter=\"Microsoft Basic Render Driver\" software=true driver=\"Unknown Vendor (ID: 0x1414)\" version=\"10.0.26100.33648\"",
+        "rss_bytes": 46624768
+      }
+    },
+    {
+      "tool": "krate-webview",
+      "block": 0,
+      "position": 4,
+      "metrics": {
+        "rebuild_ms": 47.000000000025466,
+        "marker_ms": 6719.000000000051,
+        "working_set_mib": 292.44921875
+      },
+      "checks": {
+        "stable": true,
+        "color": "20b070",
+        "processes": 7,
+        "renderer": "renderer=webview window=system",
+        "adapter": null,
+        "rss_bytes": 306655232
+      }
+    },
+    {
+      "tool": "tauri",
+      "block": 0,
+      "position": 5,
+      "metrics": {
+        "rebuild_ms": 150172.00000000003,
+        "marker_ms": 1297.0000000000255,
+        "working_set_mib": 287.953125
+      },
+      "checks": {
+        "stable": true,
+        "color": "20b070",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 301940736
+      }
+    },
+    {
+      "tool": "slint",
+      "block": 0,
+      "position": 6,
+      "metrics": {
+        "rebuild_ms": 190500.0,
+        "marker_ms": 235.00000000012733,
+        "working_set_mib": 20.5078125
+      },
+      "checks": {
+        "stable": true,
+        "color": "20b070",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 21504000
+      }
+    },
+    {
+      "tool": "flutter",
+      "block": 0,
+      "position": 7,
+      "metrics": {
+        "rebuild_ms": 34485.00000000013,
+        "marker_ms": 547.0000000000255,
+        "working_set_mib": 69.5859375
+      },
+      "checks": {
+        "stable": true,
+        "color": "20b070",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 72966144
+      }
+    },
+    {
+      "tool": "qt",
+      "block": 0,
+      "position": 8,
+      "metrics": {
+        "rebuild_ms": 2233.9999999999236,
+        "marker_ms": 233.9999999999236,
+        "working_set_mib": 31.99609375
+      },
+      "checks": {
+        "stable": true,
+        "color": "20b070",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 33550336
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 0,
+      "position": 9,
+      "metrics": {
+        "rebuild_ms": 61.99999999989814,
+        "marker_ms": 344.00000000005093,
+        "working_set_mib": 253.0078125
+      },
+      "checks": {
+        "stable": true,
+        "color": "20b070",
+        "processes": 4,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 265297920
+      }
+    },
+    {
+      "tool": "wails",
+      "block": 0,
+      "position": 10,
+      "metrics": {
+        "rebuild_ms": 13969.000000000051,
+        "marker_ms": 1452.9999999999745,
+        "working_set_mib": 290.6171875
+      },
+      "checks": {
+        "stable": true,
+        "color": "20b070",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 304734208
+      }
+    },
+    {
+      "tool": "avalonia",
+      "block": 0,
+      "position": 11,
+      "metrics": {
+        "rebuild_ms": 7045.999999999822,
+        "marker_ms": 2155.999999999949,
+        "working_set_mib": 94.57421875
+      },
+      "checks": {
+        "stable": true,
+        "color": "20b070",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 99168256
+      }
+    }
+  ],
+  "trials": [
+    {
+      "tool": "react-native-windows",
+      "block": 1,
+      "position": 1,
+      "metrics": {
+        "rebuild_ms": 1922.0000000000255,
+        "marker_ms": 327.99999999997453,
+        "working_set_mib": 81.6328125
+      },
+      "checks": {
+        "stable": true,
+        "color": "c46235",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 85598208
+      }
+    },
+    {
+      "tool": "krate-native-cpu",
+      "block": 1,
+      "position": 2,
+      "metrics": {
+        "rebuild_ms": 77.99999999997453,
+        "marker_ms": 139.99999999987267,
+        "working_set_mib": 34.78515625
+      },
+      "checks": {
+        "stable": true,
+        "color": "c46235",
+        "processes": 1,
+        "renderer": "renderer=native window=cpu",
+        "adapter": null,
+        "rss_bytes": 36474880
+      }
+    },
+    {
+      "tool": "avalonia",
+      "block": 1,
+      "position": 3,
+      "metrics": {
+        "rebuild_ms": 452.99999999997453,
+        "marker_ms": 780.9999999999491,
+        "working_set_mib": 92.359375
+      },
+      "checks": {
+        "stable": true,
+        "color": "c46235",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 96845824
+      }
+    },
+    {
+      "tool": "krate-native-gpui",
+      "block": 1,
+      "position": 4,
+      "metrics": {
+        "rebuild_ms": 47.000000000025466,
+        "marker_ms": 141.0000000000764,
+        "working_set_mib": 44.5390625
+      },
+      "checks": {
+        "stable": true,
+        "color": "c46235",
+        "processes": 1,
+        "renderer": "renderer=native window=gpui",
+        "adapter": "krate: gpui d3d11 adapter=\"Microsoft Basic Render Driver\" software=true driver=\"Unknown Vendor (ID: 0x1414)\" version=\"10.0.26100.33648\"",
+        "rss_bytes": 46702592
+      }
+    },
+    {
+      "tool": "wails",
+      "block": 1,
+      "position": 5,
+      "metrics": {
+        "rebuild_ms": 702.9999999999745,
+        "marker_ms": 422.00000000002547,
+        "working_set_mib": 292.8515625
+      },
+      "checks": {
+        "stable": true,
+        "color": "c46235",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 307077120
+      }
+    },
+    {
+      "tool": "krate-webview",
+      "block": 1,
+      "position": 6,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 391.0000000000764,
+        "working_set_mib": 300.1015625
+      },
+      "checks": {
+        "stable": true,
+        "color": "c46235",
+        "processes": 7,
+        "renderer": "renderer=webview window=system",
+        "adapter": null,
+        "rss_bytes": 314679296
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 1,
+      "position": 7,
+      "metrics": {
+        "rebuild_ms": 61.99999999989814,
+        "marker_ms": 202.99999999997453,
+        "working_set_mib": 254.50390625
+      },
+      "checks": {
+        "stable": true,
+        "color": "c46235",
+        "processes": 4,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 266866688
+      }
+    },
+    {
+      "tool": "tauri",
+      "block": 1,
+      "position": 8,
+      "metrics": {
+        "rebuild_ms": 32327.999999999975,
+        "marker_ms": 422.00000000002547,
+        "working_set_mib": 289.40625
+      },
+      "checks": {
+        "stable": true,
+        "color": "c46235",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 303464448
+      }
+    },
+    {
+      "tool": "qt",
+      "block": 1,
+      "position": 9,
+      "metrics": {
+        "rebuild_ms": 2047.0000000000255,
+        "marker_ms": 186.99999999989814,
+        "working_set_mib": 31.6875
+      },
+      "checks": {
+        "stable": true,
+        "color": "c46235",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 33226752
+      }
+    },
+    {
+      "tool": "slint",
+      "block": 1,
+      "position": 10,
+      "metrics": {
+        "rebuild_ms": 1250.0,
+        "marker_ms": 94.00000000005093,
+        "working_set_mib": 18.90625
+      },
+      "checks": {
+        "stable": true,
+        "color": "c46235",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 19824640
+      }
+    },
+    {
+      "tool": "flutter",
+      "block": 1,
+      "position": 11,
+      "metrics": {
+        "rebuild_ms": 9516.000000000076,
+        "marker_ms": 311.99999999989814,
+        "working_set_mib": 70.13671875
+      },
+      "checks": {
+        "stable": true,
+        "color": "c46235",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 73543680
+      }
+    },
+    {
+      "tool": "krate-native-cpu",
+      "block": 2,
+      "position": 1,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 77.99999999997453,
+        "working_set_mib": 34.87109375
+      },
+      "checks": {
+        "stable": true,
+        "color": "406fcd",
+        "processes": 1,
+        "renderer": "renderer=native window=cpu",
+        "adapter": null,
+        "rss_bytes": 36564992
+      }
+    },
+    {
+      "tool": "krate-native-gpui",
+      "block": 2,
+      "position": 2,
+      "metrics": {
+        "rebuild_ms": 47.000000000025466,
+        "marker_ms": 125.0,
+        "working_set_mib": 44.49609375
+      },
+      "checks": {
+        "stable": true,
+        "color": "406fcd",
+        "processes": 1,
+        "renderer": "renderer=native window=gpui",
+        "adapter": "krate: gpui d3d11 adapter=\"Microsoft Basic Render Driver\" software=true driver=\"Unknown Vendor (ID: 0x1414)\" version=\"10.0.26100.33648\"",
+        "rss_bytes": 46657536
+      }
+    },
+    {
+      "tool": "react-native-windows",
+      "block": 2,
+      "position": 3,
+      "metrics": {
+        "rebuild_ms": 1797.0000000000255,
+        "marker_ms": 311.99999999989814,
+        "working_set_mib": 82.5234375
+      },
+      "checks": {
+        "stable": true,
+        "color": "406fcd",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 86532096
+      }
+    },
+    {
+      "tool": "krate-webview",
+      "block": 2,
+      "position": 4,
+      "metrics": {
+        "rebuild_ms": 61.99999999989814,
+        "marker_ms": 358.9999999999236,
+        "working_set_mib": 287.0859375
+      },
+      "checks": {
+        "stable": true,
+        "color": "406fcd",
+        "processes": 7,
+        "renderer": "renderer=webview window=system",
+        "adapter": null,
+        "rss_bytes": 301031424
+      }
+    },
+    {
+      "tool": "avalonia",
+      "block": 2,
+      "position": 5,
+      "metrics": {
+        "rebuild_ms": 516.0000000000764,
+        "marker_ms": 813.0000000001019,
+        "working_set_mib": 92.51953125
+      },
+      "checks": {
+        "stable": true,
+        "color": "406fcd",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 97013760
+      }
+    },
+    {
+      "tool": "tauri",
+      "block": 2,
+      "position": 6,
+      "metrics": {
+        "rebuild_ms": 35657.00000000015,
+        "marker_ms": 485.00000000012733,
+        "working_set_mib": 287.03515625
+      },
+      "checks": {
+        "stable": true,
+        "color": "406fcd",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 300978176
+      }
+    },
+    {
+      "tool": "wails",
+      "block": 2,
+      "position": 7,
+      "metrics": {
+        "rebuild_ms": 813.0000000001019,
+        "marker_ms": 485.00000000012733,
+        "working_set_mib": 290.8984375
+      },
+      "checks": {
+        "stable": true,
+        "color": "406fcd",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 305029120
+      }
+    },
+    {
+      "tool": "slint",
+      "block": 2,
+      "position": 8,
+      "metrics": {
+        "rebuild_ms": 1375.0,
+        "marker_ms": 77.99999999997453,
+        "working_set_mib": 18.875
+      },
+      "checks": {
+        "stable": true,
+        "color": "406fcd",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 19791872
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 2,
+      "position": 9,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 266.0000000000764,
+        "working_set_mib": 252.453125
+      },
+      "checks": {
+        "stable": true,
+        "color": "406fcd",
+        "processes": 4,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 264716288
+      }
+    },
+    {
+      "tool": "flutter",
+      "block": 2,
+      "position": 10,
+      "metrics": {
+        "rebuild_ms": 10844.000000000051,
+        "marker_ms": 405.99999999994907,
+        "working_set_mib": 69.85546875
+      },
+      "checks": {
+        "stable": true,
+        "color": "406fcd",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 73248768
+      }
+    },
+    {
+      "tool": "qt",
+      "block": 2,
+      "position": 11,
+      "metrics": {
+        "rebuild_ms": 2422.0000000000255,
+        "marker_ms": 125.0,
+        "working_set_mib": 31.66796875
+      },
+      "checks": {
+        "stable": true,
+        "color": "406fcd",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 33206272
+      }
+    },
+    {
+      "tool": "krate-native-gpui",
+      "block": 3,
+      "position": 1,
+      "metrics": {
+        "rebuild_ms": 108.9999999999236,
+        "marker_ms": 141.0000000000764,
+        "working_set_mib": 44.45703125
+      },
+      "checks": {
+        "stable": true,
+        "color": "7b42c2",
+        "processes": 1,
+        "renderer": "renderer=native window=gpui",
+        "adapter": "krate: gpui d3d11 adapter=\"Microsoft Basic Render Driver\" software=true driver=\"Unknown Vendor (ID: 0x1414)\" version=\"10.0.26100.33648\"",
+        "rss_bytes": 46616576
+      }
+    },
+    {
+      "tool": "krate-webview",
+      "block": 3,
+      "position": 2,
+      "metrics": {
+        "rebuild_ms": 61.99999999989814,
+        "marker_ms": 436.99999999989814,
+        "working_set_mib": 289.9765625
+      },
+      "checks": {
+        "stable": true,
+        "color": "7b42c2",
+        "processes": 7,
+        "renderer": "renderer=webview window=system",
+        "adapter": null,
+        "rss_bytes": 304062464
+      }
+    },
+    {
+      "tool": "krate-native-cpu",
+      "block": 3,
+      "position": 3,
+      "metrics": {
+        "rebuild_ms": 61.99999999989814,
+        "marker_ms": 125.0,
+        "working_set_mib": 34.7734375
+      },
+      "checks": {
+        "stable": true,
+        "color": "7b42c2",
+        "processes": 1,
+        "renderer": "renderer=native window=cpu",
+        "adapter": null,
+        "rss_bytes": 36462592
+      }
+    },
+    {
+      "tool": "tauri",
+      "block": 3,
+      "position": 4,
+      "metrics": {
+        "rebuild_ms": 37891.00000000007,
+        "marker_ms": 485.00000000012733,
+        "working_set_mib": 286.55078125
+      },
+      "checks": {
+        "stable": true,
+        "color": "7b42c2",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 300470272
+      }
+    },
+    {
+      "tool": "react-native-windows",
+      "block": 3,
+      "position": 5,
+      "metrics": {
+        "rebuild_ms": 2172.0000000000255,
+        "marker_ms": 266.0000000000764,
+        "working_set_mib": 81.8203125
+      },
+      "checks": {
+        "stable": true,
+        "color": "7b42c2",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 85794816
+      }
+    },
+    {
+      "tool": "slint",
+      "block": 3,
+      "position": 6,
+      "metrics": {
+        "rebuild_ms": 1405.999999999949,
+        "marker_ms": 77.99999999997453,
+        "working_set_mib": 18.90625
+      },
+      "checks": {
+        "stable": true,
+        "color": "7b42c2",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 19824640
+      }
+    },
+    {
+      "tool": "avalonia",
+      "block": 3,
+      "position": 7,
+      "metrics": {
+        "rebuild_ms": 500.0,
+        "marker_ms": 827.9999999999745,
+        "working_set_mib": 92.23046875
+      },
+      "checks": {
+        "stable": true,
+        "color": "7b42c2",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 96710656
+      }
+    },
+    {
+      "tool": "flutter",
+      "block": 3,
+      "position": 8,
+      "metrics": {
+        "rebuild_ms": 11235.000000000127,
+        "marker_ms": 436.99999999989814,
+        "working_set_mib": 69.01171875
+      },
+      "checks": {
+        "stable": true,
+        "color": "7b42c2",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 72364032
+      }
+    },
+    {
+      "tool": "wails",
+      "block": 3,
+      "position": 9,
+      "metrics": {
+        "rebuild_ms": 844.0000000000509,
+        "marker_ms": 469.00000000005093,
+        "working_set_mib": 291.26953125
+      },
+      "checks": {
+        "stable": true,
+        "color": "7b42c2",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 305418240
+      }
+    },
+    {
+      "tool": "qt",
+      "block": 3,
+      "position": 10,
+      "metrics": {
+        "rebuild_ms": 2438.000000000102,
+        "marker_ms": 94.00000000005093,
+        "working_set_mib": 31.6875
+      },
+      "checks": {
+        "stable": true,
+        "color": "7b42c2",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 33226752
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 3,
+      "position": 11,
+      "metrics": {
+        "rebuild_ms": 77.99999999997453,
+        "marker_ms": 280.99999999994907,
+        "working_set_mib": 255.01171875
+      },
+      "checks": {
+        "stable": true,
+        "color": "7b42c2",
+        "processes": 4,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 267399168
+      }
+    },
+    {
+      "tool": "krate-webview",
+      "block": 4,
+      "position": 1,
+      "metrics": {
+        "rebuild_ms": 77.99999999997453,
+        "marker_ms": 436.99999999989814,
+        "working_set_mib": 287.875
+      },
+      "checks": {
+        "stable": true,
+        "color": "d63470",
+        "processes": 7,
+        "renderer": "renderer=webview window=system",
+        "adapter": null,
+        "rss_bytes": 301858816
+      }
+    },
+    {
+      "tool": "tauri",
+      "block": 4,
+      "position": 2,
+      "metrics": {
+        "rebuild_ms": 37405.99999999995,
+        "marker_ms": 483.9999999999236,
+        "working_set_mib": 288.21484375
+      },
+      "checks": {
+        "stable": true,
+        "color": "d63470",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 302215168
+      }
+    },
+    {
+      "tool": "krate-native-gpui",
+      "block": 4,
+      "position": 3,
+      "metrics": {
+        "rebuild_ms": 61.99999999989814,
+        "marker_ms": 141.0000000000764,
+        "working_set_mib": 44.3984375
+      },
+      "checks": {
+        "stable": true,
+        "color": "d63470",
+        "processes": 1,
+        "renderer": "renderer=native window=gpui",
+        "adapter": "krate: gpui d3d11 adapter=\"Microsoft Basic Render Driver\" software=true driver=\"Unknown Vendor (ID: 0x1414)\" version=\"10.0.26100.33648\"",
+        "rss_bytes": 46555136
+      }
+    },
+    {
+      "tool": "slint",
+      "block": 4,
+      "position": 4,
+      "metrics": {
+        "rebuild_ms": 1389.9999999998727,
+        "marker_ms": 94.00000000005093,
+        "working_set_mib": 18.9140625
+      },
+      "checks": {
+        "stable": true,
+        "color": "d63470",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 19832832
+      }
+    },
+    {
+      "tool": "krate-native-cpu",
+      "block": 4,
+      "position": 5,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 108.9999999999236,
+        "working_set_mib": 34.76171875
+      },
+      "checks": {
+        "stable": true,
+        "color": "d63470",
+        "processes": 1,
+        "renderer": "renderer=native window=cpu",
+        "adapter": null,
+        "rss_bytes": 36450304
+      }
+    },
+    {
+      "tool": "flutter",
+      "block": 4,
+      "position": 6,
+      "metrics": {
+        "rebuild_ms": 10516.000000000076,
+        "marker_ms": 391.0000000000764,
+        "working_set_mib": 70.4375
+      },
+      "checks": {
+        "stable": true,
+        "color": "d63470",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 73859072
+      }
+    },
+    {
+      "tool": "react-native-windows",
+      "block": 4,
+      "position": 7,
+      "metrics": {
+        "rebuild_ms": 2139.9999999998727,
+        "marker_ms": 219.00000000005093,
+        "working_set_mib": 81.703125
+      },
+      "checks": {
+        "stable": true,
+        "color": "d63470",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 85671936
+      }
+    },
+    {
+      "tool": "qt",
+      "block": 4,
+      "position": 8,
+      "metrics": {
+        "rebuild_ms": 2295.9999999998217,
+        "marker_ms": 94.00000000005093,
+        "working_set_mib": 31.6796875
+      },
+      "checks": {
+        "stable": true,
+        "color": "d63470",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 33218560
+      }
+    },
+    {
+      "tool": "avalonia",
+      "block": 4,
+      "position": 9,
+      "metrics": {
+        "rebuild_ms": 358.9999999999236,
+        "marker_ms": 827.9999999999745,
+        "working_set_mib": 92.4765625
+      },
+      "checks": {
+        "stable": true,
+        "color": "d63470",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 96968704
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 4,
+      "position": 10,
+      "metrics": {
+        "rebuild_ms": 77.99999999997453,
+        "marker_ms": 217.9999999998472,
+        "working_set_mib": 256.70703125
+      },
+      "checks": {
+        "stable": true,
+        "color": "d63470",
+        "processes": 4,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 269176832
+      }
+    },
+    {
+      "tool": "wails",
+      "block": 4,
+      "position": 11,
+      "metrics": {
+        "rebuild_ms": 766.0000000000764,
+        "marker_ms": 469.00000000005093,
+        "working_set_mib": 290.51953125
+      },
+      "checks": {
+        "stable": true,
+        "color": "d63470",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 304631808
+      }
+    },
+    {
+      "tool": "tauri",
+      "block": 5,
+      "position": 1,
+      "metrics": {
+        "rebuild_ms": 32936.9999999999,
+        "marker_ms": 405.99999999994907,
+        "working_set_mib": 287.21484375
+      },
+      "checks": {
+        "stable": true,
+        "color": "427382",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 301166592
+      }
+    },
+    {
+      "tool": "slint",
+      "block": 5,
+      "position": 2,
+      "metrics": {
+        "rebuild_ms": 1219.000000000051,
+        "marker_ms": 125.0,
+        "working_set_mib": 18.87890625
+      },
+      "checks": {
+        "stable": true,
+        "color": "427382",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 19795968
+      }
+    },
+    {
+      "tool": "krate-webview",
+      "block": 5,
+      "position": 3,
+      "metrics": {
+        "rebuild_ms": 61.99999999989814,
+        "marker_ms": 422.00000000002547,
+        "working_set_mib": 294.8125
+      },
+      "checks": {
+        "stable": true,
+        "color": "427382",
+        "processes": 7,
+        "renderer": "renderer=webview window=system",
+        "adapter": null,
+        "rss_bytes": 309133312
+      }
+    },
+    {
+      "tool": "flutter",
+      "block": 5,
+      "position": 4,
+      "metrics": {
+        "rebuild_ms": 9610.000000000127,
+        "marker_ms": 375.0,
+        "working_set_mib": 69.90234375
+      },
+      "checks": {
+        "stable": true,
+        "color": "427382",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 73297920
+      }
+    },
+    {
+      "tool": "krate-native-gpui",
+      "block": 5,
+      "position": 5,
+      "metrics": {
+        "rebuild_ms": 61.99999999989814,
+        "marker_ms": 108.9999999999236,
+        "working_set_mib": 44.37109375
+      },
+      "checks": {
+        "stable": true,
+        "color": "427382",
+        "processes": 1,
+        "renderer": "renderer=native window=gpui",
+        "adapter": "krate: gpui d3d11 adapter=\"Microsoft Basic Render Driver\" software=true driver=\"Unknown Vendor (ID: 0x1414)\" version=\"10.0.26100.33648\"",
+        "rss_bytes": 46526464
+      }
+    },
+    {
+      "tool": "qt",
+      "block": 5,
+      "position": 6,
+      "metrics": {
+        "rebuild_ms": 2047.0000000000255,
+        "marker_ms": 108.9999999999236,
+        "working_set_mib": 31.6875
+      },
+      "checks": {
+        "stable": true,
+        "color": "427382",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 33226752
+      }
+    },
+    {
+      "tool": "krate-native-cpu",
+      "block": 5,
+      "position": 7,
+      "metrics": {
+        "rebuild_ms": 61.99999999989814,
+        "marker_ms": 77.99999999997453,
+        "working_set_mib": 34.77734375
+      },
+      "checks": {
+        "stable": true,
+        "color": "427382",
+        "processes": 1,
+        "renderer": "renderer=native window=cpu",
+        "adapter": null,
+        "rss_bytes": 36466688
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 5,
+      "position": 8,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 202.99999999997453,
+        "working_set_mib": 253.10546875
+      },
+      "checks": {
+        "stable": true,
+        "color": "427382",
+        "processes": 4,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 265400320
+      }
+    },
+    {
+      "tool": "react-native-windows",
+      "block": 5,
+      "position": 9,
+      "metrics": {
+        "rebuild_ms": 1922.0000000000255,
+        "marker_ms": 344.00000000005093,
+        "working_set_mib": 81.9296875
+      },
+      "checks": {
+        "stable": true,
+        "color": "427382",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 85909504
+      }
+    },
+    {
+      "tool": "wails",
+      "block": 5,
+      "position": 10,
+      "metrics": {
+        "rebuild_ms": 702.9999999999745,
+        "marker_ms": 452.99999999997453,
+        "working_set_mib": 293.296875
+      },
+      "checks": {
+        "stable": true,
+        "color": "427382",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 307544064
+      }
+    },
+    {
+      "tool": "avalonia",
+      "block": 5,
+      "position": 11,
+      "metrics": {
+        "rebuild_ms": 342.9999999998472,
+        "marker_ms": 733.9999999999236,
+        "working_set_mib": 93.5078125
+      },
+      "checks": {
+        "stable": true,
+        "color": "427382",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 98050048
+      }
+    },
+    {
+      "tool": "slint",
+      "block": 6,
+      "position": 1,
+      "metrics": {
+        "rebuild_ms": 1217.9999999998472,
+        "marker_ms": 108.9999999999236,
+        "working_set_mib": 18.8828125
+      },
+      "checks": {
+        "stable": true,
+        "color": "cb2d43",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 19800064
+      }
+    },
+    {
+      "tool": "flutter",
+      "block": 6,
+      "position": 2,
+      "metrics": {
+        "rebuild_ms": 9797.000000000025,
+        "marker_ms": 280.99999999994907,
+        "working_set_mib": 69.3828125
+      },
+      "checks": {
+        "stable": true,
+        "color": "cb2d43",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 72753152
+      }
+    },
+    {
+      "tool": "tauri",
+      "block": 6,
+      "position": 3,
+      "metrics": {
+        "rebuild_ms": 34077.99999999997,
+        "marker_ms": 438.00000000010186,
+        "working_set_mib": 287.41015625
+      },
+      "checks": {
+        "stable": true,
+        "color": "cb2d43",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 301371392
+      }
+    },
+    {
+      "tool": "qt",
+      "block": 6,
+      "position": 4,
+      "metrics": {
+        "rebuild_ms": 2077.9999999999745,
+        "marker_ms": 141.0000000000764,
+        "working_set_mib": 31.69921875
+      },
+      "checks": {
+        "stable": true,
+        "color": "cb2d43",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 33239040
+      }
+    },
+    {
+      "tool": "krate-webview",
+      "block": 6,
+      "position": 5,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 438.00000000010186,
+        "working_set_mib": 292.57421875
+      },
+      "checks": {
+        "stable": true,
+        "color": "cb2d43",
+        "processes": 7,
+        "renderer": "renderer=webview window=system",
+        "adapter": null,
+        "rss_bytes": 306786304
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 6,
+      "position": 6,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 250.0,
+        "working_set_mib": 252.703125
+      },
+      "checks": {
+        "stable": true,
+        "color": "cb2d43",
+        "processes": 4,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 264978432
+      }
+    },
+    {
+      "tool": "krate-native-gpui",
+      "block": 6,
+      "position": 7,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 141.0000000000764,
+        "working_set_mib": 44.390625
+      },
+      "checks": {
+        "stable": true,
+        "color": "cb2d43",
+        "processes": 1,
+        "renderer": "renderer=native window=gpui",
+        "adapter": "krate: gpui d3d11 adapter=\"Microsoft Basic Render Driver\" software=true driver=\"Unknown Vendor (ID: 0x1414)\" version=\"10.0.26100.33648\"",
+        "rss_bytes": 46546944
+      }
+    },
+    {
+      "tool": "wails",
+      "block": 6,
+      "position": 8,
+      "metrics": {
+        "rebuild_ms": 733.9999999999236,
+        "marker_ms": 422.00000000002547,
+        "working_set_mib": 289.9765625
+      },
+      "checks": {
+        "stable": true,
+        "color": "cb2d43",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 304062464
+      }
+    },
+    {
+      "tool": "krate-native-cpu",
+      "block": 6,
+      "position": 9,
+      "metrics": {
+        "rebuild_ms": 61.99999999989814,
+        "marker_ms": 77.99999999997453,
+        "working_set_mib": 34.72265625
+      },
+      "checks": {
+        "stable": true,
+        "color": "cb2d43",
+        "processes": 1,
+        "renderer": "renderer=native window=cpu",
+        "adapter": null,
+        "rss_bytes": 36409344
+      }
+    },
+    {
+      "tool": "avalonia",
+      "block": 6,
+      "position": 10,
+      "metrics": {
+        "rebuild_ms": 327.99999999997453,
+        "marker_ms": 733.9999999999236,
+        "working_set_mib": 92.203125
+      },
+      "checks": {
+        "stable": true,
+        "color": "cb2d43",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 96681984
+      }
+    },
+    {
+      "tool": "react-native-windows",
+      "block": 6,
+      "position": 11,
+      "metrics": {
+        "rebuild_ms": 2014.9999999998727,
+        "marker_ms": 250.0,
+        "working_set_mib": 81.80859375
+      },
+      "checks": {
+        "stable": true,
+        "color": "cb2d43",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 85782528
+      }
+    },
+    {
+      "tool": "flutter",
+      "block": 7,
+      "position": 1,
+      "metrics": {
+        "rebuild_ms": 10577.999999999975,
+        "marker_ms": 391.0000000000764,
+        "working_set_mib": 69.80078125
+      },
+      "checks": {
+        "stable": true,
+        "color": "3979ba",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 73191424
+      }
+    },
+    {
+      "tool": "qt",
+      "block": 7,
+      "position": 2,
+      "metrics": {
+        "rebuild_ms": 2407.000000000153,
+        "marker_ms": 94.00000000005093,
+        "working_set_mib": 31.68359375
+      },
+      "checks": {
+        "stable": true,
+        "color": "3979ba",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 33222656
+      }
+    },
+    {
+      "tool": "slint",
+      "block": 7,
+      "position": 3,
+      "metrics": {
+        "rebuild_ms": 1452.9999999999745,
+        "marker_ms": 108.9999999999236,
+        "working_set_mib": 18.8984375
+      },
+      "checks": {
+        "stable": true,
+        "color": "3979ba",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 19816448
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 7,
+      "position": 4,
+      "metrics": {
+        "rebuild_ms": 77.99999999997453,
+        "marker_ms": 250.0,
+        "working_set_mib": 251.8515625
+      },
+      "checks": {
+        "stable": true,
+        "color": "3979ba",
+        "processes": 4,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 264085504
+      }
+    },
+    {
+      "tool": "tauri",
+      "block": 7,
+      "position": 5,
+      "metrics": {
+        "rebuild_ms": 39858.99999999993,
+        "marker_ms": 469.00000000005093,
+        "working_set_mib": 291.78125
+      },
+      "checks": {
+        "stable": true,
+        "color": "3979ba",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 305954816
+      }
+    },
+    {
+      "tool": "wails",
+      "block": 7,
+      "position": 6,
+      "metrics": {
+        "rebuild_ms": 844.0000000000509,
+        "marker_ms": 516.0000000000764,
+        "working_set_mib": 293.546875
+      },
+      "checks": {
+        "stable": true,
+        "color": "3979ba",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 307806208
+      }
+    },
+    {
+      "tool": "krate-webview",
+      "block": 7,
+      "position": 7,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 452.99999999997453,
+        "working_set_mib": 289.98046875
+      },
+      "checks": {
+        "stable": true,
+        "color": "3979ba",
+        "processes": 7,
+        "renderer": "renderer=webview window=system",
+        "adapter": null,
+        "rss_bytes": 304066560
+      }
+    },
+    {
+      "tool": "avalonia",
+      "block": 7,
+      "position": 8,
+      "metrics": {
+        "rebuild_ms": 405.99999999994907,
+        "marker_ms": 860.0000000001273,
+        "working_set_mib": 92.6484375
+      },
+      "checks": {
+        "stable": true,
+        "color": "3979ba",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 97148928
+      }
+    },
+    {
+      "tool": "krate-native-gpui",
+      "block": 7,
+      "position": 9,
+      "metrics": {
+        "rebuild_ms": 77.99999999997453,
+        "marker_ms": 141.0000000000764,
+        "working_set_mib": 44.546875
+      },
+      "checks": {
+        "stable": true,
+        "color": "3979ba",
+        "processes": 1,
+        "renderer": "renderer=native window=gpui",
+        "adapter": "krate: gpui d3d11 adapter=\"Microsoft Basic Render Driver\" software=true driver=\"Unknown Vendor (ID: 0x1414)\" version=\"10.0.26100.33648\"",
+        "rss_bytes": 46710784
+      }
+    },
+    {
+      "tool": "react-native-windows",
+      "block": 7,
+      "position": 10,
+      "metrics": {
+        "rebuild_ms": 2282.000000000153,
+        "marker_ms": 250.0,
+        "working_set_mib": 81.71875
+      },
+      "checks": {
+        "stable": true,
+        "color": "3979ba",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 85688320
+      }
+    },
+    {
+      "tool": "krate-native-cpu",
+      "block": 7,
+      "position": 11,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 108.9999999999236,
+        "working_set_mib": 34.8125
+      },
+      "checks": {
+        "stable": true,
+        "color": "3979ba",
+        "processes": 1,
+        "renderer": "renderer=native window=cpu",
+        "adapter": null,
+        "rss_bytes": 36503552
+      }
+    },
+    {
+      "tool": "qt",
+      "block": 8,
+      "position": 1,
+      "metrics": {
+        "rebuild_ms": 2500.0,
+        "marker_ms": 125.0,
+        "working_set_mib": 31.671875
+      },
+      "checks": {
+        "stable": true,
+        "color": "53682d",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 33210368
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 8,
+      "position": 2,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 264.99999999987267,
+        "working_set_mib": 253.0
+      },
+      "checks": {
+        "stable": true,
+        "color": "53682d",
+        "processes": 4,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 265289728
+      }
+    },
+    {
+      "tool": "flutter",
+      "block": 8,
+      "position": 3,
+      "metrics": {
+        "rebuild_ms": 11530.999999999949,
+        "marker_ms": 358.9999999999236,
+        "working_set_mib": 70.15234375
+      },
+      "checks": {
+        "stable": true,
+        "color": "53682d",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 73560064
+      }
+    },
+    {
+      "tool": "wails",
+      "block": 8,
+      "position": 4,
+      "metrics": {
+        "rebuild_ms": 891.0000000000764,
+        "marker_ms": 500.0,
+        "working_set_mib": 290.40625
+      },
+      "checks": {
+        "stable": true,
+        "color": "53682d",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 304513024
+      }
+    },
+    {
+      "tool": "slint",
+      "block": 8,
+      "position": 5,
+      "metrics": {
+        "rebuild_ms": 1454.0000000001783,
+        "marker_ms": 77.99999999997453,
+        "working_set_mib": 18.86328125
+      },
+      "checks": {
+        "stable": true,
+        "color": "53682d",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 19779584
+      }
+    },
+    {
+      "tool": "avalonia",
+      "block": 8,
+      "position": 6,
+      "metrics": {
+        "rebuild_ms": 407.0000000001528,
+        "marker_ms": 860.0000000001273,
+        "working_set_mib": 92.546875
+      },
+      "checks": {
+        "stable": true,
+        "color": "53682d",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 97042432
+      }
+    },
+    {
+      "tool": "tauri",
+      "block": 8,
+      "position": 7,
+      "metrics": {
+        "rebuild_ms": 36780.99999999995,
+        "marker_ms": 438.00000000010186,
+        "working_set_mib": 286.90625
+      },
+      "checks": {
+        "stable": true,
+        "color": "53682d",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 300843008
+      }
+    },
+    {
+      "tool": "react-native-windows",
+      "block": 8,
+      "position": 8,
+      "metrics": {
+        "rebuild_ms": 2141.0000000000764,
+        "marker_ms": 282.0000000001528,
+        "working_set_mib": 81.7734375
+      },
+      "checks": {
+        "stable": true,
+        "color": "53682d",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 85745664
+      }
+    },
+    {
+      "tool": "krate-webview",
+      "block": 8,
+      "position": 9,
+      "metrics": {
+        "rebuild_ms": 61.99999999989814,
+        "marker_ms": 405.99999999994907,
+        "working_set_mib": 293.1875
+      },
+      "checks": {
+        "stable": true,
+        "color": "53682d",
+        "processes": 7,
+        "renderer": "renderer=webview window=system",
+        "adapter": null,
+        "rss_bytes": 307429376
+      }
+    },
+    {
+      "tool": "krate-native-cpu",
+      "block": 8,
+      "position": 10,
+      "metrics": {
+        "rebuild_ms": 77.99999999997453,
+        "marker_ms": 108.9999999999236,
+        "working_set_mib": 34.87109375
+      },
+      "checks": {
+        "stable": true,
+        "color": "53682d",
+        "processes": 1,
+        "renderer": "renderer=native window=cpu",
+        "adapter": null,
+        "rss_bytes": 36564992
+      }
+    },
+    {
+      "tool": "krate-native-gpui",
+      "block": 8,
+      "position": 11,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 141.0000000000764,
+        "working_set_mib": 44.3828125
+      },
+      "checks": {
+        "stable": true,
+        "color": "53682d",
+        "processes": 1,
+        "renderer": "renderer=native window=gpui",
+        "adapter": "krate: gpui d3d11 adapter=\"Microsoft Basic Render Driver\" software=true driver=\"Unknown Vendor (ID: 0x1414)\" version=\"10.0.26100.33648\"",
+        "rss_bytes": 46538752
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 9,
+      "position": 1,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 250.0,
+        "working_set_mib": 252.0078125
+      },
+      "checks": {
+        "stable": true,
+        "color": "9d8561",
+        "processes": 4,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 264249344
+      }
+    },
+    {
+      "tool": "wails",
+      "block": 9,
+      "position": 2,
+      "metrics": {
+        "rebuild_ms": 797.0000000000255,
+        "marker_ms": 452.99999999997453,
+        "working_set_mib": 293.07421875
+      },
+      "checks": {
+        "stable": true,
+        "color": "9d8561",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 307310592
+      }
+    },
+    {
+      "tool": "qt",
+      "block": 9,
+      "position": 3,
+      "metrics": {
+        "rebuild_ms": 2155.999999999949,
+        "marker_ms": 141.0000000000764,
+        "working_set_mib": 31.67578125
+      },
+      "checks": {
+        "stable": true,
+        "color": "9d8561",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 33214464
+      }
+    },
+    {
+      "tool": "avalonia",
+      "block": 9,
+      "position": 4,
+      "metrics": {
+        "rebuild_ms": 360.00000000012733,
+        "marker_ms": 686.9999999998981,
+        "working_set_mib": 92.4375
+      },
+      "checks": {
+        "stable": true,
+        "color": "9d8561",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 96927744
+      }
+    },
+    {
+      "tool": "flutter",
+      "block": 9,
+      "position": 5,
+      "metrics": {
+        "rebuild_ms": 10186.999999999898,
+        "marker_ms": 389.99999999987267,
+        "working_set_mib": 70.09765625
+      },
+      "checks": {
+        "stable": true,
+        "color": "9d8561",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 73502720
+      }
+    },
+    {
+      "tool": "react-native-windows",
+      "block": 9,
+      "position": 6,
+      "metrics": {
+        "rebuild_ms": 1938.0000000001019,
+        "marker_ms": 233.9999999999236,
+        "working_set_mib": 81.87890625
+      },
+      "checks": {
+        "stable": true,
+        "color": "9d8561",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 85856256
+      }
+    },
+    {
+      "tool": "slint",
+      "block": 9,
+      "position": 7,
+      "metrics": {
+        "rebuild_ms": 1219.000000000051,
+        "marker_ms": 94.00000000005093,
+        "working_set_mib": 18.90625
+      },
+      "checks": {
+        "stable": true,
+        "color": "9d8561",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 19824640
+      }
+    },
+    {
+      "tool": "krate-native-cpu",
+      "block": 9,
+      "position": 8,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 77.99999999997453,
+        "working_set_mib": 34.7734375
+      },
+      "checks": {
+        "stable": true,
+        "color": "9d8561",
+        "processes": 1,
+        "renderer": "renderer=native window=cpu",
+        "adapter": null,
+        "rss_bytes": 36462592
+      }
+    },
+    {
+      "tool": "tauri",
+      "block": 9,
+      "position": 9,
+      "metrics": {
+        "rebuild_ms": 32217.999999999847,
+        "marker_ms": 422.00000000002547,
+        "working_set_mib": 287.07421875
+      },
+      "checks": {
+        "stable": true,
+        "color": "9d8561",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 301019136
+      }
+    },
+    {
+      "tool": "krate-native-gpui",
+      "block": 9,
+      "position": 10,
+      "metrics": {
+        "rebuild_ms": 47.000000000025466,
+        "marker_ms": 125.0,
+        "working_set_mib": 44.5
+      },
+      "checks": {
+        "stable": true,
+        "color": "9d8561",
+        "processes": 1,
+        "renderer": "renderer=native window=gpui",
+        "adapter": "krate: gpui d3d11 adapter=\"Microsoft Basic Render Driver\" software=true driver=\"Unknown Vendor (ID: 0x1414)\" version=\"10.0.26100.33648\"",
+        "rss_bytes": 46661632
+      }
+    },
+    {
+      "tool": "krate-webview",
+      "block": 9,
+      "position": 11,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 375.0,
+        "working_set_mib": 295.234375
+      },
+      "checks": {
+        "stable": true,
+        "color": "9d8561",
+        "processes": 7,
+        "renderer": "renderer=webview window=system",
+        "adapter": null,
+        "rss_bytes": 309575680
+      }
+    },
+    {
+      "tool": "wails",
+      "block": 10,
+      "position": 1,
+      "metrics": {
+        "rebuild_ms": 702.9999999999745,
+        "marker_ms": 436.99999999989814,
+        "working_set_mib": 290.13671875
+      },
+      "checks": {
+        "stable": true,
+        "color": "685194",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 304230400
+      }
+    },
+    {
+      "tool": "avalonia",
+      "block": 10,
+      "position": 2,
+      "metrics": {
+        "rebuild_ms": 344.00000000005093,
+        "marker_ms": 686.9999999998981,
+        "working_set_mib": 92.5
+      },
+      "checks": {
+        "stable": true,
+        "color": "685194",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 96993280
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 10,
+      "position": 3,
+      "metrics": {
+        "rebuild_ms": 61.99999999989814,
+        "marker_ms": 233.9999999999236,
+        "working_set_mib": 253.71484375
+      },
+      "checks": {
+        "stable": true,
+        "color": "685194",
+        "processes": 4,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 266039296
+      }
+    },
+    {
+      "tool": "react-native-windows",
+      "block": 10,
+      "position": 4,
+      "metrics": {
+        "rebuild_ms": 2141.0000000000764,
+        "marker_ms": 219.00000000005093,
+        "working_set_mib": 81.8828125
+      },
+      "checks": {
+        "stable": true,
+        "color": "685194",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 85860352
+      }
+    },
+    {
+      "tool": "qt",
+      "block": 10,
+      "position": 5,
+      "metrics": {
+        "rebuild_ms": 2327.9999999999745,
+        "marker_ms": 125.0,
+        "working_set_mib": 31.7265625
+      },
+      "checks": {
+        "stable": true,
+        "color": "685194",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 33267712
+      }
+    },
+    {
+      "tool": "krate-native-cpu",
+      "block": 10,
+      "position": 6,
+      "metrics": {
+        "rebuild_ms": 61.99999999989814,
+        "marker_ms": 94.00000000005093,
+        "working_set_mib": 34.77734375
+      },
+      "checks": {
+        "stable": true,
+        "color": "685194",
+        "processes": 1,
+        "renderer": "renderer=native window=cpu",
+        "adapter": null,
+        "rss_bytes": 36466688
+      }
+    },
+    {
+      "tool": "flutter",
+      "block": 10,
+      "position": 7,
+      "metrics": {
+        "rebuild_ms": 10422.000000000025,
+        "marker_ms": 342.9999999998472,
+        "working_set_mib": 69.421875
+      },
+      "checks": {
+        "stable": true,
+        "color": "685194",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 72794112
+      }
+    },
+    {
+      "tool": "krate-native-gpui",
+      "block": 10,
+      "position": 8,
+      "metrics": {
+        "rebuild_ms": 92.9999999998472,
+        "marker_ms": 125.0,
+        "working_set_mib": 44.4375
+      },
+      "checks": {
+        "stable": true,
+        "color": "685194",
+        "processes": 1,
+        "renderer": "renderer=native window=gpui",
+        "adapter": "krate: gpui d3d11 adapter=\"Microsoft Basic Render Driver\" software=true driver=\"Unknown Vendor (ID: 0x1414)\" version=\"10.0.26100.33648\"",
+        "rss_bytes": 46596096
+      }
+    },
+    {
+      "tool": "slint",
+      "block": 10,
+      "position": 9,
+      "metrics": {
+        "rebuild_ms": 1295.9999999998217,
+        "marker_ms": 47.000000000025466,
+        "working_set_mib": 18.90625
+      },
+      "checks": {
+        "stable": true,
+        "color": "685194",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 19824640
+      }
+    },
+    {
+      "tool": "krate-webview",
+      "block": 10,
+      "position": 10,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 452.99999999997453,
+        "working_set_mib": 289.80078125
+      },
+      "checks": {
+        "stable": true,
+        "color": "685194",
+        "processes": 7,
+        "renderer": "renderer=webview window=system",
+        "adapter": null,
+        "rss_bytes": 303878144
+      }
+    },
+    {
+      "tool": "tauri",
+      "block": 10,
+      "position": 11,
+      "metrics": {
+        "rebuild_ms": 36280.99999999995,
+        "marker_ms": 422.00000000002547,
+        "working_set_mib": 286.78515625
+      },
+      "checks": {
+        "stable": true,
+        "color": "685194",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 300716032
+      }
+    },
+    {
+      "tool": "avalonia",
+      "block": 11,
+      "position": 1,
+      "metrics": {
+        "rebuild_ms": 375.0,
+        "marker_ms": 657.0000000001528,
+        "working_set_mib": 92.75390625
+      },
+      "checks": {
+        "stable": true,
+        "color": "bf408c",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 97259520
+      }
+    },
+    {
+      "tool": "react-native-windows",
+      "block": 11,
+      "position": 2,
+      "metrics": {
+        "rebuild_ms": 1922.0000000000255,
+        "marker_ms": 327.99999999997453,
+        "working_set_mib": 81.828125
+      },
+      "checks": {
+        "stable": true,
+        "color": "bf408c",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 85803008
+      }
+    },
+    {
+      "tool": "wails",
+      "block": 11,
+      "position": 3,
+      "metrics": {
+        "rebuild_ms": 686.9999999998981,
+        "marker_ms": 422.00000000002547,
+        "working_set_mib": 290.19140625
+      },
+      "checks": {
+        "stable": true,
+        "color": "bf408c",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 304287744
+      }
+    },
+    {
+      "tool": "krate-native-cpu",
+      "block": 11,
+      "position": 4,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 125.0,
+        "working_set_mib": 34.78125
+      },
+      "checks": {
+        "stable": true,
+        "color": "bf408c",
+        "processes": 1,
+        "renderer": "renderer=native window=cpu",
+        "adapter": null,
+        "rss_bytes": 36470784
+      }
+    },
+    {
+      "tool": "electron",
+      "block": 11,
+      "position": 5,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 202.99999999997453,
+        "working_set_mib": 252.9296875
+      },
+      "checks": {
+        "stable": true,
+        "color": "bf408c",
+        "processes": 4,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 265216000
+      }
+    },
+    {
+      "tool": "krate-native-gpui",
+      "block": 11,
+      "position": 6,
+      "metrics": {
+        "rebuild_ms": 61.99999999989814,
+        "marker_ms": 141.0000000000764,
+        "working_set_mib": 44.4921875
+      },
+      "checks": {
+        "stable": true,
+        "color": "bf408c",
+        "processes": 1,
+        "renderer": "renderer=native window=gpui",
+        "adapter": "krate: gpui d3d11 adapter=\"Microsoft Basic Render Driver\" software=true driver=\"Unknown Vendor (ID: 0x1414)\" version=\"10.0.26100.33648\"",
+        "rss_bytes": 46653440
+      }
+    },
+    {
+      "tool": "qt",
+      "block": 11,
+      "position": 7,
+      "metrics": {
+        "rebuild_ms": 2092.999999999847,
+        "marker_ms": 94.00000000005093,
+        "working_set_mib": 31.6875
+      },
+      "checks": {
+        "stable": true,
+        "color": "bf408c",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 33226752
+      }
+    },
+    {
+      "tool": "krate-webview",
+      "block": 11,
+      "position": 8,
+      "metrics": {
+        "rebuild_ms": 63.00000000010186,
+        "marker_ms": 422.00000000002547,
+        "working_set_mib": 291.25390625
+      },
+      "checks": {
+        "stable": true,
+        "color": "bf408c",
+        "processes": 7,
+        "renderer": "renderer=webview window=system",
+        "adapter": null,
+        "rss_bytes": 305401856
+      }
+    },
+    {
+      "tool": "flutter",
+      "block": 11,
+      "position": 9,
+      "metrics": {
+        "rebuild_ms": 10717.999999999847,
+        "marker_ms": 327.99999999997453,
+        "working_set_mib": 70.0234375
+      },
+      "checks": {
+        "stable": true,
+        "color": "bf408c",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 73424896
+      }
+    },
+    {
+      "tool": "tauri",
+      "block": 11,
+      "position": 10,
+      "metrics": {
+        "rebuild_ms": 35686.9999999999,
+        "marker_ms": 500.0,
+        "working_set_mib": 287.12109375
+      },
+      "checks": {
+        "stable": true,
+        "color": "bf408c",
+        "processes": 7,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 301068288
+      }
+    },
+    {
+      "tool": "slint",
+      "block": 11,
+      "position": 11,
+      "metrics": {
+        "rebuild_ms": 1452.9999999999745,
+        "marker_ms": 94.00000000005093,
+        "working_set_mib": 18.84375
+      },
+      "checks": {
+        "stable": true,
+        "color": "bf408c",
+        "processes": 1,
+        "renderer": null,
+        "adapter": null,
+        "rss_bytes": 19759104
+      }
+    }
+  ],
+  "ended": "2026-12-31T14:41:07.806530+00:00",
+  "github": {
+    "artifact": 18338046278,
+    "artifact_digest": "sha256:4855e7d64e9ede5e019b26610b287ecf0517e988276c22a3e197a2424582ee34",
+    "revision": "f1f0ca805b88e9627ad029efabfbb32177ea9a58",
+    "run": 52976082731,
+    "job": 164023572897
+  }
+}
