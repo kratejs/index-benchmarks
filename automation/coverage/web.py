@@ -74,11 +74,20 @@ const app=createRouter();
 app.map(route({home:'/'}),{actions:{home(){return new Response('"""+html+"""',{headers:{'content-type':'text/html'}})}}});
 """+adapter)
     else:
-        write('app.mjs',"""import {createQwikCity} from '@builder.io/qwik-city/middleware/node';
-import {createServer} from 'node:http';
-const page={onGet: ev=>ev.html(200,'"""+html+"""')};
-const {router}=createQwikCity({origin:'http://127.0.0.1:4173',qwikCityPlan:{routes:[['/',[async()=>page]]]}});
-createServer((req,res)=>router(req,res,()=>{res.writeHead(404);res.end()})).listen(4173,'127.0.0.1');""")
+        write('app.mjs',"""import {requestHandler} from '@builder.io/qwik-city/middleware/request-handler';
+import {_serializeData,_deserializeData,_verifySerializable} from '@builder.io/qwik';
+const page={onGet:ev=>ev.html(200,'"""+html+"""')};
+const app={async fetch(request){
+ const result=await requestHandler({mode:'server',url:new URL(request.url),request,platform:{},
+ env:{get:k=>process.env[k]},getClientConn:()=>({}),
+ getWritableStream(status,headers,cookie,resolve){
+ const stream=new TransformStream();resolve(new Response(stream.readable,{status,headers}));return stream.writable;
+ }},{qwikCityPlan:{routes:[['/',[async()=>page]]]}},{_serializeData,_deserializeData,_verifySerializable});
+ if(!result)return new Response(null,{status:404});
+ result.completion.then(e=>{if(e)console.error(e)});
+ return result.response;
+}};
+"""+adapter)
     build=['esbuild','app.mjs','--bundle','--platform=node','--format=esm','--packages=external','--outfile=dist/main.mjs']
     serve=['node','dist/main.mjs']
 elif tool=='fresh':
@@ -89,13 +98,13 @@ elif tool=='fresh':
 const app=new App();
 app.get('/',ctx=>ctx.html('"""+html+"""'));
 await app.listen({hostname:'127.0.0.1',port:4173});""")
-    build=['deno','compile','-A','--output','dist/app','main.ts']
+    build=['deno','compile','--node-modules-dir=auto','-A','--output','dist/app','main.ts']
     serve=['./dist/app']
 elif tool=='angular':
     version='22.3.4'
     mode='Angular CLI production client application'
     server=False
-    run('npx','--yes','@angular/cli@'+version,'new','article','--defaults','--skip-git','--skip-tests',
+    run('npx','--yes','@angular/cli@22.3.2','new','article','--defaults','--skip-git','--skip-tests',
         '--skip-install','--package-manager=npm','--routing=false','--style=css','--ssr=false')
     os.chdir('article')
     install('@angular/core@'+version)
@@ -110,7 +119,7 @@ elif tool=='gatsby':
     mode='Gatsby static production page'
     server=False
     write('package.json','{"name":"indexprobe","private":true,"version":"1.0.0"}')
-    install('gatsby@'+version,'react@18.3.1','react-dom@18.3.1')
+    install('gatsby@'+version,'react@18.3.1','react-dom@18.3.1','ajv@8.17.1')
     write('src/pages/index.js',"import React from 'react'; export default function Page(){return <h1>Index article</h1>}")
     build=['gatsby','build']
     out='public'
