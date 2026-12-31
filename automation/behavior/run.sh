@@ -15,10 +15,20 @@ case "$SUITE" in
     export CHECKS_OUT="$(cygpath -w "$CHECKS_OUT")"
     PYTHONUTF8=1 python -B "$here/desktop/krate-window.py"
     ;;
-  krate-speech)
+  krate-speech|krate-driver)
     source "$GITHUB_WORKSPACE/automation/coverage/display.sh" libwebkit2gtk-4.1-dev libxdo-dev libasound2-dev openbox libxi6 libx11-xcb1 libxcursor1 at-spi2-core locales fonts-dejavu-core fonts-liberation fonts-noto-core fonts-noto-cjk fonts-noto-color-emoji
     sudo locale-gen en_US.UTF-8
-    python3 -B "$here/desktop/krate-window.py"
+    if [[ "$SUITE" == krate-driver ]]; then
+      python3 -B "$here/desktop/krate-driver.py"
+    else
+      python3 -B "$here/desktop/krate-window.py"
+    fi
+    ;;
+  services-adapters) bash "$here/services/adapters/run.sh" ;;
+  zola-legacy)
+    export TOOLS="$PWD/bin"
+    python3 -B "$here/services/install.py" "$TOOLS" static
+    python3 -B "$here/services/legacy.py"
     ;;
   services-js|services-compiled|services-static) bash "$here/services/run.sh" "$SUITE" ;;
   routes) python3 -B "$here/web/run.py" remix react-router fresh ;;

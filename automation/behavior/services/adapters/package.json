@@ -1,0 +1,15 @@
+{
+  "name": "index-adapter-checks",
+  "private": true,
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "3.1200.0",
+    "@blastorg/fastify-aws-dynamodb-cache": "3.0.1",
+    "@fastify/nextjs": "11.0.1",
+    "dynalite": "4.0.0",
+    "fastify": "5.12.10",
+    "hono": "5.0.7",
+    "next": "13.5.11",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
