@@ -39,12 +39,16 @@ case "$SUITE" in
   routes) python3 -B "$here/web/run.py" remix react-router fresh ;;
   frameworks) python3 -B "$here/web/run.py" krate next-js astro nuxt sveltekit ;;
   clients) python3 -B "$here/web/run.py" angular gatsby solidstart tanstack-start qwik-city ;;
-  pages-static)
+  pages-static|pages-fresh)
     export TOOLS="$PWD/tools"
     cp "$here/cloudflare"/{package.json,package-lock.json} .
     npm ci --prefix "$PWD" --ignore-scripts --no-audit --no-fund
-    python3 -B "$here/services/install.py" "$TOOLS" static
-    python3 -B "$here/cloudflare/static.py"
+    if [[ "$SUITE" == pages-fresh ]]; then
+      python3 -B "$here/cloudflare/fresh.py"
+    else
+      python3 -B "$here/services/install.py" "$TOOLS" static
+      python3 -B "$here/cloudflare/static.py"
+    fi
     ;;
   pages-workers)
     python3 -B "$here/cloudflare/workers.py"

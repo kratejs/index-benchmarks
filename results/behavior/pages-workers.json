@@ -1,0 +1,70 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "pages-workers",
+  "revision": "ac9d3b67417e1d5e1f5579861343df94b6963302",
+  "run": "52974730988",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T13:40:42.989100+00:00",
+  "rows": [
+    {
+      "id": "react-router",
+      "track": "tooling",
+      "name": "Cloudflare deployment",
+      "version": "8.5.5",
+      "scenario": "Build with the Cloudflare Vite plugin 2.2.3. Verify request-dependent route responses with the WebSocketPair constructor available. Compare a changed static asset byte for byte. Local preview only. Account provisioning, Git integration and public hosting were outside this check.",
+      "expected": "responses 2/2, asset 1/1",
+      "actual": [
+        "responses 2/2, asset 1/1",
+        "responses 2/2, asset 1/1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "solidstart",
+      "track": "tooling",
+      "name": "Cloudflare deployment",
+      "version": "2.2.6",
+      "scenario": "Build with the Cloudflare Vite plugin 2.2.3. Verify request-dependent route responses with the WebSocketPair constructor available. Compare a changed static asset byte for byte. Local preview only. Account provisioning, Git integration and public hosting were outside this check.",
+      "expected": "responses 2/2, asset 1/1",
+      "actual": [
+        "responses 2/2, asset 1/1",
+        "responses 2/2, asset 1/1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "tanstack-start",
+      "track": "tooling",
+      "name": "Cloudflare deployment",
+      "version": "1.170.3",
+      "scenario": "Build with the Cloudflare Vite plugin 2.2.3. Verify request-dependent route responses with the WebSocketPair constructor available. Compare a changed static asset byte for byte. Local preview only. Account provisioning, Git integration and public hosting were outside this check.",
+      "expected": "responses 2/2, asset 1/1",
+      "actual": [
+        "responses 2/2, asset 1/1",
+        "responses 2/2, asset 1/1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "qwik-city",
+      "track": "tooling",
+      "name": "Cloudflare deployment",
+      "version": "1.20.5",
+      "scenario": "Build with the Qwik Pages adapter with Wrangler 4.177.0. Verify request-dependent route responses with the WebSocketPair constructor available. Compare a changed static asset byte for byte. Local preview only. Account provisioning, Git integration and public hosting were outside this check.",
+      "expected": "responses 2/2, asset 1/1",
+      "actual": [
+        "responses 2/2, asset 1/1",
+        "responses 2/2, asset 1/1"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18333372883,
+    "artifact_digest": "sha256:9275529f6bb02703744d8ab5c6459c9ef5b82c929f4f45de94f2699c2a9698cd",
+    "revision": "ac9d3b67417e1d5e1f5579861343df94b6963302",
+    "run": 52974730988,
+    "job": 164019076056
+  }
+}
