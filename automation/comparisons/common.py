@@ -29,6 +29,24 @@ def schedule(ids, count):
 def recorded_process(cmd, limit=60, cwd=None, quiet=False, env=None):
     """Use wait4 for one exact child. poll()/communicate() would reap its usage first."""
     import tempfile
+    if platform.system()=='Linux':
+        wrapper=Path(os.environ['MEASURE_CHILD']).resolve()
+        with tempfile.TemporaryDirectory() as tmp, tempfile.TemporaryFile() as log:
+            record=Path(tmp)/'usage.txt'
+            child=subprocess.Popen([wrapper,record,*cmd],cwd=cwd,env=env,stdout=log,start_new_session=True)
+            try:
+                code=child.wait(timeout=limit)
+            except BaseException:
+                import signal
+                if child.poll() is None:
+                    os.killpg(child.pid,signal.SIGKILL)
+                    child.wait()
+                raise
+            log.seek(0)
+            if code:
+                raise RuntimeError((cmd[0],code,log.read().decode('utf-8','replace')[-1500:]))
+            time_ms,peak_kib=record.read_text().split()
+            return float(time_ms),int(peak_kib)/1024,None if quiet else log.read().decode('utf-8','replace').strip()
     with tempfile.TemporaryFile() as output:
         start = time.monotonic()
         proc = subprocess.Popen(cmd, cwd=cwd, env=env, stdout=output, start_new_session=True)
@@ -91,6 +109,8 @@ def collect(group, versions, run, details, ids=None):
             row = dict(tool=tool, block=n, position=position, metrics=metrics, checks=checks)
             report['trials' if n else 'warmup'].append(row)
         print(group, 'block', n, 'checked', len(order), flush=True)
+    if 'peak_rss_mib' in spec['metrics'] and len({t['metrics']['peak_rss_mib'] for t in report['trials']})<2:
+        raise ValueError('Unexpectedly identical peak RSS for the entire group')
     report['ended'] = datetime.now(timezone.utc).isoformat()
     dest = Path(os.environ['OUT'])
     dest.mkdir(parents=True,exist_ok=True)

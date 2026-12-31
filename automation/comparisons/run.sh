@@ -2,6 +2,10 @@
 set -euo pipefail
 here="$GITHUB_WORKSPACE/automation/comparisons"
 export DENO_NO_UPDATE_CHECK=1 BUN_DISABLE_TELEMETRY=1 CARGO_INCREMENTAL=0 CARGO_PROFILE_RELEASE_DEBUG=0
+if [[ "$(uname -s)" == Linux ]]; then
+  export MEASURE_CHILD="$PWD/measure-child"
+  cc -O2 -Werror -Wall "$here/child.c" -o "$MEASURE_CHILD"
+fi
 case "$SUITE" in
   windows-ui) bash "$here/windows/run.sh" ;;
   windows-*)

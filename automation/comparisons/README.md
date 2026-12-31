@@ -9,3 +9,5 @@ A failed check blocks publication of that group. The public results retain obser
 ## Article builds
 
 On the Intel Mac, add the Node 24.24.0 and Python binaries to PATH. Set GITHUB_SHA to the checked-out revision and OUT to an absolute results directory, then run `bash /path/to/checkout/automation/comparisons/articles.sh` from a new work directory. The script isolates the npm prefix, cache and user profile. Only clean the generated work directory after the report has been checked. The build score covers elapsed time and peak RSS. HTML output size is informational.
+
+On Linux a minimal C parent forks and waits for each target. The timed interval begins just before fork and ends after exit. Linux can count memory inherited by a new child before exec. We discarded the initial engine and runtime collection, in which all processes returned the same RSS after large downloads in the Python controller. A flat RSS series now invalidates a collection.
