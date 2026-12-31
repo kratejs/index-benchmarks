@@ -6,7 +6,7 @@ The **Product behavior checks** workflow runs selected examples twice on a clean
 - `qt` uses PySide with the Qt offscreen plugin. Native system dialogs and a hardware display are outside this check.
 - `electron` uses an isolated Xvfb session and a loopback HTTP service. Display scaling is simulated. Clipboard and shortcut checks stay in the virtual session.
 
-A receipt requires two exact results. A failed or incomplete run does not prove lack of support. Retain a CI record only after checking the artifact and the exact link to the documented feature. The runner uses disposable directories. Setup can download dependencies. Some transitive versions may change over time.
+A passing check requires two exact results. Receipts without an explicit flag require exact matches in both trials. A failed or incomplete run does not prove lack of support. Retain a CI record only after checking the artifact and the exact link to the documented feature. The runner uses disposable directories. Setup can download dependencies. Some transitive versions may change over time.
 - `frameworks` and `clients` check individual web fixtures using production builds, route handlers or in-memory framework instances. Every assertion identifies its actual scope.
 - `wails` exercises an embedded HTML document and Go host in two Xvfb sessions.
 - `flutter` runs desktop widget tests in the Flutter test engine.
@@ -14,3 +14,7 @@ A receipt requires two exact results. A failed or incomplete run does not prove 
 - `avalonia` uses the headless Avalonia application and test input devices.
 - `krate-desktop` runs selected upstream library and interaction tests at one pinned Krate commit. Shared SDK assertions can cover multiple applications. No GPU or OS browser launches are implied.
 - `tauri` uses the front-end SDK with a mock bridge, outside a native WebView.
+- `engines` runs standalone programs and embedding checks in the pinned hosts. The shell around a VM, feature flags and build modes can change a result. The report retains observed exceptions as well as successes.
+- `slint` exercises the Rust library with a software renderer.
+- `rnw` exercises Windows JavaScript modules with simulated host inputs. Look for the separate Windows measurements for application launches.
+- `krate-webview` runs selected WebKitGTK application tests under Xvfb with a private session per scenario.

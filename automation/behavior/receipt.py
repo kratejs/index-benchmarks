@@ -27,8 +27,11 @@ def validate(report):
         for field in ('name','scenario','version','expected'):
             if not isinstance(row[field],str) or not row[field].strip():
                 raise ValueError((key,field))
-        if row['actual'] != [row['expected']]*2:
-            raise ValueError((key,'Trial failed',row))
+        if (not isinstance(row['actual'],list) or len(row['actual'])!=2
+                or not all(isinstance(x,str) for x in row['actual'])):
+            raise ValueError((key,'Incomplete trial',row))
+        if row.get('passed',True) is not (row['actual']==[row['expected']]*2):
+            raise ValueError((key,'Misclassified trial',row))
 
 
 def main():
@@ -37,9 +40,11 @@ def main():
                   revision=os.environ['GITHUB_SHA'], run=os.environ['GITHUB_RUN_ID'],
                   attempt=os.environ['GITHUB_RUN_ATTEMPT'],platform=platform.system()+' '+platform.machine(),
                   time=datetime.datetime.now(datetime.timezone.utc).isoformat(),rows=rows)
+    for row in rows:
+        row['passed']=row['actual']==[row['expected']]*2
     validate(report)
     (Path(os.environ['OUT'])/(report['suite']+'.json')).write_text(json.dumps(report, indent=2,ensure_ascii=False)+'\n')
-    print(len(rows),'checks each passed twice')
+    print(sum(row['passed'] for row in rows),'of',len(rows),'checks passed twice')
 
 
 if __name__ == '__main__':
