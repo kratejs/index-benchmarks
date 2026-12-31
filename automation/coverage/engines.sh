@@ -23,4 +23,4 @@ git -C opon fetch --depth=1 https://github.com/kratejs/opon.git 1afc85aa53c4002c
 git -C opon checkout --detach FETCH_HEAD
 test "$(git -C opon rev-parse HEAD)" = 1afc85aa53c4002c6ee5ad22c98072c0c5811ce7
 (cd opon && cargo build --release --locked -p opon-cli)
-python3 engines.py
+if [[ "${1:-}" != "--install-only" ]]; then python3 engines.py; fi

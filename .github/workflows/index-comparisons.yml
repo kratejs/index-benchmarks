@@ -1,0 +1,45 @@
+name: Matched product comparisons
+on:
+  workflow_dispatch:
+    inputs:
+      suites:
+        description: JSON array of comparison suite names
+        required: true
+        default: '["shells"]'
+permissions:
+  contents: read
+jobs:
+  measure:
+    runs-on: ${{ startsWith(matrix.suite, 'windows') && 'windows-2025' || 'ubuntu-24.04' }}
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        suite: ${{ fromJSON(inputs.suites) }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24.24.0'
+          package-manager-cache: false
+      - name: Prepare applications and collect matched trials
+        shell: bash
+        env:
+          SUITE: ${{ matrix.suite }}
+          OUT: ${{ runner.temp }}/measurements
+          CI: 'true'
+        run: |
+          set -eu
+          mkdir "$RUNNER_TEMP/fixtures"
+          cd "$RUNNER_TEMP/fixtures"
+          bash "$GITHUB_WORKSPACE/automation/comparisons/run.sh"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with:
+          name: matched-${{ matrix.suite }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/measurements/*.json
+          if-no-files-found: error
+          retention-days: 14
