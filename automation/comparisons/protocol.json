@@ -146,6 +146,29 @@
           25
         ]
       }
+    },
+    "api": {
+      "title": "Dynamic JSON records",
+      "rounds": 19,
+      "contract": "One Linux runner. Each trial starts a production server and warms it with 256 requests. One client reuses one HTTP/1.1 connection for 1,024 measured requests. Every sixteenth request must return 400. All status codes, content types and response bytes are verified. CPU covers the server process tree. Resident memory is sampled after warmup. Throughput includes the local client and validation.",
+      "metrics": {
+        "request_p95_ms": [
+          0.5,
+          40
+        ],
+        "cpu_ms_per_response": [
+          0.25,
+          30
+        ],
+        "idle_rss_mib": [
+          100,
+          30
+        ],
+        "requests_per_second": [
+          4000,
+          0
+        ]
+      }
     }
   }
 }

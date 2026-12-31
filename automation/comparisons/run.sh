@@ -18,6 +18,11 @@ case "$SUITE" in
     browser-env/bin/playwright install --with-deps chromium --only-shell
     browser-env/bin/python -B "$here/catalogue.py" "${SUITE#catalogue-}"
     ;;
+  api-*)
+    python3 -m venv cpu-env
+    cpu-env/bin/pip install psutil==7.2.2
+    cpu-env/bin/python -B "$here/http_suite.py" "${SUITE#api-}"
+    ;;
   shells)
     cp "$GITHUB_WORKSPACE/automation/coverage/jsc.c" .
     bash "$GITHUB_WORKSPACE/automation/coverage/engines.sh" --install-only
