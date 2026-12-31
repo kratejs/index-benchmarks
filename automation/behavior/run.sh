@@ -7,6 +7,10 @@ case "$SUITE" in
   routes) python3 -B "$here/web/run.py" remix react-router fresh ;;
   frameworks) python3 -B "$here/web/run.py" krate next-js astro nuxt sveltekit ;;
   clients) python3 -B "$here/web/run.py" angular gatsby solidstart tanstack-start qwik-city ;;
+  storefronts)
+    npx --yes playwright@1.66.1 install --with-deps chromium --only-shell
+    python3 -B "$here/web/store.py"
+    ;;
   vite)
     npx --yes playwright@1.66.1 install --with-deps chromium --only-shell
     python3 -B "$here/web/run.py" vite-react
