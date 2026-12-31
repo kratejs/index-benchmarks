@@ -86,6 +86,25 @@
           40
         ]
       }
+    },
+    "desktop": {
+      "title": "Edit and launch a desktop app",
+      "contract": "One Windows x64 runner. Change a colour, rebuild with dependencies and framework shells already installed, launch and verify a large patch of the requested colour. Time to visible colour includes screen polling. Working set sums the process tree two seconds later and can count shared pages more than once. One small window with text. Excludes installer packaging.",
+      "rounds": 11,
+      "metrics": {
+        "marker_ms": [
+          500,
+          50
+        ],
+        "working_set_mib": [
+          150,
+          30
+        ],
+        "rebuild_ms": [
+          5000,
+          20
+        ]
+      }
     }
   }
 }

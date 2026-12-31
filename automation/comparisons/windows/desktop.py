@@ -12,10 +12,10 @@ from PIL import ImageGrab
 
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE.parent))
-from common import collect
+from common import collect, checksum
 BASE=Path.cwd()
 VERSION='63d9ea1117201055b5e7b4374b80e627dddd43f1'
-COLORS=['20b070','c46235','406ecd','7b42c2','d63470','20b070']
+COLORS=['20b070','c46235','406ecd','7b42c2','d63470','427382','cb2d43','3979ba','53682d','9d8561','685194','bf408c']
 
 
 def run(*cmd,cwd=None,limit=1800,env=None):
@@ -50,6 +50,8 @@ def launch(tool,cmd,color,trace=None):
         try:
             while not visible(color):
                 if proc.poll() is not None or time.monotonic()-start>35:
+                    image=ImageGrab.grab().convert('RGB')
+                    print('Largest solid areas',sorted(image.getcolors(image.width*image.height),reverse=True)[:8],flush=True)
                     print(err.read_text(encoding='utf-8',errors='replace')[-1200:],flush=True)
                     raise RuntimeError((tool,'no marker',proc.poll()))
                 time.sleep(.01)
@@ -158,7 +160,8 @@ def avalonia():
     root=BASE/'avalonia'
     write(root/'App.csproj','''<Project Sdk="Microsoft.NET.Sdk">
 <PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>WinExe</OutputType><NuGetAudit>false</NuGetAudit></PropertyGroup>
-<ItemGroup><PackageReference Include="Avalonia.Desktop" Version="[12.2.2]"/></ItemGroup></Project>''')
+<ItemGroup><PackageReference Include="Avalonia.Desktop" Version="[12.2.2]"/>
+<PackageReference Include="Avalonia.Themes.Fluent" Version="[12.2.2]"/></ItemGroup></Project>''')
     run('dotnet','restore',cwd=root)
     template="""using Avalonia;
 using Avalonia.Controls;
@@ -166,6 +169,7 @@ using Avalonia.Media;
 using Avalonia.Controls.ApplicationLifetimes;
 public class App:Application {
  [System.STAThread] public static void Main(string[] args)=>AppBuilder.Configure<App>().UsePlatformDetect().StartWithClassicDesktopLifetime(args);
+ public override void Initialize(){Styles.Add(new Avalonia.Themes.Fluent.FluentTheme());}
  public override void OnFrameworkInitializationCompleted(){
  if(ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
  desktop.MainWindow=new Window{Width=600,Height=400,Content=new TextBlock{Text="Index window"},Background=new SolidColorBrush(Color.Parse("#COLOR"))};
@@ -183,10 +187,12 @@ def wails():
     for name in ('go.mod','go.sum'):
         shutil.copyfile(HERE.parents[1]/'behavior/desktop/wails'/name,root/name)
     write(root/'main.go','''package main
-import ("embed";"github.com/wailsapp/wails/v2";"github.com/wailsapp/wails/v2/pkg/options";"github.com/wailsapp/wails/v2/pkg/options/assetserver")
+import ("embed";"net/http";"github.com/wailsapp/wails/v2";"github.com/wailsapp/wails/v2/pkg/options";"github.com/wailsapp/wails/v2/pkg/options/assetserver")
 //go:embed all:web
 var assets embed.FS
-func main(){err:=wails.Run(&options.App{Title:"Index",Width:600,Height:400,AssetServer:&assetserver.Options{Assets:assets}}); if err!=nil{panic(err)}}''')
+func main(){err:=wails.Run(&options.App{Title:"Index",Width:600,Height:400,AssetServer:&assetserver.Options{Assets:assets,
+Middleware:func(next http.Handler)http.Handler{return http.HandlerFunc(func(w http.ResponseWriter,r *http.Request){
+w.Header().Set("Cache-Control","no-store");next.ServeHTTP(w,r)})}}}); if err!=nil{panic(err)}}''')
     write(root/'web/index.html','Index window')
     run('go','mod','tidy',cwd=root)
     return [App('wails','2.17.8',root/'web/index.html','<body style="margin:0;background:#COLOR">Index window</body>',
@@ -197,15 +203,20 @@ func main(){err:=wails.Run(&options.App{Title:"Index",Width:600,Height:400,Asset
 def qt():
     root=BASE/'qt'
     root.mkdir()
-    run(sys.executable,'-m','pip','install','aqtinstall==3.3.0')
-    run(sys.executable,'-m','aqt','install-qt','windows','desktop','6.12.1','win64_msvc2022_64',
-        '--outputdir',BASE/'sdk-qt','--archives','qtbase',cwd=root)
+    url=('https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_6121/'
+         'qt6_6121_msvc2022_64/qt.qt6.6121.win64_msvc2022_64/'
+         '6.12.1-0-202611180427qtbase-Windows-Windows_11_24H2-MSVC2022-Windows-Windows_11_24H2-X86_64.7z')
+    run('curl.exe','-fsSL','--retry','3',url,'-o','qt.7z',cwd=root)
+    if checksum(root/'qt.7z')!='7e96dac9569f350c4e328be9f4a53ed18175ebfeec3e997cdd16832582ceb71e':
+        raise ValueError('Qt archive mismatch')
+    run('7z','x','-bso0','-o'+str(BASE/'sdk-qt'),'qt.7z',cwd=root)
     sdk=next((BASE/'sdk-qt').rglob('Qt6Widgets.dll')).parent.parent
     write(root/'CMakeLists.txt',"""cmake_minimum_required(VERSION 3.21)
 project(IndexWindow LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 17)
 find_package(Qt6 REQUIRED COMPONENTS Widgets)
-add_executable(IndexWindow WIN32 main.cpp)
+qt_add_executable(IndexWindow main.cpp)
+set_target_properties(IndexWindow PROPERTIES WIN32_EXECUTABLE TRUE)
 target_link_libraries(IndexWindow PRIVATE Qt6::Widgets)
 """)
     write(root/'main.cpp','')
@@ -291,6 +302,20 @@ fn main(){App::new().unwrap().run().unwrap()}'''
                 'Slint Rust and software renderer in a Cargo release build')]
 
 
+def react():
+    run('pwsh','-NoProfile','-File',HERE/'react.ps1')
+    exe=Path((BASE/'react-path.txt').read_text().strip())
+    root=BASE/'ReactWindow'
+    bundle=exe.parent/'Bundle/index.windows.bundle'
+    template=(root/'index.js').read_text().replace('20b070','COLOR')
+    if 'COLOR' not in template or not bundle.exists():
+        raise ValueError('RNW template changed')
+    return [App('react-native-windows','0.85.4',root/'index.js',template,root,
+                [root/'node_modules/.bin/react-native.cmd','bundle','--platform','windows',
+                 '--entry-file','index.js','--dev','false','--bundle-output',bundle],[exe],
+                'Production Metro bundle in a prebuilt x64 release host')]
+
+
 def validate_applications(apps):
     rows=[]
     failed=[]
@@ -315,7 +340,7 @@ def main(key):
     os.environ.update(CARGO_INCREMENTAL='0',CARGO_PROFILE_RELEASE_DEBUG='0',CARGO_PROFILE_RELEASE_LTO='false',
                       CARGO_PROFILE_RELEASE_CODEGEN_UNITS='16',DOTNET_CLI_TELEMETRY_OPTOUT='1')
     ctypes.windll.user32.SetProcessDPIAware()
-    groups={'krate':krate,'rust':rust_apps,'flutter':flutter,'qt':qt,'electron':electron,'wails':wails,'avalonia':avalonia}
+    groups={'react':react,'krate':krate,'rust':rust_apps,'flutter':flutter,'qt':qt,'electron':electron,'wails':wails,'avalonia':avalonia}
     if key=='light':
         validate_applications(electron()+wails()+avalonia())
         return
