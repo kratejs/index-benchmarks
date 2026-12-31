@@ -29,8 +29,8 @@ EXTRA={
     'qwik-city':'zod@4.6.7',
     'vite-react':'sass@1.97.3 vite-plugin-svgr@5.2.0 vite-plugin-pwa@2.0.0 @vitejs/plugin-legacy@8.2.7 terser@5.51.4 vite-plugin-checker@1.2.0 '+TYPES,
     'tanstack-start':REACT_TYPES,
-    'solidstart':'@solidjs/meta@2.0.0',
-    'gatsby':'gatsby-plugin-feed@5.16.1 gatsby-plugin-sass@6.16.1 sass@1.97.3 gatsby-plugin-manifest@5.17.0 gatsby-plugin-mdx@5.16.1 @mdx-js/react@3.2.0 @mdx-js/mdx@3.2.0 gatsby-plugin-offline@6.16.1',
+    'solidstart':'@solidjs/meta@0.29.8',
+    'gatsby':'gatsby-source-filesystem@5.16.1 gatsby-plugin-feed@5.16.1 gatsby-plugin-sass@6.16.1 sass@1.97.3 gatsby-plugin-manifest@5.17.0 gatsby-plugin-mdx@5.16.1 @mdx-js/react@3.2.0 @mdx-js/mdx@3.2.0 gatsby-plugin-offline@6.16.1',
 }
 for name in pins:
     pins[name]+=' '+EXTRA.get(name,'')

@@ -1,4 +1,4 @@
-import {write,check,read,files,build,serve,browser,chunks} from './support.mjs';
+import {write,check,read,files,build,serve,browser,chunks,types,cli} from './support.mjs';
 import {brotliDecompressSync,gunzipSync} from 'node:zlib';
 import {readFileSync,unlinkSync} from 'node:fs';
 const adapter=name=>`import {sveltekit} from '@sveltejs/kit/vite';
@@ -35,6 +35,12 @@ process.env.REGION='East';process.env.BAY='private-bay';
 write('src/routes/+layout.js','export const prerender=false;');
 write('vite.config.js',adapter('node'));
 build('build','vite','build');
+const sync=cli('svelte-kit',['sync']);
+if(sync.code!==0)throw Error(sync.text);
+write('tsconfig.route.json',JSON.stringify({extends:'./node_modules/$app/tsconfig.json',
+ compilerOptions:{strict:true},include:['link-case.ts']}));
+const route=key=>"import {resolve} from '$app/paths';resolve('/fruit/[sku]',{"+key+":'orange'});";
+const typed=types('link-case.ts',route('sku'),route('wrong'),['-p','tsconfig.route.json','--noEmit','--pretty','false']);
 await serve(['build/index.js'],async(get,origin)=>{
   const path='/market/fruit/pear';
   const html=await get(path,{headers:{accept:'text/html','accept-encoding':'identity'}});
@@ -69,7 +75,8 @@ await serve(['build/index.js'],async(get,origin)=>{
     check('w','Navigation cancellation','Cancel a product navigation from an edited draft with beforeNavigate.', true,page.url()===before);
     await page.locator('button').click();await page.locator('a').click();
     await page.getByRole('heading',{name:'pear'}).waitFor();
-    check('w','Typed links','Resolve a dynamic route ID with the SKU using $app/paths and navigate to the result.', 'pear',await page.locator('h1').innerText());
+    check('w','Typed links','Use tsc to reject an incorrect parameter name and follow a valid $app/paths link in Chromium.',
+      true,typed&&await page.locator('h1').innerText()==='pear');
   });
 });
 write('vite.config.js',adapter('static'));

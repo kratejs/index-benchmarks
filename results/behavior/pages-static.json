@@ -1,0 +1,57 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "pages-static",
+  "revision": "b70b6796da749eac44bf618e19b5ab1fe3abbf23",
+  "run": "52972813116",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T13:26:32.464804+00:00",
+  "rows": [
+    {
+      "id": "hugo",
+      "track": "tooling",
+      "name": "Cloudflare deployment",
+      "version": "0.173.2 · Wrangler 4.177.0",
+      "scenario": "Build a Markdown page and a plain text asset. Serve the generated public directory with wrangler pages dev. Check the page and asset paths, media types and exact response bytes. Local preview only. Account provisioning, Git integration and public hosting were outside this check.",
+      "expected": "page 200 text/html True, asset 200 text/plain True",
+      "actual": [
+        "page 200 text/html True, asset 200 text/plain True",
+        "page 200 text/html True, asset 200 text/plain True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "eleventy",
+      "track": "tooling",
+      "name": "Cloudflare deployment",
+      "version": "3.2.0 · Wrangler 4.177.0",
+      "scenario": "Build a Markdown page and a plain text asset. Serve the generated _site directory with wrangler pages dev. Check the page and asset paths, media types and exact response bytes. Local preview only. Account provisioning, Git integration and public hosting were outside this check.",
+      "expected": "page 200 text/html True, asset 200 text/plain True",
+      "actual": [
+        "page 200 text/html True, asset 200 text/plain True",
+        "page 200 text/html True, asset 200 text/plain True"
+      ],
+      "passed": true
+    },
+    {
+      "id": "zola",
+      "track": "tooling",
+      "name": "Cloudflare deployment",
+      "version": "0.23.6 · Wrangler 4.177.0",
+      "scenario": "Build a Markdown page and a plain text asset. Serve the generated public directory with wrangler pages dev. Check the page and asset paths, media types and exact response bytes. Local preview only. Account provisioning, Git integration and public hosting were outside this check.",
+      "expected": "page 200 text/html True, asset 200 text/plain True",
+      "actual": [
+        "page 200 text/html True, asset 200 text/plain True",
+        "page 200 text/html True, asset 200 text/plain True"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18333535447,
+    "artifact_digest": "sha256:fc1b963711126fe47a22a6bc7c85e96f5b756606d09b2f75a55a2956118957d1",
+    "revision": "b70b6796da749eac44bf618e19b5ab1fe3abbf23",
+    "run": 52972813116,
+    "job": 164012676856
+  }
+}

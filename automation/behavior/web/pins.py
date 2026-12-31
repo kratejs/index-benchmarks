@@ -15,6 +15,7 @@ pins = {
     'sveltekit': '@sveltejs/kit@3.7.0 @sveltejs/adapter-node@6.0.8 @sveltejs/adapter-static@4.0.2 @sveltejs/vite-plugin-svelte@7.4.0 svelte@5.63.0 vite@8.4.6',
     'solidstart': '@solidjs/start@2.2.6 solid-js@1.9.15 @solidjs/router@1.0.3 vite@8.4.6 h3@2.0.1-rc.26',
     'tanstack-start': f'@tanstack/react-start@1.170.3 @tanstack/react-router@1.172.1 {react} {vite}',
-    'nuxt': 'nuxt@4.7.1 vue@3.5.48 vue-router@5.7.7',
+    # Keep the tested Vite serializer. The registry no longer serves the 1.8.11 archive.
+    'nuxt': 'nuxt@4.7.1 vue@3.5.48 vue-router@5.7.7 seroval@1.9.12',
     'gatsby': 'gatsby@5.16.3 react@18.3.1 react-dom@18.3.1 ajv@8.17.1',
 }

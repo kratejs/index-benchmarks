@@ -1,0 +1,551 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "krate-extra",
+  "revision": "79a367cd5ec026123f2b875e57db337fca4698b5",
+  "run": "52969218600",
+  "attempt": "1",
+  "platform": "Darwin arm64",
+  "time": "2026-12-31T13:26:00.881445+00:00",
+  "rows": [
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Plugin API",
+      "version": "63d9ea1117",
+      "scenario": "Confirmed limitation. Shared Krate component without OS windows. Use native.plugins on a sample project and check the Rust validator returns KR7256 and recommends host code.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Plugin API",
+      "version": "63d9ea1117",
+      "scenario": "Confirmed limitation. Shared Krate component without OS windows. Use native.plugins on a sample project and check the Rust validator returns KR7256 and recommends host code.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Plugin API",
+      "version": "63d9ea1117",
+      "scenario": "Confirmed limitation. Shared Krate component without OS windows. Use native.plugins on a sample project and check the Rust validator returns KR7256 and recommends host code.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Background tasks",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component without OS windows. Launch a Node host worker in loopback mode. Send two jobs and inspect the worker arguments, restricted permissions and exit status.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Background tasks",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component without OS windows. Launch a Node host worker in loopback mode. Send two jobs and inspect the worker arguments, restricted permissions and exit status.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "File associations",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component without OS windows. Identify a local file passed as a launch argument, collapsing duplicate path representations. No OS installation tested.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "File associations",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component without OS windows. Identify a local file passed as a launch argument, collapsing duplicate path representations. No OS installation tested.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Deep link handling",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component without OS windows. Detect a custom scheme and separate URL arguments from ordinary files. No OS registration tested.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Deep link handling",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component without OS windows. Detect a custom scheme and separate URL arguments from ordinary files. No OS registration tested.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Display information",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component without OS windows. Serialize a simulated display and inspect its work-area coordinates and refresh rate. No physical monitor query.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Display information",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component without OS windows. Serialize a simulated display and inspect its work-area coordinates and refresh rate. No physical monitor query.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Display information",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component without OS windows. Serialize a simulated display and inspect its work-area coordinates and refresh rate. No physical monitor query.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Launch at login",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component without OS windows. Generate a Linux autostart entry with quoted arguments and check handling of disabled entries. No login settings changed.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Launch at login",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component without OS windows. Generate a Linux autostart entry with quoted arguments and check handling of disabled entries. No login settings changed.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "Launch at login",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component without OS windows. Generate a Linux autostart entry with quoted arguments and check handling of disabled entries. No login settings changed.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "HTTP client",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component without OS windows. Run the Go SDK HTTP client against two loopback servers. Check a synthetic API header survives same-host redirects only.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "HTTP client",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component without OS windows. Run the Go SDK HTTP client against two loopback servers. Check a synthetic API header survives same-host redirects only.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-webview",
+      "track": "native",
+      "name": "HTTP client",
+      "version": "63d9ea1117",
+      "scenario": "Shared Krate component without OS windows. Run the Go SDK HTTP client against two loopback servers. Check a synthetic API header survives same-host redirects only.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "High DPI",
+      "version": "63d9ea1117",
+      "scenario": "Check coordinate conversion for a 2× macOS display in the CPU backend. No physical display or text quality tested.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Native menus",
+      "version": "63d9ea1117",
+      "scenario": "Shared native renderer in memory, no GPUI launch. Send app and popup menus to a simulated system menu handler. No OS menu displayed.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Native dialogs",
+      "version": "63d9ea1117",
+      "scenario": "Shared native renderer in memory, no GPUI launch. Confirm system message, alert and confirmation handling with simulated user responses.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Native dialogs",
+      "version": "63d9ea1117",
+      "scenario": "Shared native renderer in memory, no GPUI launch. Confirm system message, alert and confirmation handling with simulated user responses.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Headless testing",
+      "version": "63d9ea1117",
+      "scenario": "Shared native renderer in memory, no GPUI launch. Capture a 50×40 offscreen window and verify it was never shown. No CLI test driver launched.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Images",
+      "version": "63d9ea1117",
+      "scenario": "Shared native renderer in memory, no GPUI launch. Display a 1×1 inline PNG scaled to 64×64 pixels. Inspect a pixel within the displayed image.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Images",
+      "version": "63d9ea1117",
+      "scenario": "Shared native renderer in memory, no GPUI launch. Display a 1×1 inline PNG scaled to 64×64 pixels. Inspect a pixel within the displayed image.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Downloads",
+      "version": "63d9ea1117",
+      "scenario": "Shared native renderer in memory, no GPUI launch. Activate a local data-URL download link and inspect the saved text in a temporary file chosen by the harness.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Downloads",
+      "version": "63d9ea1117",
+      "scenario": "Shared native renderer in memory, no GPUI launch. Activate a local data-URL download link and inspect the saved text in a temporary file chosen by the harness.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Camera and microphone",
+      "version": "63d9ea1117",
+      "scenario": "Confirmed limitation. Shared native renderer in memory, no GPUI launch. Check that page scripts lack a callable getUserMedia API.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Camera and microphone",
+      "version": "63d9ea1117",
+      "scenario": "Confirmed limitation. Shared native renderer in memory, no GPUI launch. Check that page scripts lack a callable getUserMedia API.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Screen capture",
+      "version": "63d9ea1117",
+      "scenario": "Confirmed limitation. Shared native renderer in memory, no GPUI launch. Check that page scripts lack a callable getDisplayMedia API.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Screen capture",
+      "version": "63d9ea1117",
+      "scenario": "Confirmed limitation. Shared native renderer in memory, no GPUI launch. Check that page scripts lack a callable getDisplayMedia API.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Canvas rendering",
+      "version": "63d9ea1117",
+      "scenario": "Confirmed limitation. Shared native renderer in memory, no GPUI launch. Attempt to obtain 2D, WebGL, WebGL 2 and WebGPU contexts. Check none is available.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Canvas rendering",
+      "version": "63d9ea1117",
+      "scenario": "Confirmed limitation. Shared native renderer in memory, no GPUI launch. Attempt to obtain 2D, WebGL, WebGL 2 and WebGPU contexts. Check none is available.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Media playback",
+      "version": "63d9ea1117",
+      "scenario": "Confirmed limitation. Shared native renderer in memory, no GPUI launch. Check that audio and video play calls reject with NotSupportedError and Web Audio has no AudioContext constructor.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Media playback",
+      "version": "63d9ea1117",
+      "scenario": "Confirmed limitation. Shared native renderer in memory, no GPUI launch. Check that audio and video play calls reject with NotSupportedError and Web Audio has no AudioContext constructor.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Remote web content",
+      "version": "63d9ea1117",
+      "scenario": "Confirmed limitation. Shared native renderer in memory, no GPUI launch. Read an app route, then attempt a fetch from a different origin on loopback. Check the promise rejects before any connection is accepted.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Remote web content",
+      "version": "63d9ea1117",
+      "scenario": "Confirmed limitation. Shared native renderer in memory, no GPUI launch. Read an app route, then attempt a fetch from a different origin on loopback. Check the promise rejects before any connection is accepted.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "Printing",
+      "version": "63d9ea1117",
+      "scenario": "Confirmed limitation. Shared native renderer in memory, no GPUI launch. Ask the desktop service to print a page. Expect an Unsupported result.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "Printing",
+      "version": "63d9ea1117",
+      "scenario": "Confirmed limitation. Shared native renderer in memory, no GPUI launch. Ask the desktop service to print a page. Expect an Unsupported result.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-cpu",
+      "track": "native",
+      "name": "PDF export",
+      "version": "63d9ea1117",
+      "scenario": "Confirmed limitation. Shared native renderer in memory, no GPUI launch. Ask the desktop service for a PDF. Expect an Unsupported result.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    },
+    {
+      "id": "krate-native-gpui",
+      "track": "native",
+      "name": "PDF export",
+      "version": "63d9ea1117",
+      "scenario": "Confirmed limitation. Shared native renderer in memory, no GPUI launch. Ask the desktop service for a PDF. Expect an Unsupported result.",
+      "expected": "assertions passed",
+      "actual": [
+        "assertions passed",
+        "assertions passed"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18333625065,
+    "artifact_digest": "sha256:727160220791fedd2986f06b713cedc366aa29ffa347f2c0aec0fff4d7ec04ad",
+    "revision": "79a367cd5ec026123f2b875e57db337fca4698b5",
+    "run": 52969218600,
+    "job": 164000781344
+  }
+}

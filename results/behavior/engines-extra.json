@@ -1,0 +1,655 @@
+{
+  "protocol": "feature-check-1",
+  "suite": "engines-extra",
+  "revision": "2bbf10404d38b04498b24abc3aff521704da5029",
+  "run": "52971926725",
+  "attempt": "1",
+  "platform": "Linux x86_64",
+  "time": "2026-12-31T13:27:37.809290+00:00",
+  "rows": [
+    {
+      "id": "opon",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "track": "engine",
+      "name": "Embedding API",
+      "scenario": "Register a Rust closure that triples a number and read its JavaScript return value back as i32.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "track": "engine",
+      "name": "Memory limits",
+      "scenario": "Configure a 64 MiB runtime limit. Read the byte ceiling back and confirm a small script reports positive usage below it.",
+      "expected": "67108864:true",
+      "actual": [
+        "67108864:true",
+        "67108864:true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "track": "engine",
+      "name": "Host object bridge",
+      "scenario": "Use the macro feature to construct a Rust object from JavaScript, then read a getter and call a method.",
+      "expected": "[7, 42]",
+      "actual": [
+        "[7, 42]",
+        "[7, 42]"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "track": "engine",
+      "name": "Stack limit",
+      "scenario": "Set a 1 MiB maximum stack and recursively sum 1 through 6 in the resulting context. Only ordinary use under the limit is checked.",
+      "expected": "21",
+      "actual": [
+        "21",
+        "21"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "track": "engine",
+      "name": "Execution interruption",
+      "scenario": "Register a non-stopping interrupt handler. Check that the VM polls it while summing 1 through 12,000 to completion.",
+      "expected": "true:72006000",
+      "actual": [
+        "true:72006000",
+        "true:72006000"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "track": "engine",
+      "name": "Garbage collection",
+      "scenario": "Call run_gc, confirm the collection counter advances and call a still-reachable host object.",
+      "expected": "true:28",
+      "actual": [
+        "true:28",
+        "true:28"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "track": "runtime",
+      "name": "REPL",
+      "scenario": "Feed 6 × 7 to the interactive prompt through standard input and read the computed value.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "track": "runtime",
+      "name": "Subprocesses",
+      "scenario": "Call os.exec to run a local printf executable and observe its text and exit status.",
+      "expected": "child0",
+      "actual": [
+        "child0",
+        "child0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "track": "runtime",
+      "name": "HTTP client",
+      "scenario": "Read a text file through std.urlGet from a temporary plain HTTP server on 127.0.0.1.",
+      "expected": "local42",
+      "actual": [
+        "local42",
+        "local42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "track": "engine",
+      "name": "JIT compilation",
+      "scenario": "Set the documented hotness threshold to two and check that the JIT map names the baseline code for a short tripling function.",
+      "expected": "42:yes",
+      "actual": [
+        "42:yes",
+        "42:yes"
+      ],
+      "passed": true
+    },
+    {
+      "id": "opon",
+      "version": "1afc85aa53c4002c6ee5ad22c98072c0c5811ce7",
+      "track": "engine",
+      "name": "Language conformance suite",
+      "scenario": "Run one pinned Test262 case about Array.prototype.map.length in both modes using the Opon worker. Check that neither run was skipped.",
+      "expected": "yes",
+      "actual": [
+        "yes",
+        "yes"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "version": "2026-06-04",
+      "track": "engine",
+      "name": "REPL",
+      "scenario": "Feed 6 × 7 to the interactive prompt through standard input and read the computed value.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "version": "2026-06-04",
+      "track": "engine",
+      "name": "Subprocesses",
+      "scenario": "Call os.exec to run a local printf executable and observe its text and exit status.",
+      "expected": "child0",
+      "actual": [
+        "child0",
+        "child0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "version": "2026-06-04",
+      "track": "engine",
+      "name": "Language conformance suite",
+      "scenario": "Use run-test262 for one pinned Array.prototype.map.length case in strict and non-strict modes.",
+      "expected": "0/2 errors",
+      "actual": [
+        "0/2 errors",
+        "0/2 errors"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "version": "2026-06-04",
+      "track": "engine",
+      "name": "Stack limit",
+      "scenario": "Call JS_SetMaxStackSize with 1 MiB and run a six-step recursive sum. Only normal execution with the configured limit is checked.",
+      "expected": "21",
+      "actual": [
+        "21",
+        "21"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "version": "0.19.0",
+      "track": "engine",
+      "name": "REPL",
+      "scenario": "Feed 6 × 7 to the interactive prompt through standard input and read the computed value.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "version": "0.19.0",
+      "track": "engine",
+      "name": "Subprocesses",
+      "scenario": "Call os.exec to run a local printf executable and observe its text and exit status.",
+      "expected": "child0",
+      "actual": [
+        "child0",
+        "child0"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "version": "0.19.0",
+      "track": "engine",
+      "name": "Language conformance suite",
+      "scenario": "Use run-test262 for one pinned Array.prototype.map.length case in strict and non-strict modes.",
+      "expected": "0/2 errors",
+      "actual": [
+        "0/2 errors",
+        "0/2 errors"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "version": "0.19.0",
+      "track": "engine",
+      "name": "Stack limit",
+      "scenario": "Call JS_SetMaxStackSize with 1 MiB and run a six-step recursive sum. Only normal execution with the configured limit is checked.",
+      "expected": "21",
+      "actual": [
+        "21",
+        "21"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "version": "0.19.0",
+      "track": "engine",
+      "name": "Embedding API",
+      "scenario": "Create a raw context, enable base objects and evaluation, and evaluate 6 × 7.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "version": "0.19.0",
+      "track": "engine",
+      "name": "Single-file integration",
+      "scenario": "Link the C host to the release amalgamation and evaluate a six-step recursive sum in a standard context.",
+      "expected": "21",
+      "actual": [
+        "21",
+        "21"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "version": "0.19.0",
+      "track": "engine",
+      "name": "Execution interruption",
+      "scenario": "Install an interrupt handler that always permits execution. Observe a callback and the complete sum from 1 through 12,000.",
+      "expected": "1:72006000",
+      "actual": [
+        "1:72006000",
+        "1:72006000"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "version": "0.19.0",
+      "track": "engine",
+      "name": "Promise rejection tracking",
+      "scenario": "Observe rejection with reason 17 and subsequent handling by catch. The event mask combines rejection (1) and handling (2).",
+      "expected": "3",
+      "actual": [
+        "3",
+        "3"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "version": "0.19.0",
+      "track": "engine",
+      "name": "Typed array bridge",
+      "scenario": "Read the byte offset, byte length, element width and data of a two-byte subarray through JS_GetTypedArrayBuffer.",
+      "expected": "1:2:1:6:7",
+      "actual": [
+        "1:2:1:6:7",
+        "1:2:1:6:7"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "version": "0.19.0",
+      "track": "engine",
+      "name": "Garbage collection",
+      "scenario": "Call JS_RunGC while retaining a typed array and its buffer. Read the subarray through the C API after collection.",
+      "expected": "1:2:1:6:7",
+      "actual": [
+        "1:2:1:6:7",
+        "1:2:1:6:7"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "version": "0.19.0",
+      "track": "engine",
+      "name": "Memory limits",
+      "scenario": "Set a 64 MiB ceiling and read the byte limit and current allocation range with JS_ComputeMemoryUsage.",
+      "expected": "67108864:1",
+      "actual": [
+        "67108864:1",
+        "67108864:1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs",
+      "version": "2026-06-04",
+      "track": "engine",
+      "name": "Standalone binary",
+      "scenario": "Generate a C entry point with qjsc, link it with libquickjs and run the executable after removing its source script.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "version": "0.19.0",
+      "track": "engine",
+      "name": "Bytecode serialization",
+      "scenario": "Write raw bytecode with qjsc -b and evaluate that bytecode using JS_ReadObject and JS_EvalFunction in a separate host.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "quickjs-ng",
+      "version": "0.19.0",
+      "track": "engine",
+      "name": "WASI target",
+      "scenario": "Instantiate the release WASI executable in Node with no preopened directories. Read the result of its JavaScript expression.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "version": "0.22.0",
+      "track": "engine",
+      "name": "Embedding API",
+      "scenario": "Evaluate an arithmetic expression with boa_engine::Context and convert the result to display text.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "version": "0.22.0",
+      "track": "engine",
+      "name": "Host object bridge",
+      "scenario": "Register a callable Rust function on the global object and invoke it from JavaScript.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "version": "0.22.0",
+      "track": "engine",
+      "name": "Execution realms",
+      "scenario": "Set one global in two realms, then re-enter the first and compare their values.",
+      "expected": "\"second\":\"first\"",
+      "actual": [
+        "\"second\":\"first\"",
+        "\"second\":\"first\""
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "version": "0.22.0",
+      "track": "engine",
+      "name": "Execution limits",
+      "scenario": "Set and read a loop limit of 1,000. Run a six-iteration sum below that limit.",
+      "expected": "1000:21",
+      "actual": [
+        "1000:21",
+        "1000:21"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "version": "0.22.0",
+      "track": "engine",
+      "name": "Stack limit",
+      "scenario": "Set and read separate stack size and recursion limits. Recursively sum the numbers 1 through 6.",
+      "expected": "65536:512:21",
+      "actual": [
+        "65536:512:21",
+        "65536:512:21"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "version": "0.22.0",
+      "track": "engine",
+      "name": "Promise bridge",
+      "scenario": "Create a pending JsPromise in Rust, resolve it to 42 through the host and inspect both states.",
+      "expected": "true:true",
+      "actual": [
+        "true:true",
+        "true:true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "version": "0.22.0",
+      "track": "engine",
+      "name": "REPL",
+      "scenario": "Feed 6 × 7 to the interactive prompt through standard input and read the computed value.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "boa",
+      "version": "0.22.0",
+      "track": "engine",
+      "name": "Language conformance suite",
+      "scenario": "Enable the CLI’s Test262 host and verify that $262.global refers to the current global object. This checks the host interface only.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "version": "3.0.0 with stats, snapshots, VM stop and promise events",
+      "track": "engine",
+      "name": "Memory limits",
+      "scenario": "Configure a 768 KiB engine heap and check that reported usable capacity is within 1 KiB of that size.",
+      "expected": "1",
+      "actual": [
+        "1",
+        "1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "version": "3.0.0 with stats, snapshots, VM stop and promise events",
+      "track": "engine",
+      "name": "Memory reporting",
+      "scenario": "Read jerry_heap_stats and check for positive allocation and a peak at least as large.",
+      "expected": "1",
+      "actual": [
+        "1",
+        "1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "version": "3.0.0 with stats, snapshots, VM stop and promise events",
+      "track": "engine",
+      "name": "Stack limit",
+      "scenario": "Confirm the build records a 256 KiB stack limit and run a six-step recursive sum plus a short loop. No overflow is induced.",
+      "expected": "yes:36",
+      "actual": [
+        "yes:36",
+        "yes:36"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "version": "3.0.0 with stats, snapshots, VM stop and promise events",
+      "track": "engine",
+      "name": "Binary snapshots",
+      "scenario": "Generate a snapshot into a memory buffer, release the parsed script, then execute the saved snapshot.",
+      "expected": "36",
+      "actual": [
+        "36",
+        "36"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "version": "3.0.0 with stats, snapshots, VM stop and promise events",
+      "track": "engine",
+      "name": "Execution interruption",
+      "scenario": "Enable VM stop support and verify that a periodic jerry_halt_handler callback returning undefined runs.",
+      "expected": "1",
+      "actual": [
+        "1",
+        "1"
+      ],
+      "passed": true
+    },
+    {
+      "id": "jerryscript",
+      "version": "3.0.0 with stats, snapshots, VM stop and promise events",
+      "track": "engine",
+      "name": "Promise rejection tracking",
+      "scenario": "Subscribe to rejection events from a promise with an immediate catch handler. Read its numeric reason.",
+      "expected": "17",
+      "actual": [
+        "17",
+        "17"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "version": "115.10.0-1",
+      "track": "engine",
+      "name": "Standalone shell",
+      "scenario": "Run a standalone JavaScript file with the Mozilla shell and read its printed arithmetic result.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "version": "115.10.0-1",
+      "track": "engine",
+      "name": "Code caching",
+      "scenario": "Encode a script to a stencil XDR buffer and evaluate the encoded stencil with the shell helper.",
+      "expected": "42",
+      "actual": [
+        "42",
+        "42"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "version": "115.10.0-1",
+      "track": "engine",
+      "name": "Memory limits",
+      "scenario": "Configure the maxBytes GC parameter to 256 MiB and read back the byte value. The limit applies to the collector.",
+      "expected": "268435456",
+      "actual": [
+        "268435456",
+        "268435456"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "version": "115.10.0-1",
+      "track": "engine",
+      "name": "Garbage collection",
+      "scenario": "Request a collection using gc() and compare the major collection counter before and after.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "version": "115.10.0-1",
+      "track": "engine",
+      "name": "Execution interruption",
+      "scenario": "Ask the shell to invoke a registered interrupt callback which returns true. Confirm delivery and continuation.",
+      "expected": "true:true",
+      "actual": [
+        "true:true",
+        "true:true"
+      ],
+      "passed": true
+    },
+    {
+      "id": "spidermonkey",
+      "version": "115.10.0-1",
+      "track": "engine",
+      "name": "JIT compilation",
+      "scenario": "Run the shell with eager baseline compilation and check inJit() from inside a function. No optimizing tier is required.",
+      "expected": "true",
+      "actual": [
+        "true",
+        "true"
+      ],
+      "passed": true
+    }
+  ],
+  "github": {
+    "artifact": 18332068726,
+    "artifact_digest": "sha256:c8cb0da3cfdf93d6c9fa9c8096908eec9de37b33bd1c2a411b214f22512127ea",
+    "revision": "2bbf10404d38b04498b24abc3aff521704da5029",
+    "run": 52971926725,
+    "job": 164009791245
+  }
+}

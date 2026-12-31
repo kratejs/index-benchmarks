@@ -93,8 +93,8 @@ await serve(['dist/server/entry.mjs'],async(get,origin)=>{
   check('t','Environment variables','Read a PUBLIC_ build variable from a browser script.', 'Orchard market',await home.locator('small').innerText());
   await home.evaluate(()=>{window.market=22;window.transitionSeen=0;
    const start=document.startViewTransition.bind(document);document.startViewTransition=(...args)=>{window.transitionSeen++;return start(...args)}});
-  await home.locator('a').hover();
-  await home.waitForTimeout(300);
+  const prefetch=home.waitForResponse(r=>new URL(r.url()).pathname==='/fruit/1/'&&r.status()===200,{timeout:5000});
+  await home.locator('a').hover();await prefetch;
   const prefetched=log.some(r=>r.status===200&&r.path==='/fruit/1/');
   await home.locator('a').click();await home.getByText('Page 1').waitFor();
   check('w','Route parameters','Read the current page number in a bracketed route.', 'Page 1',await home.locator('h1').innerText());
